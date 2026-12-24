@@ -1,0 +1,716 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Daily Drive</title>
+    <link>https://ben3624-yt.github.io/dd-e9608304d294/feed-3f6270cf178acff7364c3bea.xml</link>
+    <atom:link href="https://ben3624-yt.github.io/dd-e9608304d294/feed-3f6270cf178acff7364c3bea.xml" rel="self" type="application/rss+xml"/>
+    <description>Daily Drive is a private explainer podcast made for the commute: one big "how does that actually work?" topic per episode, about 40 minutes, told as a story.</description>
+    <language>en-au</language>
+    <lastBuildDate>Thu, 24 Dec 2026 02:49:49 +0000</lastBuildDate>
+    <itunes:author>Ben Chau</itunes:author>
+    <itunes:summary>Daily Drive is a private explainer podcast made for the commute: one big "how does that actually work?" topic per episode, about 40 minutes, told as a story.</itunes:summary>
+    <itunes:image href="https://ben3624-yt.github.io/dd-e9608304d294/cover.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>yes</itunes:block>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Education"/>
+    <item>
+      <title>How CRISPR Edits DNA, Why Property Prices Keep Climbing + Why Your Brain Procrastinates</title>
+      <description><![CDATA[Three explainers for the drive home: how bacteria's ancient defence against yogurt-killing viruses became CRISPR's molecular DNA scissors, why bank credit, scarce land, and zoning rules really set property prices, and why procrastination works like an emotional alarm bell, plus four research-backed ways to beat it.
+
+Chapters:
+00:00 CRISPR: The yogurt company that accidentally cracked the code of life
+03:22 CRISPR: How the molecular scissors actually find and cut DNA
+08:19 CRISPR: What happens after the cut, and how cells really make the edit
+13:37 CRISPR: Base editing, prime editing, and the lines humanity is drawing
+18:00 Property Prices: Why a rotting shack can sell for a million dollars
+20:25 Property Prices: The auction effect, and why borrowing power sets the ceiling
+24:46 Property Prices: Zoning, tax rules, and the tale of two cities
+30:55 Property Prices: How to read a housing market without getting burned
+33:42 Procrastination: Why your brain sounds an emotional alarm bell
+37:11 Procrastination: Your brain treats Future You like a total stranger
+41:28 Procrastination: Why getting started is the hardest ten seconds
+44:54 Procrastination: Four research-backed fixes you can use today]]></description>
+      <itunes:summary><![CDATA[Three explainers for the drive home: how bacteria's ancient defence against yogurt-killing viruses became CRISPR's molecular DNA scissors, why bank credit, scarce land, and zoning rules really set property prices, and why procrastination works like an emotional alarm bell, plus four research-backed ways to beat it.
+
+Chapters:
+00:00 CRISPR: The yogurt company that accidentally cracked the code of life
+03:22 CRISPR: How the molecular scissors actually find and cut DNA
+08:19 CRISPR: What happens after the cut, and how cells really make the edit
+13:37 CRISPR: Base editing, prime editing, and the lines humanity is drawing
+18:00 Property Prices: Why a rotting shack can sell for a million dollars
+20:25 Property Prices: The auction effect, and why borrowing power sets the ceiling
+24:46 Property Prices: Zoning, tax rules, and the tale of two cities
+30:55 Property Prices: How to read a housing market without getting burned
+33:42 Procrastination: Why your brain sounds an emotional alarm bell
+37:11 Procrastination: Your brain treats Future You like a total stranger
+41:28 Procrastination: Why getting started is the hardest ten seconds
+44:54 Procrastination: Four research-backed fixes you can use today]]></itunes:summary>
+      <pubDate>Thu, 24 Dec 2026 02:49:49 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/3932a1b1b832210dd3f68164.mp3" length="23973648" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep19-3932a1b1b832210dd3f68164</guid>
+      <itunes:duration>00:49:57</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Blueprint: Exam-Prep Study Guides &amp; Question Banks (Part 3 of 3): Low-Touch Support, Exam Updates, Real Numbers, and Your Grok Bot Team</title>
+      <description><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/c0ba87a00ca5acc8b417fffd.html
+
+Part 3 finishes the Exam-Prep Study Guides & Question Banks blueprint so it stays low-touch after launch day: ACL-safe refund wording, EU/UK digital withdrawal rules, Stripe chargeback defence, four self-serve support layers with eight copyable Gmail replies, and a five-step exam syllabus rollover playbook. We also break down real startup costs, Payhip unit economics, illustrative Month 1, 6, and 12 P&L snapshots, five revenue milestones, the Friday 15-minute dashboard with Google Sheets formulas, six major risks, strict Day-30/90/180 kill criteria, and a phased six-bot Grok Bot team with copy-paste prompts.
+
+Chapters:
+00:00 Previously, and What Part 3 Finishes
+01:02 Low-Touch Refunds, Consumer Law, and Chargeback Defence
+09:20 Self-Serve Support Under 30 Minutes a Week
+20:07 Handling Exam Syllabus Rollovers and Version Updates
+24:37 The Real Numbers: Startup Costs, Unit Economics, and Illustrative P&L
+32:48 The Friday 15-Minute Dashboard, Risks, and Kill Criteria
+41:20 Your Six-Bot Grok Bot Team: Routines, Connectors, and Copyable Prompts]]></description>
+      <itunes:summary><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/c0ba87a00ca5acc8b417fffd.html
+
+Part 3 finishes the Exam-Prep Study Guides & Question Banks blueprint so it stays low-touch after launch day: ACL-safe refund wording, EU/UK digital withdrawal rules, Stripe chargeback defence, four self-serve support layers with eight copyable Gmail replies, and a five-step exam syllabus rollover playbook. We also break down real startup costs, Payhip unit economics, illustrative Month 1, 6, and 12 P&L snapshots, five revenue milestones, the Friday 15-minute dashboard with Google Sheets formulas, six major risks, strict Day-30/90/180 kill criteria, and a phased six-bot Grok Bot team with copy-paste prompts.
+
+Chapters:
+00:00 Previously, and What Part 3 Finishes
+01:02 Low-Touch Refunds, Consumer Law, and Chargeback Defence
+09:20 Self-Serve Support Under 30 Minutes a Week
+20:07 Handling Exam Syllabus Rollovers and Version Updates
+24:37 The Real Numbers: Startup Costs, Unit Economics, and Illustrative P&L
+32:48 The Friday 15-Minute Dashboard, Risks, and Kill Criteria
+41:20 Your Six-Bot Grok Bot Team: Routines, Connectors, and Copyable Prompts]]></itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 15:21:15 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/f6be77732acb44479ab55721.mp3" length="24011259" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep18-f6be77732acb44479ab55721</guid>
+      <itunes:duration>00:50:01</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>How the Printing Press Broke Monopolies, How Caffeine Really Controls Your Energy + How Netflix and Spotify Make Money</title>
+      <description><![CDATA[How Gutenberg's printing press shattered medieval monopolies on knowledge and triggered the first copyright and viral-media wars, how caffeine, adenosine receptors and your master body clock actually control your daily energy, and why Netflix and Spotify have opposite business models despite looking identical on your bank statement.
+
+Chapters:
+00:00 Printing Press: The inventor who lost his own machine in court
+01:31 Printing Press: Life when a single book cost a small fortune
+03:22 Printing Press: Why China and Korea beat Gutenberg by centuries
+05:33 Printing Press: Four clever pieces of goldsmith engineering
+08:35 Printing Press: How Europe went from manuscripts to millions of books
+10:40 Printing Press: Martin Luther and the first viral media storm
+13:03 Printing Press: Piracy, fake news and the birth of copyright
+15:48 Printing Press: One habit from the print revolution you can use today
+17:22 Caffeine and Energy: Electrical tape over the fuel gauge
+18:33 Caffeine and Energy: Adenosine and the molecular parking spot
+21:45 Caffeine and Energy: The five-hour half-life trap
+24:53 Caffeine and Energy: Your master body clock and the blue-light wire
+29:52 Caffeine and Energy: The science-backed coffee nap
+31:25 Caffeine and Energy: Three concrete habits to fix your energy
+33:58 Streaming Economy: The fifty-million-dollar meeting Blockbuster turned down
+35:32 Streaming Economy: How Netflix reinvented its business model four times
+39:20 Streaming Economy: Why Spotify cannot copy Netflix's playbook
+42:04 Streaming Economy: How your Spotify money actually gets split
+45:14 Streaming Economy: Churn, weekly drops and the return of Cable Two Point Oh
+47:59 Streaming Economy: How to beat subscription creep on your own bank statement]]></description>
+      <itunes:summary><![CDATA[How Gutenberg's printing press shattered medieval monopolies on knowledge and triggered the first copyright and viral-media wars, how caffeine, adenosine receptors and your master body clock actually control your daily energy, and why Netflix and Spotify have opposite business models despite looking identical on your bank statement.
+
+Chapters:
+00:00 Printing Press: The inventor who lost his own machine in court
+01:31 Printing Press: Life when a single book cost a small fortune
+03:22 Printing Press: Why China and Korea beat Gutenberg by centuries
+05:33 Printing Press: Four clever pieces of goldsmith engineering
+08:35 Printing Press: How Europe went from manuscripts to millions of books
+10:40 Printing Press: Martin Luther and the first viral media storm
+13:03 Printing Press: Piracy, fake news and the birth of copyright
+15:48 Printing Press: One habit from the print revolution you can use today
+17:22 Caffeine and Energy: Electrical tape over the fuel gauge
+18:33 Caffeine and Energy: Adenosine and the molecular parking spot
+21:45 Caffeine and Energy: The five-hour half-life trap
+24:53 Caffeine and Energy: Your master body clock and the blue-light wire
+29:52 Caffeine and Energy: The science-backed coffee nap
+31:25 Caffeine and Energy: Three concrete habits to fix your energy
+33:58 Streaming Economy: The fifty-million-dollar meeting Blockbuster turned down
+35:32 Streaming Economy: How Netflix reinvented its business model four times
+39:20 Streaming Economy: Why Spotify cannot copy Netflix's playbook
+42:04 Streaming Economy: How your Spotify money actually gets split
+45:14 Streaming Economy: Churn, weekly drops and the return of Cable Two Point Oh
+47:59 Streaming Economy: How to beat subscription creep on your own bank statement]]></itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 02:59:34 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/3b407c6352ee8ac40148dc68.mp3" length="24098196" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep17-3b407c6352ee8ac40148dc68</guid>
+      <itunes:duration>00:50:12</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Blueprint: Exam-Prep Study Guides &amp; Question Banks (Part 2 of 3): Building v1, Pricing, Tool Stack &amp; Launch Plan</title>
+      <description><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/c0ba87a00ca5acc8b417fffd.html
+
+Part 2 of 3 in our Exam-Prep Study Guides & Question Banks blueprint (worked example: CompTIA Security+ SY0-801). Covers designing v1 (200 original blueprint-mapped scenario questions, 4-option rationales, 25-page Exam-Week Cram Guide, Anki CSV, PBQ walkthroughs), hiring a Credly-verified SME reviewer and running a 7-day Silent Beta, 3-tier pricing and employer L&D reimbursement setup, the verified Dec 2026 tool stack and Australian ABN/ASIC/GST basics, and an 8-week SEO, Udemy, Amazon KDP, YouTube, affiliate, email, and controlled Google Search Ads launch plan.
+
+Chapters:
+00:00 Previously and What Part 2 Covers
+00:50 Designing Version One: The 25-Page Cram Guide and 200-Question Bank
+14:39 The Subject Matter Expert Accuracy Review and Silent Beta Workflow
+19:20 Pricing Ladder, Offer Design and Employer Reimbursement
+28:29 The Verified 2026 Tool Stack and Australian Seller Basics
+36:58 Platforms, S E O, Marketing Channels and 8-Week Launch Plan
+49:26 Coming Up in Part 3]]></description>
+      <itunes:summary><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/c0ba87a00ca5acc8b417fffd.html
+
+Part 2 of 3 in our Exam-Prep Study Guides & Question Banks blueprint (worked example: CompTIA Security+ SY0-801). Covers designing v1 (200 original blueprint-mapped scenario questions, 4-option rationales, 25-page Exam-Week Cram Guide, Anki CSV, PBQ walkthroughs), hiring a Credly-verified SME reviewer and running a 7-day Silent Beta, 3-tier pricing and employer L&D reimbursement setup, the verified Dec 2026 tool stack and Australian ABN/ASIC/GST basics, and an 8-week SEO, Udemy, Amazon KDP, YouTube, affiliate, email, and controlled Google Search Ads launch plan.
+
+Chapters:
+00:00 Previously and What Part 2 Covers
+00:50 Designing Version One: The 25-Page Cram Guide and 200-Question Bank
+14:39 The Subject Matter Expert Accuracy Review and Silent Beta Workflow
+19:20 Pricing Ladder, Offer Design and Employer Reimbursement
+28:29 The Verified 2026 Tool Stack and Australian Seller Basics
+36:58 Platforms, S E O, Marketing Channels and 8-Week Launch Plan
+49:26 Coming Up in Part 3]]></itunes:summary>
+      <pubDate>Tue, 22 Dec 2026 15:22:55 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/062e9a072fb197f998c883d7.mp3" length="24021081" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep16-062e9a072fb197f998c883d7</guid>
+      <itunes:duration>00:50:03</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>How the Stock Market Actually Sets Prices, The Psychology of Negotiation + How a Jet Engine Doesn't Melt</title>
+      <description><![CDATA[How market makers, order books and ETF arbitrage quietly set every share price; the psychology of negotiation from rigged wheels and weird numbers to BATNA and FBI tactics; and how jet engine turbine blades survive gas hotter than their own melting point while commercial aviation became absurdly safe.
+
+Chapters:
+00:00 Stock Market: The firm that lost money once in five years
+01:37 Stock Market: Who actually sets a share price
+05:45 Stock Market: The market makers and the three-hundred-million-dollar ditch
+10:47 Stock Market: How an ETF stays glued to the index
+14:44 Stock Market: What this means when you press buy
+17:16 Negotiation: The rigged wheel that moved estimates by twenty points
+18:50 Negotiation: Experts fall for it too
+22:41 Negotiation: Why weird numbers beat round numbers
+25:21 Negotiation: Your real power is your backup plan
+27:55 Negotiation: The FBI toolkit for everyday deals
+33:02 Jet Engines: Metal sitting in gas hotter than its own melting point
+34:22 Jet Engines: Suck, squeeze, bang, blow, and the giant front fan
+37:38 Jet Engines: Single crystals and microscopic air shields
+40:06 Jet Engines: Thawed chickens, explosive blades and bending wings
+43:23 Jet Engines: Why flying is so safe]]></description>
+      <itunes:summary><![CDATA[How market makers, order books and ETF arbitrage quietly set every share price; the psychology of negotiation from rigged wheels and weird numbers to BATNA and FBI tactics; and how jet engine turbine blades survive gas hotter than their own melting point while commercial aviation became absurdly safe.
+
+Chapters:
+00:00 Stock Market: The firm that lost money once in five years
+01:37 Stock Market: Who actually sets a share price
+05:45 Stock Market: The market makers and the three-hundred-million-dollar ditch
+10:47 Stock Market: How an ETF stays glued to the index
+14:44 Stock Market: What this means when you press buy
+17:16 Negotiation: The rigged wheel that moved estimates by twenty points
+18:50 Negotiation: Experts fall for it too
+22:41 Negotiation: Why weird numbers beat round numbers
+25:21 Negotiation: Your real power is your backup plan
+27:55 Negotiation: The FBI toolkit for everyday deals
+33:02 Jet Engines: Metal sitting in gas hotter than its own melting point
+34:22 Jet Engines: Suck, squeeze, bang, blow, and the giant front fan
+37:38 Jet Engines: Single crystals and microscopic air shields
+40:06 Jet Engines: Thawed chickens, explosive blades and bending wings
+43:23 Jet Engines: Why flying is so safe]]></itunes:summary>
+      <pubDate>Mon, 21 Dec 2026 02:43:59 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/ac1f12299b06c8a76bc705d7.mp3" length="23624233" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep15-ac1f12299b06c8a76bc705d7</guid>
+      <itunes:duration>00:49:13</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Blueprint: Exam-Prep Study Guides &amp; Question Banks (Part 1 of 3): The Proof and Finding the Pain</title>
+      <description><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/c0ba87a00ca5acc8b417fffd.html
+Part 1 of 3 on building a remote, self-serve exam-prep study guide and original practice question bank past A$250K/year, breaking down three verified founders (Pat Flynn's GreenExamAcademy, Achievable, and Magoosh) plus a solo year-one reality check. Then get the exact legal red lines, official pass-rate and Reddit/Amazon/Udemy research queries, a 6-column scoring sheet comparing three real 2026 exams, and a copyable 14-day validation sprint before you write a full question bank.
+
+Chapters:
+00:00 Cold open: the exam you have to pass
+00:35 Proof 1: Pat Flynn and the study-notes blog
+04:32 Proof 2: Achievable and the zero-paid-ads ramp
+06:58 Proof 3: Magoosh and why paid ads failed first
+09:15 What the three have in common and the reality check
+10:27 The unit economics of exam prep
+13:33 What makes an exam a great target and the legal red line
+20:50 Where to hunt for exam pain: official stats and Reddit
+25:21 Detective work: Amazon reviews, Udemy Q&A, YouTube and Facebook
+28:42 Keyword tools and proving search demand
+33:23 The six-column scoring sheet: three real exams scored side by side
+38:08 Validate before you write three hundred questions
+43:40 Reading your results and avoiding the four early traps
+46:55 Your seven-day setup sprint
+49:28 Coming up in Part 2 and Part 3]]></description>
+      <itunes:summary><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/c0ba87a00ca5acc8b417fffd.html
+Part 1 of 3 on building a remote, self-serve exam-prep study guide and original practice question bank past A$250K/year, breaking down three verified founders (Pat Flynn's GreenExamAcademy, Achievable, and Magoosh) plus a solo year-one reality check. Then get the exact legal red lines, official pass-rate and Reddit/Amazon/Udemy research queries, a 6-column scoring sheet comparing three real 2026 exams, and a copyable 14-day validation sprint before you write a full question bank.
+
+Chapters:
+00:00 Cold open: the exam you have to pass
+00:35 Proof 1: Pat Flynn and the study-notes blog
+04:32 Proof 2: Achievable and the zero-paid-ads ramp
+06:58 Proof 3: Magoosh and why paid ads failed first
+09:15 What the three have in common and the reality check
+10:27 The unit economics of exam prep
+13:33 What makes an exam a great target and the legal red line
+20:50 Where to hunt for exam pain: official stats and Reddit
+25:21 Detective work: Amazon reviews, Udemy Q&A, YouTube and Facebook
+28:42 Keyword tools and proving search demand
+33:23 The six-column scoring sheet: three real exams scored side by side
+38:08 Validate before you write three hundred questions
+43:40 Reading your results and avoiding the four early traps
+46:55 Your seven-day setup sprint
+49:28 Coming up in Part 2 and Part 3]]></itunes:summary>
+      <pubDate>Sun, 20 Dec 2026 15:17:03 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/bdb9684e3c46e36a21ea2146.mp3" length="24060369" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep14-bdb9684e3c46e36a21ea2146</guid>
+      <itunes:duration>00:50:08</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Plague That Doubled Wages, How Your Heart's Two Pumps Work + Why the Ground Snaps in Earthquakes</title>
+      <description><![CDATA[How the Black Death made workers scarce and roughly doubled their wages, how your heart's two pumps and built-in spark plug work (and why a heart attack isn't a cardiac arrest), and why the ground snaps in earthquakes and tsunamis, plus the ten-year-old whose geography lesson saved about a hundred lives on Boxing Day 2004.
+
+Chapters:
+00:00 Black Death: Twelve ships in Messina
+01:04 Black Death: Where it came from
+02:45 Black Death: How plague kills
+04:14 Black Death: Life inside the mortality
+06:08 Black Death: The great labour shortage
+07:55 Black Death: The law that tried to freeze wages
+09:36 Black Death: The revolt
+11:10 Black Death: The great divergence
+12:26 Black Death: What else it left behind
+13:44 Black Death: What we can take from it
+15:14 Black Death: Wrap-up
+15:56 Heart: The doctor who catheterised himself
+17:11 Heart: The numbers
+18:02 Heart: Two pumps in one
+19:45 Heart: The built-in spark plug
+21:24 Heart: The heart's own fuel lines
+22:06 Heart: What a heart attack really is
+24:06 Heart: How doctors open the pipe
+25:11 Heart: Heart attack versus cardiac arrest
+26:26 Heart: Knowing the warning signs
+28:00 Heart: What to do if someone collapses
+30:00 Heart: Looking after the pump
+31:36 Heart: Wrap-up
+32:30 Earthquakes: The girl on the beach
+33:53 Earthquakes: The idea everyone laughed at
+35:23 Earthquakes: A cracked eggshell
+36:35 Earthquakes: Why the ground snaps
+37:35 Earthquakes: The waves you feel
+39:04 Earthquakes: What the magnitude number means
+40:20 Earthquakes: How a quake makes a tsunami
+42:18 Earthquakes: Japan, twenty eleven
+43:37 Earthquakes: Why Australia shakes
+45:42 Earthquakes: Why we can't predict them
+46:57 Earthquakes: What to actually do
+49:31 Earthquakes: Wrap-up]]></description>
+      <itunes:summary><![CDATA[How the Black Death made workers scarce and roughly doubled their wages, how your heart's two pumps and built-in spark plug work (and why a heart attack isn't a cardiac arrest), and why the ground snaps in earthquakes and tsunamis, plus the ten-year-old whose geography lesson saved about a hundred lives on Boxing Day 2004.
+
+Chapters:
+00:00 Black Death: Twelve ships in Messina
+01:04 Black Death: Where it came from
+02:45 Black Death: How plague kills
+04:14 Black Death: Life inside the mortality
+06:08 Black Death: The great labour shortage
+07:55 Black Death: The law that tried to freeze wages
+09:36 Black Death: The revolt
+11:10 Black Death: The great divergence
+12:26 Black Death: What else it left behind
+13:44 Black Death: What we can take from it
+15:14 Black Death: Wrap-up
+15:56 Heart: The doctor who catheterised himself
+17:11 Heart: The numbers
+18:02 Heart: Two pumps in one
+19:45 Heart: The built-in spark plug
+21:24 Heart: The heart's own fuel lines
+22:06 Heart: What a heart attack really is
+24:06 Heart: How doctors open the pipe
+25:11 Heart: Heart attack versus cardiac arrest
+26:26 Heart: Knowing the warning signs
+28:00 Heart: What to do if someone collapses
+30:00 Heart: Looking after the pump
+31:36 Heart: Wrap-up
+32:30 Earthquakes: The girl on the beach
+33:53 Earthquakes: The idea everyone laughed at
+35:23 Earthquakes: A cracked eggshell
+36:35 Earthquakes: Why the ground snaps
+37:35 Earthquakes: The waves you feel
+39:04 Earthquakes: What the magnitude number means
+40:20 Earthquakes: How a quake makes a tsunami
+42:18 Earthquakes: Japan, twenty eleven
+43:37 Earthquakes: Why Australia shakes
+45:42 Earthquakes: Why we can't predict them
+46:57 Earthquakes: What to actually do
+49:31 Earthquakes: Wrap-up]]></itunes:summary>
+      <pubDate>Thu, 17 Dec 2026 02:45:00 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/ab8390201bc124cf413b1b4d.mp3" length="24226302" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep13-ab8390201bc124cf413b1b4d</guid>
+      <itunes:duration>00:50:28</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Blueprint: The Niche Template Business (Part 3 of 3): Low-Touch Support, the Real Numbers and Your Grok Bot Team</title>
+      <description><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/fe123273f8a4c541a3c4514d.html\nThe final part of the template business blueprint. It covers a refund policy that fits Australian consumer law, self-serve help that keeps customer emails near zero, and a firm no-custom rule. Then the real costs, an example month, milestones and the five numbers to check every Friday, followed by the risks, why most people quit and the kill criteria. Last, the full six-bot Grok Bot team with copyable prompts and routines.
+
+Chapters:
+00:00 Previously, and what today finishes
+00:52 The refund policy, written once
+04:31 Self-serve help that answers before they ask
+09:11 Shipping updates without creating emails
+10:42 The no-custom rule
+13:19 What it costs to start and run
+15:44 An example month, worked through
+17:24 The milestones and a realistic timeline
+21:14 The five numbers to check every week
+25:20 The risks
+29:33 Why most people fail, and the kill criteria
+33:10 How a Grok Bot team works
+34:45 Bot one: Market Research Bot
+36:28 Bot two: Product Builder Bot
+38:05 Bot three: Listing and SEO Bot
+39:32 Bot four: Content and Ads Bot
+41:01 Bot five: Support-FAQ Bot
+42:20 Bot six: Numbers Bot
+44:03 One weekly review that pulls it together
+45:08 When a bot gets it wrong
+46:31 Your first thirty days with the team
+48:24 Your weekly rhythm with the team]]></description>
+      <itunes:summary><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/fe123273f8a4c541a3c4514d.html\nThe final part of the template business blueprint. It covers a refund policy that fits Australian consumer law, self-serve help that keeps customer emails near zero, and a firm no-custom rule. Then the real costs, an example month, milestones and the five numbers to check every Friday, followed by the risks, why most people quit and the kill criteria. Last, the full six-bot Grok Bot team with copyable prompts and routines.
+
+Chapters:
+00:00 Previously, and what today finishes
+00:52 The refund policy, written once
+04:31 Self-serve help that answers before they ask
+09:11 Shipping updates without creating emails
+10:42 The no-custom rule
+13:19 What it costs to start and run
+15:44 An example month, worked through
+17:24 The milestones and a realistic timeline
+21:14 The five numbers to check every week
+25:20 The risks
+29:33 Why most people fail, and the kill criteria
+33:10 How a Grok Bot team works
+34:45 Bot one: Market Research Bot
+36:28 Bot two: Product Builder Bot
+38:05 Bot three: Listing and SEO Bot
+39:32 Bot four: Content and Ads Bot
+41:01 Bot five: Support-FAQ Bot
+42:20 Bot six: Numbers Bot
+44:03 One weekly review that pulls it together
+45:08 When a bot gets it wrong
+46:31 Your first thirty days with the team
+48:24 Your weekly rhythm with the team]]></itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 15:10:12 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/d61c51f2b900013f0709983e.mp3" length="23914292" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep12-d61c51f2b900013f0709983e</guid>
+      <itunes:duration>00:49:49</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Apollo 13's Fight to Get Home, How Encryption Keeps Your Secrets + Why Smart People Fall for Scams</title>
+      <description><![CDATA[How Apollo 13's crew got home after an oxygen tank blew up on the way to the Moon, using duct tape, cardboard and maths done by hand. How encryption lets strangers agree on a secret in public, and the brain shortcuts scammers use to fool smart people.
+
+Chapters:
+00:00 Apollo 13: A bang, two hundred thousand miles from home
+01:04 Apollo 13: The ship and the crew
+03:14 Apollo 13: A tank with a secret history
+06:00 Apollo 13: The ship is dying
+07:37 Apollo 13: The long way home
+09:26 Apollo 13: Cold, thirsty and breathing poison
+11:35 Apollo 13: Bringing a frozen ship back to life
+13:16 Apollo 13: Four minutes of silence
+14:53 Apollo 13: What we can steal from Mission Control
+16:39 Apollo 13: Wrap-up
+17:31 Encryption: A puzzle in a magazine
+18:25 Encryption: Secret codes for two thousand years
+20:13 Encryption: The paint trick
+22:12 Encryption: A padlock anyone can close
+24:16 Encryption: What happens when you see the padlock
+25:48 Encryption: Signatures, and the day the ID cards were forged
+27:51 Encryption: Your password isn't stored
+28:50 Encryption: End to end, and who can read your messages
+29:41 Encryption: The quantum threat
+30:46 Encryption: Four habits that use the maths properly
+32:29 Encryption: Wrap-up
+33:11 Scams: The man who sold the Eiffel Tower
+34:19 Scams: The size of it
+35:14 Scams: Your brain's shortcuts
+37:19 Scams: The hot brain
+38:35 Scams: Why scam emails are so obviously fake
+39:38 Scams: The modern playbook
+42:01 Scams: Why victims keep paying
+44:26 Scams: When the face on the call is fake
+45:18 Scams: How to make yourself a hard target
+47:39 Scams: If it's already happened
+48:46 Scams: Wrap-up]]></description>
+      <itunes:summary><![CDATA[How Apollo 13's crew got home after an oxygen tank blew up on the way to the Moon, using duct tape, cardboard and maths done by hand. How encryption lets strangers agree on a secret in public, and the brain shortcuts scammers use to fool smart people.
+
+Chapters:
+00:00 Apollo 13: A bang, two hundred thousand miles from home
+01:04 Apollo 13: The ship and the crew
+03:14 Apollo 13: A tank with a secret history
+06:00 Apollo 13: The ship is dying
+07:37 Apollo 13: The long way home
+09:26 Apollo 13: Cold, thirsty and breathing poison
+11:35 Apollo 13: Bringing a frozen ship back to life
+13:16 Apollo 13: Four minutes of silence
+14:53 Apollo 13: What we can steal from Mission Control
+16:39 Apollo 13: Wrap-up
+17:31 Encryption: A puzzle in a magazine
+18:25 Encryption: Secret codes for two thousand years
+20:13 Encryption: The paint trick
+22:12 Encryption: A padlock anyone can close
+24:16 Encryption: What happens when you see the padlock
+25:48 Encryption: Signatures, and the day the ID cards were forged
+27:51 Encryption: Your password isn't stored
+28:50 Encryption: End to end, and who can read your messages
+29:41 Encryption: The quantum threat
+30:46 Encryption: Four habits that use the maths properly
+32:29 Encryption: Wrap-up
+33:11 Scams: The man who sold the Eiffel Tower
+34:19 Scams: The size of it
+35:14 Scams: Your brain's shortcuts
+37:19 Scams: The hot brain
+38:35 Scams: Why scam emails are so obviously fake
+39:38 Scams: The modern playbook
+42:01 Scams: Why victims keep paying
+44:26 Scams: When the face on the call is fake
+45:18 Scams: How to make yourself a hard target
+47:39 Scams: If it's already happened
+48:46 Scams: Wrap-up]]></itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 02:48:11 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/ac92dfb6ffa247dd0f0d557a.mp3" length="23873541" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep11-ac92dfb6ffa247dd0f0d557a</guid>
+      <itunes:duration>00:49:44</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Blueprint: The Niche Template Business (Part 2 of 3): Designing, Pricing, Tools and Launch</title>
+      <description><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/fe123273f8a4c541a3c4514d.html
+Part 2 of the niche template blueprint: a three-tab version one that never breaks, a price ladder with the bundle in the middle, the exact tool stack and fees, Australian basics, and an eight-week launch plan across YouTube, Etsy, Reddit, email, affiliates and small ads.
+
+Chapters:
+00:00 Previously, and what today builds
+00:42 Our worked example niche
+01:46 Version one: what goes in, what stays out
+04:04 Inputs that never break
+05:44 One template for every country
+08:04 Making it foolproof without you
+10:16 Five design mistakes that create support emails
+11:32 Delivery: the copy link and the PDF
+13:28 The price ladder and the bundle
+15:55 The offer: founding price, guarantee and upsells
+17:46 The sales page, section by section
+20:50 The tool stack: building it
+22:33 The tool stack: where to sell and take payments
+25:34 The tool stack: site, email, design and analytics
+28:22 Australian basics, briefly
+30:32 Platforms: match the channel to the buyer
+31:48 Organic: YouTube tutorials and search
+34:05 The Etsy listing that converts
+36:10 Communities: Reddit and Facebook groups, done right
+38:05 Pinterest and short video, if your buyer scrolls
+38:55 The email sequence that sells while you sleep
+41:43 Affiliates and partnerships
+43:30 Paid ads: small, late and with a stop rule
+44:59 Launch tactics that build momentum
+46:24 The week-by-week launch plan
+49:09 Coming up in Part 3]]></description>
+      <itunes:summary><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/fe123273f8a4c541a3c4514d.html
+Part 2 of the niche template blueprint: a three-tab version one that never breaks, a price ladder with the bundle in the middle, the exact tool stack and fees, Australian basics, and an eight-week launch plan across YouTube, Etsy, Reddit, email, affiliates and small ads.
+
+Chapters:
+00:00 Previously, and what today builds
+00:42 Our worked example niche
+01:46 Version one: what goes in, what stays out
+04:04 Inputs that never break
+05:44 One template for every country
+08:04 Making it foolproof without you
+10:16 Five design mistakes that create support emails
+11:32 Delivery: the copy link and the PDF
+13:28 The price ladder and the bundle
+15:55 The offer: founding price, guarantee and upsells
+17:46 The sales page, section by section
+20:50 The tool stack: building it
+22:33 The tool stack: where to sell and take payments
+25:34 The tool stack: site, email, design and analytics
+28:22 Australian basics, briefly
+30:32 Platforms: match the channel to the buyer
+31:48 Organic: YouTube tutorials and search
+34:05 The Etsy listing that converts
+36:10 Communities: Reddit and Facebook groups, done right
+38:05 Pinterest and short video, if your buyer scrolls
+38:55 The email sequence that sells while you sleep
+41:43 Affiliates and partnerships
+43:30 Paid ads: small, late and with a stop rule
+44:59 Launch tactics that build momentum
+46:24 The week-by-week launch plan
+49:09 Coming up in Part 3]]></itunes:summary>
+      <pubDate>Tue, 15 Dec 2026 14:51:32 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/f5fc24030fc6af619ded0e40.mp3" length="23939788" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep10-f5fc24030fc6af619ded0e40</guid>
+      <itunes:duration>00:49:52</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>How Chatbots Really Think, the Steel Box That Shrank the World + Your Gut's Hotline to Your Brain</title>
+      <description><![CDATA[Why ChatGPT sounds so sure even when it's wrong, and how chatbots really work. How a plain steel box cut shipping costs by 95% and rewired the world economy. And the hotline between your gut and your brain, starting with the Perth doctor who drank bacteria to prove a point.
+
+Chapters:
+00:00 Chatbots: The lawyer who trusted a chatbot
+01:06 Chatbots: It's a guessing machine
+02:28 Chatbots: Tokens, the model's alphabet
+03:55 Chatbots: Attention, the twenty seventeen breakthrough
+05:40 Chatbots: Training, reading the internet with a red pen
+07:03 Chatbots: Teaching it manners
+08:12 Chatbots: Why it makes things up
+10:11 Chatbots: Good at some jobs, hopeless at others
+12:34 Chatbots: How the newer ones fight back
+13:45 Chatbots: Using it like a pro
+15:54 Chatbots: Wrap-up
+16:41 The Box: Five dollars eighty-six a ton
+17:40 The Box: The world before the box
+18:58 The Box: The trucker who hated waiting
+20:12 The Box: How a container system actually works
+21:54 The Box: Follow one box
+24:56 The Box: The fight over a standard
+26:06 The Box: Vietnam, and the accidental trade route
+27:10 The Box: What it did to the world
+28:50 The Box: When the box breaks
+29:51 The Box: The empty box problem
+31:05 The Box: What Ben can take from it
+32:41 The Box: Wrap-up
+33:34 Gut and Brain: The Perth doctor who drank the bacteria
+34:43 Gut and Brain: Meet the passengers
+36:19 Gut and Brain: Your first microbes
+38:24 Gut and Brain: Your second brain
+39:47 Gut and Brain: The serotonin surprise
+40:39 Gut and Brain: Why stress hits your stomach
+42:18 Gut and Brain: The mouse experiments
+43:55 Gut and Brain: What's proven in humans, and what isn't
+45:32 Gut and Brain: What actually changes your gut
+47:16 Gut and Brain: Feeding your passengers
+49:03 Gut and Brain: Wrap-up]]></description>
+      <itunes:summary><![CDATA[Why ChatGPT sounds so sure even when it's wrong, and how chatbots really work. How a plain steel box cut shipping costs by 95% and rewired the world economy. And the hotline between your gut and your brain, starting with the Perth doctor who drank bacteria to prove a point.
+
+Chapters:
+00:00 Chatbots: The lawyer who trusted a chatbot
+01:06 Chatbots: It's a guessing machine
+02:28 Chatbots: Tokens, the model's alphabet
+03:55 Chatbots: Attention, the twenty seventeen breakthrough
+05:40 Chatbots: Training, reading the internet with a red pen
+07:03 Chatbots: Teaching it manners
+08:12 Chatbots: Why it makes things up
+10:11 Chatbots: Good at some jobs, hopeless at others
+12:34 Chatbots: How the newer ones fight back
+13:45 Chatbots: Using it like a pro
+15:54 Chatbots: Wrap-up
+16:41 The Box: Five dollars eighty-six a ton
+17:40 The Box: The world before the box
+18:58 The Box: The trucker who hated waiting
+20:12 The Box: How a container system actually works
+21:54 The Box: Follow one box
+24:56 The Box: The fight over a standard
+26:06 The Box: Vietnam, and the accidental trade route
+27:10 The Box: What it did to the world
+28:50 The Box: When the box breaks
+29:51 The Box: The empty box problem
+31:05 The Box: What Ben can take from it
+32:41 The Box: Wrap-up
+33:34 Gut and Brain: The Perth doctor who drank the bacteria
+34:43 Gut and Brain: Meet the passengers
+36:19 Gut and Brain: Your first microbes
+38:24 Gut and Brain: Your second brain
+39:47 Gut and Brain: The serotonin surprise
+40:39 Gut and Brain: Why stress hits your stomach
+42:18 Gut and Brain: The mouse experiments
+43:55 Gut and Brain: What's proven in humans, and what isn't
+45:32 Gut and Brain: What actually changes your gut
+47:16 Gut and Brain: Feeding your passengers
+49:03 Gut and Brain: Wrap-up]]></itunes:summary>
+      <pubDate>Mon, 14 Dec 2026 02:49:07 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/b48731f710d701d5d0006ee3.mp3" length="24045947" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep09-b48731f710d701d5d0006ee3</guid>
+      <itunes:duration>00:50:06</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Blueprint: The Niche Template Business (Part 1 of 3): The Proof and Finding the Pain</title>
+      <description><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/fe123273f8a4c541a3c4514d.html
+
+Three real founders who made six and seven figures selling simple spreadsheet and Notion templates, then exactly how to find a pain worth solving, score it, and prove people will pay before you build. Part 1 of 3.
+
+Chapters:
+00:00 Cold open: one file, sold thousands of times
+01:13 Proof 1: Thomas Frank and the million-dollar year
+05:41 Proof 2: Easlo, the twenty-year-old who never ran an ad
+08:53 Proof 3: Emily McDermott and the colourful spreadsheet
+12:29 What the three have in common
+14:32 The reality check: what a small shop looks like
+16:23 The maths of one template sale
+19:38 Finding the pain: where to listen
+22:49 Reading reviews like a detective
+24:34 Keyword tools and scoring demand
+28:25 Let AI do the research grind
+30:08 Where your buyers actually hang out
+31:58 Three niches for Ben, scored
+36:05 Other seller pains worth testing
+37:50 Validate before you build
+42:09 A Reddit post that helps first
+43:58 The landing page, line by line
+45:53 Reading your test results
+48:09 Your first seven days
+50:01 Coming up in Part 2]]></description>
+      <itunes:summary><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/fe123273f8a4c541a3c4514d.html
+
+Three real founders who made six and seven figures selling simple spreadsheet and Notion templates, then exactly how to find a pain worth solving, score it, and prove people will pay before you build. Part 1 of 3.
+
+Chapters:
+00:00 Cold open: one file, sold thousands of times
+01:13 Proof 1: Thomas Frank and the million-dollar year
+05:41 Proof 2: Easlo, the twenty-year-old who never ran an ad
+08:53 Proof 3: Emily McDermott and the colourful spreadsheet
+12:29 What the three have in common
+14:32 The reality check: what a small shop looks like
+16:23 The maths of one template sale
+19:38 Finding the pain: where to listen
+22:49 Reading reviews like a detective
+24:34 Keyword tools and scoring demand
+28:25 Let AI do the research grind
+30:08 Where your buyers actually hang out
+31:58 Three niches for Ben, scored
+36:05 Other seller pains worth testing
+37:50 Validate before you build
+42:09 A Reddit post that helps first
+43:58 The landing page, line by line
+45:53 Reading your test results
+48:09 Your first seven days
+50:01 Coming up in Part 2]]></itunes:summary>
+      <pubDate>Sun, 13 Dec 2026 15:15:10 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/e56aae2ed0ce04b0e45a46b0.mp3" length="24352940" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep08-e56aae2ed0ce04b0e45a46b0</guid>
+      <itunes:duration>00:50:44</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
