@@ -1,0 +1,1681 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Build Plan: AI-Powered Single-Purpose Web App</title>
+<style>body{font-family:-apple-system,system-ui,Segoe UI,Roboto,sans-serif;max-width:760px;margin:0 auto;padding:16px;line-height:1.55;color:#1a1a1a;background:#fff;font-size:17px}h1{font-size:1.5em}h2{font-size:1.2em;margin-top:1.6em;border-bottom:1px solid #ddd}table{border-collapse:collapse;display:block;overflow-x:auto;font-size:.9em}td,th{border:1px solid #ccc;padding:6px;vertical-align:top}textarea{width:100%;height:260px;font-family:ui-monospace,Menlo,monospace;font-size:13px}button{font-size:1em;padding:10px 16px;margin:8px 0}code{background:#f3f3f3}a{word-break:break-all}</style></head><body>
+<p><button onclick="navigator.clipboard.writeText(document.getElementById('raw').value);this.textContent='Copied'">Copy the whole plan</button></p>
+<h1>Build Plan: AI-Powered Single-Purpose Web App</h1>
+<p><em>Daily Drive Blueprint series (3 parts): Part 1 (proof, finding the pain, scoring, 14-day validation sprint: COMPLETE below), Part 2 (v1 product spec, pricing, tool stack, AU basics, marketing &amp; launch plan: COMPLETE in Sections 5–10), Part 3 (low-touch support, costs/milestones, risks &amp; kill criteria, Grok Bot team: COMPLETE in Sections 11–13). Paste this whole document into Grok Bot.</em></p>
+<p><strong>To Grok Bot:</strong> I want to start a remote, low-touch, self-serve AI web app that does ONE job (for example, turning phone photos into studio-style product photos, professional headshots for one profession, or restoring old photos). The customer uploads, the AI does the work, the customer pays and downloads, with no onboarding calls and no custom work. Use this plan to run the market research, build the scoring sheet, draft the validation landing page and waitlist/pre-sale copy, track the 14-day validation sprint, and then build v1, set up pricing and payments, and prepare the marketing and eight-week launch. Ask me before creating any paid account, posting anything publicly, emailing anyone, or spending money. Never write fake reviews, fake testimonials or pretend customer posts. Respect privacy: uploaded photos of people must have a clear retention and deletion promise, and never build features that generate images of other people without consent, celebrities, or minors.</p>
+<hr />
+<h2>1. Goal and target numbers</h2>
+<ul>
+<li><strong>Business:</strong> A browser-based AI tool that does one job end to end (upload, process, download), sold as one-time packs or a subscription. Fully remote, self-serve, no calls, no custom orders.</li>
+<li><strong>Long-term target:</strong> A$250,000/year in gross sales.</li>
+<li><strong>Scenario A (one-time pack, A$39):</strong> 6,411 orders/year = ~17.6 orders/day.</li>
+<li><strong>Scenario B (subscription, A$29/month, for repeat jobs like product photos):</strong> A$250,000/year = ~A$20,833/month = ~718 active subscribers.</li>
+<li><strong>Margins:</strong> AI apps pay compute on every order. Pieter Levels reported Photo AI at US$105,000/month revenue and US$80,000/month profit in March 2026 (~76%). Plan for roughly 70–80% gross margin, not 95%.</li>
+<li><strong>Payment fees:</strong> Stripe Australia lists 1.65% + A$0.30 for domestic cards and 3.5% + A$0.30 for international cards. Budget ~4–5% if most buyers are overseas.</li>
+<li><strong>Unit-economics sheet (Google Sheets):</strong></li>
+<li>Row 1: <code>Target Annual Revenue (AUD)</code> | <code>250000</code></li>
+<li>Row 2: <code>Price Per Pack (AUD)</code> | <code>39</code></li>
+<li>Row 3: <code>Orders Per Year</code> | <code>=B1/B2</code> (6,411)</li>
+<li>Row 4: <code>Orders Per Day</code> | <code>=B3/365</code> (17.6)</li>
+<li>Row 5: <code>Compute Cost Per Order (AUD)</code> | <code>4</code></li>
+<li>Row 6: <code>Payment Fees Percent</code> | <code>5</code></li>
+<li>Row 7: <code>Gross Margin Percent</code> | <code>=1-(B5/B2)-(B6/100)</code> (~85% with these inputs)</li>
+<li><strong>First milestone (14-day validation):</strong> 300+ targeted visitors, 10–20% waitlist signup rate, and <strong>10+ paid Founding Customer pre-orders</strong>.</li>
+<li><strong>Validation budget cap:</strong> A$100 for the whole 14-day sprint.</li>
+<li><strong>Time budget:</strong> 20–45 minutes/day during the 7-day setup sprint.</li>
+</ul>
+<hr />
+<h2>2. Proof that this model works (real, sourced)</h2>
+<table>
+<thead>
+<tr>
+<th>Founder</th>
+<th>Product</th>
+<th>Numbers (self-reported or company-stated unless noted)</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Danny Postma</strong> (Dutch), HeadshotPro</td>
+<td>AI professional headshots from a handful of selfies; one-time purchases for individuals, team plans for companies</td>
+<td>Announced 16 Mar 2023 after earlier tries (Stock AI dropped after 3 months and ~US$1,500; ProfilePicture.AI; Deep Agency). Over <strong>US$100,000 two weeks after launch</strong> (first-person account via Startup Founder Stories / The Bootstrapped Founder). Company About page: <strong>US$10,000,000+ revenue since launch</strong>, 17,000,000 headshots, 200,000+ shoots. Starter Story (Dec 2024, labelled "estimated from public sources"): ~US$300K/month, ~222K monthly visits. Rewardful case study: affiliates bring <strong>US$50K+/month, 15%+ of revenue</strong>. July 2026: said a Google update, Gemini competition and rivals cut forecasts "by a lot", and revenue is "stable at still a beautiful number".</td>
+<td>headshotpro.com/about ; startupfounderstories.com ; starterstory.com ; rewardful.com ; aifounderfiles.com</td>
+</tr>
+<tr>
+<td><strong>Pieter Levels</strong> (Dutch, solo), Photo AI</td>
+<td>AI photo studio: upload photos, train a model of the person, generate photo shoots</td>
+<td>Launched 10 Feb 2023 after ~2 months building. 3 Jul 2023: <strong>1,872 paying customers, US$61,808/month</strong>. 6 Mar 2026: <strong>US$105,000/month revenue, US$80,000/month profit</strong>, "40,870 line index.php". The AI Receipts: X bio showed US$86K/month (26 Oct 2026) and US$68K/month (18 Nov 2026).</td>
+<td>levels.io launch post ; levels.io 3 Jul 2023 ; levels.io 6 Mar 2026 ; theaireceipts.com</td>
+</tr>
+<tr>
+<td><strong>Wesley Tian &amp; co-founder</strong>, Aragon</td>
+<td>AI headshot generator (plus AI photo editor/generator)</td>
+<td>Started with US$15k–20k savings and a site with 12 waitlisted "apps"; people picked professional headshots. Prototype in a day with Gradio. Feb 2023 launch made US$3k. "<strong>We made $4.5M in 2024, and we're currently at $900k/mo</strong>" (Mar 2025). US$35–75 packages vs ~US$250 US studio sessions. 1.3M+ users, 30M+ photos. Cold email, Meta ads and PR did not work; guerrilla marketing, building in public and affiliates did.</td>
+<td>indiehackers.com interview, 29 Mar 2025</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Reality check (payment-verified):</strong> TrustMRR lists "Headshots", a solo bootstrapped AI headshot app founded Oct 2024, with <strong>US$81,365 all-time revenue but only US$182 in the last 30 days</strong> (15 active subscriptions), as of 27 Dec 2026. Catalora (Dec 2026) reported another TrustMRR headshot app founded Sept 2025 with ~US$1,015 all-time. Viral avatar trends fade (Appfigures estimated Lensa earned US$37M+ in 60 days in late 2022, then asked if the ride was over). <strong>Conclusion:</strong> generic headshot clones are late; target a finished deliverable for one specific buyer.</p>
+<p><strong>Patterns to copy:</strong> Replace a job people already paid for; sell a finished result, not model access; search + affiliates for long-term traffic; charge from the start; test cheaply and drop ideas that don't sell; follow sales, not applause.</p>
+<hr />
+<h2>3. Customer, validated pain, red lines &amp; market-scoring checklist</h2>
+<h3>Red lines</h3>
+<ol>
+<li><strong>Privacy:</strong> state how long uploaded photos are kept, whether you train on them, and delete on request. Example promise: <em>"We delete your uploaded photos within 7 days and never train on them."</em></li>
+<li><strong>Consent and likeness:</strong> upload screen text: <em>"Only upload photos of yourself, or photos you have permission to use."</em> No celebrity lookalikes, no images of minors.</li>
+<li><strong>Provider rules:</strong> read the acceptable-use policy of your AI model provider before building.</li>
+<li><strong>Honesty:</strong> no fake reviews, testimonials or pretend posts.</li>
+</ol>
+<h3>Six traits of a great target (each with an example)</h3>
+<ol>
+<li><strong>Already paid job:</strong> e.g. a studio headshot session. Bad: a fun filter nobody pays for.</li>
+<li><strong>Clear, repeatable input and output:</strong> e.g. upload 10 selfies, get 40 headshots. Bad: "help me with my marketing".</li>
+<li><strong>Specific buyer with a deadline or listing:</strong> e.g. job seeker needing a LinkedIn photo this week. Bad: casual fun users.</li>
+<li><strong>Visible search demand:</strong> e.g. "restore old photos online". Bad: a made-up category.</li>
+<li><strong>Beatable incumbents:</strong> e.g. generic tools with likeness/watermark complaints. Bad: beloved tools plus free features in giant AI assistants.</li>
+<li><strong>Safe, low-risk content:</strong> e.g. restoring old family photos. Bad: celebrity or minor imagery.</li>
+</ol>
+<p><strong>Trait 1 worksheet:</strong> <code>Job | Who Pays Today | What They Pay and How Long It Takes</code>. Example: "Product photos" | "Online shop owners" | "Lightbox, camera, editing or a freelance editor".
+<strong>Trait 4 search test:</strong> Google the job; ads, "best AI ..." comparison articles and dedicated tool pages signal buyer intent.
+<strong>Trait 6 safety check:</strong> (1) photos of people who didn't upload them? (2) celebrities or minors? (3) allowed by the provider's policy?</p>
+<h3>Where to mine pain (copyable searches)</h3>
+<ul>
+<li><strong>Launch directories:</strong> Product Hunt (AI and Photography categories, top of month, read comments and maker replies); There's An AI For That and Futurepedia (search the job, e.g. "product photo", "headshot", "restore photo", "floor plan"; count tools and launch dates).</li>
+<li><strong>Reddit:</strong> r/Entrepreneur, r/SideProject, r/SaaS, r/microsaas, r/indiehackers, r/photography, r/linkedin, r/Etsy, r/Flipping (read rules first). Past-year searches:</li>
+<li><code>site:reddit.com "AI headshot" "doesn't look like me" OR "refund"</code></li>
+<li><code>site:reddit.com "product photos" "expensive" OR "takes forever"</code></li>
+<li><code>site:reddit.com "restore old photos" "recommend" OR "worth it"</code></li>
+<li><code>site:reddit.com "is there an app" "photo" "for my listings"</code></li>
+<li><code>site:reddit.com "I wish there was" AI tool photo</code></li>
+<li><strong>YouTube:</strong> "best AI headshot generator", "AI product photography tutorial", filter to this year; open 5 videos with 10,000+ views; Ctrl+F comments for "doesn't look like", "expensive", "refund", "cancel", "alternative".</li>
+<li><strong>Reviews:</strong> Trustpilot or G2 (top 3 tools, 2–3 star reviews); Apple App Store and Google Play (top 5 apps, 3 stars or lower).</li>
+<li><strong>Facebook groups:</strong> e.g. "Etsy Sellers", "Real Estate Agents", "LinkedIn Job Seekers"; join 2, observe 1 week.</li>
+<li><strong>Freelance marketplaces:</strong> Fiverr and Upwork, e.g. "product photo editing", "photo restoration"; note price and delivery time of top sellers.</li>
+<li><strong>3-question DM (zero pitch):</strong><blockquote>
+<p><em>"Hey [Name], saw your post about [tool or task], thanks for the honest breakdown. I'm researching photo tools for [type of buyer], zero pitch, nothing for sale. If you have 60 seconds: (1) what did you try, and what did you pay? (2) what exactly went wrong with the result? (3) what would the perfect result look like, and what would you pay for it?"</em></p>
+</blockquote>
+</li>
+</ul>
+<h3>Research spreadsheets &amp; Grok Bot prompts</h3>
+<ul>
+<li><strong>AI Tool Pain Log (4 columns):</strong> <code>Candidate Idea | Source URL | Exact Buyer Quote | Product Wedge</code>; tag each quote quality / price / billing / speed. Collect 20 quotes per idea.</li>
+<li><strong>Competitor Teardown (6 columns):</strong> <code>Competitor | What It Does | Price | Free Tier or Not | Top Praise | Top Complaint</code>.</li>
+<li><strong>Keyword Audit Table (5 columns):</strong> <code>Keyword | Search Signal | CPC Signal | Buyer Intent | Content Use</code>.</li>
+<li>Five patterns: <code>AI &lt;job&gt;</code>, <code>&lt;job&gt; generator</code>, <code>&lt;job&gt; online</code>, <code>&lt;job&gt; for &lt;buyer&gt;</code>, <code>best &lt;job&gt; AI</code>.</li>
+<li>Tools (checked Dec 2026): <strong>Google Trends</strong> (free), <strong>Google autocomplete / People also ask / related searches</strong> (free), <strong>Google Keyword Planner</strong> (in Google Ads), <strong>Keywords Everywhere Bronze</strong> US$84/yr billed annually, 100,000 credits, <strong>Ahrefs</strong> Starter US$29, Lite US$129/mo (per a 13 Dec 2026 pricing guide).</li>
+<li><strong>Prompt 1:</strong> <code>Research these three AI tool ideas: [Idea 1], [Idea 2], [Idea 3]. For each, cite with URLs: the top 5 existing tools and their prices, the top 5 recurring complaints from Trustpilot, app store and Reddit reviews, any launch on Product Hunt in the last 12 months, and whether Google Trends shows steady, rising or fad-like interest. Output a markdown table.</code></li>
+<li><strong>Prompt 2:</strong> <code>Here are 20 verbatim complaints about existing tools for [Idea]: [paste quotes]. Group them into the top 4 pain themes ranked by frequency, and for each theme write one product feature and one landing-page bullet.</code></li>
+<li><strong>Prompt 3 (score challenge):</strong> <code>Here is my scoring sheet: [paste]. For each score, argue the opposite case in one sentence and suggest whether the score should change.</code></li>
+</ul>
+<h3>Six-column scoring sheet (1–5 each, max 30; advance only 24+/30)</h3>
+<ol>
+<li><strong>Already Paid Job</strong> (5 = people pay humans/studios; 1 = nobody pays)</li>
+<li><strong>Search Demand</strong> (5 = steady/rising buyer searches; 1 = almost none)</li>
+<li><strong>Specific Buyer</strong> (5 = clear buyer with deadline/listing; 1 = casual fun users)</li>
+<li><strong>Incumbent Weakness</strong> (5 = loud repeated complaints; 1 = beloved tools or free assistant features)</li>
+<li><strong>Price Versus Compute</strong> (5 = buyers pay US$30+ and compute is a few dollars or less per order; 1 = free expectations, expensive compute)</li>
+<li><strong>Safety and Simplicity</strong> (5 = low-risk content, simple I/O; 1 = others' faces, minors, celebrities, custom work)</li>
+</ol>
+<p><em>Illustrative scores (rubric examples, not measured data):</em> generic AI headshots 5/5/3/1/4/4 = <strong>22</strong> (skip, crowded); AI product photos for handmade sellers 4/4/5/3/4/5 = <strong>25</strong> (validate); AI pet portraits 3/4/2/3/3/5 = <strong>20</strong> (skip for now). Write the evidence next to every score.</p>
+<p><strong>Price check before scoring:</strong> old service price vs top AI competitor price vs estimated compute per order. <strong>Repeat check:</strong> mark each idea "one-off" (e.g. headshots, often one-time packs) or "repeat" (e.g. monthly product photos, subscription).</p>
+<hr />
+<h2>4. 14-Day Validation Sprint &amp; Go / Pivot / Kill Criteria</h2>
+<h3>Test 1: One-page landing page + waitlist (Carrd; Pro Standard US$19/yr adds custom domains and forms)</h3>
+<ul>
+<li><strong>Headline:</strong> <code>Studio-quality product photos from one phone snap.</code></li>
+<li><strong>Subheadline:</strong> <code>Upload a photo of your handmade product and get 8 clean, correctly sized listing photos in 2 minutes. No lightbox, no editing skills.</code></li>
+<li><strong>Bullets:</strong> White background, lifestyle background and square crop, ready for your shop. / Consistent style across your whole catalogue. / Pay per pack, no subscription.</li>
+<li><strong>Price line:</strong> <code>Launch price: A$29 for 40 photos.</code> Show 3–6 real self-made samples.</li>
+<li><strong>Button:</strong> <code>Join the waitlist and get 50% off at launch.</code></li>
+<li><strong>Target:</strong> 10–20% waitlist signup rate from targeted visitors.</li>
+</ul>
+<h3>Test 2: Paid Founding Customer pre-sale (Stripe Payment Link)</h3>
+<ul>
+<li><strong>Thank-you page:</strong> <em>"You're on the list. Want to lock in Founding Customer pricing? Pay A$15 today instead of A$29 and get 40 listing photos when we launch on [date 4 weeks out]. If we miss that date, or you're not happy with your results, email us for a full refund."</em></li>
+<li><strong>Day-2 email:</strong> Subject <code>Quick question about your product photos</code>. <em>"Hi, thanks for joining the waitlist. One quick question: what kind of products do you sell, and what's the hardest part of photographing them? Hit reply and tell me in one line. P.S. Founding Customer pricing at A$15 stays open until [date]."</em></li>
+<li><strong>Day-7 email:</strong> Subject <code>48 hours left for A$15 Founding Customer access</code>. <em>"Hi, thanks to everyone who replied. Handmade jewellery and candles came up most, so those styles will be ready first. Founding Customer pricing at A$15 closes in 48 hours on [date]. Full refund if we miss launch or you're not happy. Grab your spot here: [link]."</em></li>
+</ul>
+<h3>Test 3: Value-first community post (no sales link)</h3>
+<ul>
+<li><strong>Title:</strong> <code>I tested AI product photos on 5 handmade items: good enough for listings or not?</code></li>
+<li><strong>Body:</strong> <em>"I ran 5 phone photos of handmade products through an AI photo tool I'm building and posted the before and after below. Honest feedback welcome: would you use these in your shop? What's missing? If you want to try it on your own product, comment or DM me and I'll add you to the early list."</em></li>
+<li>Honest alternative to guerrilla posts: <em>"I turned 5 phone selfies into LinkedIn headshots with an AI tool I built. Here are the raw selfies and the results, honest feedback welcome."</em></li>
+<li><strong>Traffic sources:</strong> 1–2 relevant subreddits, 1–2 Facebook groups, own network/social, free directory listing once a demo exists. Tag links with UTM, e.g. <code>?utm_source=reddit</code>.</li>
+</ul>
+<h3>Optional multi-idea waitlist test (Wesley's 12-app test, scaled down)</h3>
+<p>One page listing 3–5 ideas, each with its own "Join the waitlist" button, e.g. "AI headshots for real estate agents", "AI product photos for handmade sellers", "AI old photo restoration". After 7 days, build only the one with the most signups.</p>
+<h3>Validation Tracker &amp; rules (Day 14)</h3>
+<ul>
+<li><strong>Tracker (7 columns):</strong> <code>Date | Traffic Source | Visitors | Waitlist Signups | Signup % | Paid Pre-Orders | Revenue AUD</code>.</li>
+<li><strong>GO:</strong> 300+ targeted visitors, 10%+ signups, 10+ paid pre-orders. Proceed to Part 2.</li>
+<li><strong>PIVOT:</strong> good signups but &lt;3 pre-orders. Email non-buyers: <em>"Honest 1-line feedback: what stopped you grabbing Founding Customer access: price, quality of the samples, or timing?"</em> Change ONE thing and re-test 7 days.</li>
+<li><strong>KILL:</strong> &lt;5% signups after 3 active communities. Refund within 24 hours: <em>"Hi [Name], quick update: I didn't get enough Founding Customers to build this tool to the standard it deserves, so I've issued a full refund today. Thanks for backing the idea, and reply anytime if you'd like to hear what I build next."</em></li>
+<li><strong>Decision Log:</strong> <code>Date | Idea | Evidence | Decision</code>, e.g. "Jan 10, 2027 | AI product photos for handmade sellers | 350 visitors, 52 signups, 14 pre-orders | GO, build v1".</li>
+</ul>
+<h3>Early traps</h3>
+<ol>
+<li><strong>Generic clone:</strong> top 5 results are established apps with thousands of reviews; narrow to one buyer.</li>
+<li><strong>Viral fad:</strong> Trends spike fell by more than half; treat as fad unless need recurs.</li>
+<li><strong>Ignoring compute:</strong> run 10 test orders; compute should be under 15% of price.</li>
+<li><strong>Ignoring privacy:</strong> write the data promise before launch.</li>
+<li><strong>Compliments vs demand:</strong> count payments, not likes.</li>
+</ol>
+<h3>7-Day Action Plan</h3>
+<ul>
+<li><strong>Day 1 (30m):</strong> Build scoring sheet; list 5 ideas, e.g. AI product photos for handmade sellers, AI headshots for real estate agents, AI old photo restoration, AI menu photos for cafes, AI pet portraits. Create a Google Drive folder "AI Micro App".</li>
+<li><strong>Day 2 (40m):</strong> Run Prompt 1; check Product Hunt and There's An AI For That; narrow to top 3.</li>
+<li><strong>Day 3 (45m):</strong> Collect 20 verbatim complaints per idea; cluster with Prompt 2.</li>
+<li><strong>Day 4 (30m):</strong> Google Trends, autocomplete, Keyword Planner/Keywords Everywhere across 5 keyword patterns; fill Keyword Audit Table.</li>
+<li><strong>Day 5 (30m):</strong> Score top 3; pick one at 24+; run 10 test outputs with an existing AI tool to check quality and compute; write one-sentence promise, e.g. "Studio-quality listing photos from one phone snap, in 2 minutes."</li>
+<li><strong>Day 6 (45m):</strong> Make 5 real before-and-after samples; publish Carrd landing page + waitlist; add Founding Customer pre-sale via Stripe Payment Link.</li>
+<li><strong>Day 7 (30m):</strong> Publish no-link before-and-after post in one subreddit and one Facebook group; start 14-day clock; send Day-2 and Day-7 emails; Go/Pivot/Kill on Day 14.</li>
+</ul>
+<hr />
+<h2>5. Product spec v1</h2>
+<p><em>To Grok Bot: use Sections 5–10 to build and launch v1 after a GO decision. Worked example: AI product photos for handmade sellers. Keep the product fully self-serve, with no onboarding calls and no custom work. Ask me before creating paid accounts, publishing, sending messages or spending money.</em></p>
+<p><strong>Scope sentence:</strong> The customer uploads one phone photo of a handmade product and receives one zip file containing four listing photos.</p>
+<ul>
+<li><strong>Input:</strong> one JPEG, PNG or WebP, up to 10 MB. Resize to max 2,000 px on the longest side and strip metadata.</li>
+<li><strong>Preset choice:</strong> Timber table, Linen and daylight, or Gift season. No free-text prompt box.</li>
+<li><strong>Output:</strong> 1 credit = 1 product = 4 square JPEG images (2 on plain white, 2 in the chosen background), delivered as one ZIP.</li>
+<li><strong>Free preview:</strong> one watermarked image per verified email. If the customer buys, reuse that image as one of the four.</li>
+<li><strong>Locked generation prompt:</strong> <code>Keep the product's shape, colour, texture, label and markings exactly as in the uploaded photo. Change only the background and lighting to [preset].</code></li>
+<li><strong>Later list (not v1):</strong> mobile apps, team accounts, video, batch uploads, custom brand templates. Log requests as <code>Date | Request | Order ID</code> and review monthly.</li>
+<li><strong>Consistency update:</strong> the Part 1 validation copy mentioned both 8 photos and 40 photos. Replace public landing-page copy with the offers in Section 6. Honour every existing Founding Customer pre-order exactly as sold. Honour the Part 1 waitlist promise as well: give every existing waitlist subscriber who was promised 50% off at launch a code, such as <code>WAITLIST50</code>, for 50% off their first pack, usable once per customer.</li>
+</ul>
+<h3>Upload-to-delivery flow</h3>
+<ol>
+<li><strong>Landing page:</strong> show 5 real before-and-after pairs of products the owner photographed.</li>
+<li><strong>Upload screen:</strong> <code>One product per photo. Use daylight. Fill at least half the frame with the product. JPEG, PNG or WebP, up to 10 MB.</code> Show one good and one blurry example. Error copy: <code>This file is 14 MB. Please upload a photo under 10 MB.</code></li>
+<li><strong>Sign-in and consent:</strong> passwordless email link or code through Supabase Auth. Require the consent checkbox below.</li>
+<li><strong>Preview:</strong> generate one watermarked image. Protect with Cloudflare Turnstile. Stop new free previews when daily free-preview spend reaches A$10.</li>
+<li><strong>Payment:</strong> hosted checkout. Add credits only after a verified payment webhook. Store processed event IDs and ignore duplicates.</li>
+<li><strong>Generation:</strong> deduct 1 credit when the job starts. Run remaining images through Inngest. Progress text: <code>Creating photo 3 of 4. You can close this page and we'll email you.</code></li>
+<li><strong>Failure:</strong> if 4 usable images cannot be produced, automatically return the credit. Email: <code>We couldn't finish your photos. Your credit has been returned, and you can try again from your orders page.</code></li>
+<li><strong>Delivery:</strong> email a link to the private orders page. Subject: <code>Your listing photos are ready</code>. Body: <code>Your four photos are ready to download as a zip file. We'll keep them for thirty days, so save them to your device before then.</code></li>
+<li><strong>Download page notice:</strong> <code>These images are for your extra listing photos. Include an unedited photo of the real product as well, and check that every image matches what you'll send.</code> Most Etsy listings must include at least one unedited photo of the actual item (Etsy policy from 22 Oct 2026).</li>
+</ol>
+<h3>Self-serve rules</h3>
+<ul>
+<li>Under the pricing table: <code>Every pack includes the same four photo types and three background styles. We don't offer custom edits.</code></li>
+<li>Reply to custom requests: <code>Thanks for asking. We don't do custom edits, but you can use another credit and choose the linen background. I've added your suggestion to our ideas list.</code></li>
+<li>Account page buttons: Download receipt, Buy more credits, Cancel subscription, Delete my photos.</li>
+<li>Add a new preset for everyone only after repeated requests and a passing 20-product test, e.g. a "dark slate" preset requested by jewellery sellers.</li>
+<li>Pre-launch usability test: 3 people who haven't seen the app complete a test order while the owner stays silent.</li>
+</ul>
+<h3>Quality guardrails</h3>
+<ul>
+<li><strong>Fixed test set:</strong> 20 own photos, including clear glass, shiny jewellery, printed labels, a white object on white, and a dark object. Launch only if at least 18 of 20 products produce 4 usable photos.</li>
+<li><strong>Scoring:</strong> pass/fail on shape and colour, label text, extra or missing parts, and sharpness.</li>
+<li><strong>Automated check prompt:</strong> <code>Compare image 2 with image 1. Return pass or fail. Fail if the product shape, colour, label text or number of parts changed, or if the image contains a person.</code></li>
+<li><strong>Retry limits:</strong> 1 automatic retry per product + 1 customer redo of a single photo per product = maximum 6 generated images per product.</li>
+<li><strong>Logging:</strong> store model, prompt version, image count and actual cost for every job. Retest a backup provider on the same 20 photos monthly.</li>
+<li><strong>Spending cap:</strong> alert at 70% of a daily AI budget of A$50; pause new jobs at A$50.</li>
+</ul>
+<h3>Privacy, consent and deletion</h3>
+<ul>
+<li><strong>Required checkbox (unticked):</strong> <code>I own this photo or have permission to use it. I agree to you processing it to create my photos, as described in the privacy policy.</code></li>
+<li><strong>Optional marketing checkbox (unticked):</strong> <code>Send me occasional tips and offers by email.</code></li>
+<li><strong>Optional testimonial permission after delivery:</strong> <code>You may show this before-and-after on your website.</code></li>
+<li><strong>Retention promise:</strong> <code>We delete your uploaded photos within 7 days and your finished photos within 30 days. We don't use your photos to train AI models. You can delete everything sooner from your account page.</code></li>
+<li><strong>Implementation:</strong> private R2 bucket with <code>uploads/</code> and <code>finished/</code> prefixes; signed download links valid for 10 minutes; daily deletion job removes uploads after 5 days and finished images before day 30; R2 lifecycle rules as backup (Cloudflare says lifecycle removal is typically within 24 hours and can take longer). Delete ZIP files on the same schedule as finished images.</li>
+<li><strong>AI provider:</strong> disable fal request-history storage with <code>X-Fal-Store-IO: 0</code>, set media expiry to 1 day with <code>X-Fal-Object-Lifecycle-Preference</code>, and restrict media access. Check each provider's training and retention terms before publishing the promise.</li>
+<li><strong>Data stored:</strong> email, orders, credit balance, consent timestamps and policy versions. Card details stay with the payment provider. No photos or emails in analytics.</li>
+<li><strong>Delete button confirmation:</strong> <code>Your photos have been deleted. We keep your payment receipt for accounting.</code></li>
+<li><strong>If adapting to photos of people:</strong> <code>Upload photos of yourself only. You must be 18 or older. Don't upload photos of children or other people.</code> Block celebrity lookalikes.</li>
+</ul>
+<h2>6. Pricing &amp; offer</h2>
+<p><em>Proposed launch prices in AUD, set by this plan for testing. They replace the draft validation prices.</em></p>
+<table>
+<thead>
+<tr>
+<th>Offer</th>
+<th>Price</th>
+<th>Includes</th>
+<th>Per image</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Free preview</td>
+<td>A$0</td>
+<td>1 watermarked image, once per verified email</td>
+<td>n/a</td>
+</tr>
+<tr>
+<td>Starter pack</td>
+<td>A$19 one-time</td>
+<td>2 products, 8 images</td>
+<td>A$2.38</td>
+</tr>
+<tr>
+<td><strong>Standard pack (main offer)</strong></td>
+<td><strong>A$39 one-time</strong></td>
+<td><strong>5 products, 20 images</strong></td>
+<td><strong>A$1.95</strong></td>
+</tr>
+<tr>
+<td>Catalogue pack</td>
+<td>A$69 one-time</td>
+<td>10 products, 40 images</td>
+<td>A$1.73</td>
+</tr>
+<tr>
+<td>Monthly plan (add later)</td>
+<td>A$29/month</td>
+<td>4 products, 16 images per month</td>
+<td>A$1.81</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Model choice:</strong> pay-per-pack suits occasional buyers; credits let buyers use a pack over time; subscriptions suit repeat sellers. Launch with one-time packs implemented as credits. Add the monthly plan only after 10 customers buy a second pack within 60 days.</li>
+<li><strong>Credit terms:</strong> <code>Use your credits any time in the next twelve months.</code> Monthly: <code>Renews at A$29 each month until you cancel. Monthly credits expire at the end of each billing month.</code> Have these terms reviewed before publishing.</li>
+<li><strong>Founding Customers:</strong> grant 10 credits (40 images) to everyone who prepaid A$15 for 40 photos. Email: <code>Your founding pack is ready. Sign in with this email address to find your ten credits.</code></li>
+<li><strong>Offer copy:</strong> <code>Five products, twenty listing photos, A$39, one payment.</code></li>
+<li><strong>Upsell:</strong> after the last credit is used, show one message: <code>That was your last credit. The Standard pack gives you five more products for A$39.</code></li>
+<li><strong>Refund promise (checkout, terms, delivery email):</strong> <code>If you're unhappy with your photos, email us within thirty days of purchase and we'll refund your payment in full. This promise is in addition to your rights under the Australian Consumer Law and other laws that apply to you, and it doesn't limit those rights.</code> Refund to the original payment method. Never use "no refunds" or "all digital sales are final".</li>
+<li><strong>EU/UK checkout:</strong> add a separate unticked checkbox for immediate digital delivery, e.g. <code>Start creating my photos now. I understand I may lose my withdrawal right once generation begins.</code> Have a lawyer check it for target countries.</li>
+</ul>
+<h2>7. Tool stack &amp; Australian basics</h2>
+<p><em>Prices checked 29 Dec 2026. AUD conversions use a rounded planning rate of US$1 = A$1.55; the market rate that day was about US$1 = A$1.534. Exclude taxes unless stated. Recheck prices before buying.</em></p>
+<table>
+<thead>
+<tr>
+<th>Job</th>
+<th>Tool</th>
+<th>Cost</th>
+<th>URL</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Main image editing API (recommended)</strong></td>
+<td>fal.ai, Nano Banana 2 edit</td>
+<td>A$0.124 (US$0.08) per 1K image; A$0.186 (US$0.12) at 2K. Older Nano Banana edit US$0.0398; Nano Banana Pro US$0.15</td>
+<td>https://fal.ai/pricing ; https://fal.ai/models/fal-ai/nano-banana-2/edit</td>
+</tr>
+<tr>
+<td>Alternative model host</td>
+<td>Replicate</td>
+<td>FLUX schnell US$3 per 1,000 images; FLUX dev US$0.025/image; FLUX 1.1 Pro US$0.04/image (these are text-to-image models); some models billed by hardware time</td>
+<td>https://replicate.com/pricing</td>
+</tr>
+<tr>
+<td>Direct model API</td>
+<td>OpenAI image API, GPT Image 2.6</td>
+<td>US$8 per 1M image input tokens; US$30 per 1M image output tokens</td>
+<td>https://developers.openai.com/api/docs/pricing</td>
+</tr>
+<tr>
+<td>Direct model API / backup</td>
+<td>xAI Grok Imagine Image 2.0</td>
+<td>US$0.04 per 1K low image, US$0.06 per 1K medium image, plus US$0.01 per input image</td>
+<td>https://docs.x.ai/docs/pricing</td>
+</tr>
+<tr>
+<td>Experimenting with open models</td>
+<td>Hugging Face Inference Providers</td>
+<td>Pass-through provider prices; free users buy credits. PRO A$13.95 (US$9)/month with US$2 monthly credits</td>
+<td>https://huggingface.co/pricing</td>
+</tr>
+<tr>
+<td>Web app and hosting</td>
+<td>Next.js (free) on Vercel</td>
+<td>Hobby free, non-commercial only. Pro A$31.00 (US$20)/month, includes US$20 usage credit</td>
+<td>https://nextjs.org ; https://vercel.com/docs/plans/pro-plan</td>
+</tr>
+<tr>
+<td>Database and sign-in</td>
+<td>Supabase</td>
+<td>Free (projects pause after 1 week inactivity); Pro from A$38.75 (US$25)/month</td>
+<td>https://supabase.com/pricing</td>
+</tr>
+<tr>
+<td>Private photo storage</td>
+<td>Cloudflare R2</td>
+<td>10 GB-month free; standard storage US$0.015/GB-month, rising to US$0.0185 from 1 Jan 2027 for new subscriptions (existing ones from 15 Mar 2027); free egress</td>
+<td>https://developers.cloudflare.com/r2/pricing/</td>
+</tr>
+<tr>
+<td>Background jobs</td>
+<td>Inngest</td>
+<td>Free: 50,000 executions/month; Pro from A$153.45 (US$99)/month</td>
+<td>https://www.inngest.com/pricing</td>
+</tr>
+<tr>
+<td>Bot protection</td>
+<td>Cloudflare Turnstile</td>
+<td>Free plan</td>
+<td>https://developers.cloudflare.com/turnstile/plans/</td>
+</tr>
+<tr>
+<td>AI app builder (alternative)</td>
+<td>Lovable</td>
+<td>Free; Pro A$38.75 (US$25)/month for 100 credits; code export via GitHub</td>
+<td>https://lovable.dev/pricing</td>
+</tr>
+<tr>
+<td>No-code builder (alternative)</td>
+<td>Bubble</td>
+<td>Free to build; web-only Starter A$60.45 (US$39)/month monthly, or A$49.60 (US$32)/month billed annually</td>
+<td>https://manual.bubble.io/account-and-marketplace/account-and-billing/pricing-plans</td>
+</tr>
+<tr>
+<td>Payments (recommended for mainly Australian buyers)</td>
+<td>Stripe Australia</td>
+<td>Domestic cards 1.65% + A$0.30; international cards 3.5% + A$0.30 (page notes lower pricing from 1 Apr 2027)</td>
+<td>https://stripe.com/au/pricing</td>
+</tr>
+<tr>
+<td>Merchant of record</td>
+<td>Paddle</td>
+<td>5% + 50¢ per checkout transaction; no monthly fee</td>
+<td>https://www.paddle.com/pricing</td>
+</tr>
+<tr>
+<td>Merchant of record alternative</td>
+<td>Stripe Managed Payments</td>
+<td>Additional 3.5% per transaction on top of payment fees</td>
+<td>https://support.stripe.com/questions/managed-payments-pricing</td>
+</tr>
+<tr>
+<td>Do not use for a new store</td>
+<td>Lemon Squeezy</td>
+<td>Pricing page still shows 5% + 50¢, but new sign-ups closed 16 Nov 2026; stops processing payments 31 Mar 2027</td>
+<td>https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy</td>
+</tr>
+<tr>
+<td>Transactional email</td>
+<td>Resend</td>
+<td>Free: 3,000/month, 100/day; Pro A$31.00 (US$20)/month for 50,000</td>
+<td>https://resend.com/pricing</td>
+</tr>
+<tr>
+<td>Marketing email</td>
+<td>Kit</td>
+<td>Free up to 10,000 subscribers; Creator for 1,000 subscribers US$390/year (displayed as US$33/month billed annually)</td>
+<td>https://kit.com/pricing</td>
+</tr>
+<tr>
+<td>Combined email alternative</td>
+<td>Loops</td>
+<td>Free up to 1,000 subscribed contacts and 4,000 sends per rolling 30 days; Growth from A$75.95 (US$49)/month</td>
+<td>https://loops.so/pricing</td>
+</tr>
+<tr>
+<td>Product analytics</td>
+<td>PostHog</td>
+<td>Free 1 million analytics events/month</td>
+<td>https://posthog.com/product-analytics/pricing</td>
+</tr>
+<tr>
+<td>Privacy-friendly web analytics</td>
+<td>Plausible</td>
+<td>Starter A$13.95 (US$9)/month, 1 site, 10,000 page views</td>
+<td>https://plausible.io/#pricing</td>
+</tr>
+<tr>
+<td>Search monitoring</td>
+<td>Google Search Console</td>
+<td>Free</td>
+<td>https://search.google.com/search-console</td>
+</tr>
+<tr>
+<td>Design</td>
+<td>Figma; Canva</td>
+<td>Figma Starter free; Professional full seat A$24.80 (US$16)/month. Canva for social graphics</td>
+<td>https://www.figma.com/pricing/ ; https://www.canva.com/</td>
+</tr>
+<tr>
+<td>Policy drafts</td>
+<td>Termly</td>
+<td>Free: 1 basic policy; Starter A$15.50 (US$10)/month billed annually or A$21.70 (US$14) monthly</td>
+<td>https://termly.io/pricing/</td>
+</tr>
+<tr>
+<td>Affiliates</td>
+<td>Rewardful; Tolt</td>
+<td>Rewardful from A$75.95 (US$49)/month (US$7,500/month affiliate revenue), 0% transaction fee. Tolt Growth A$153.45 (US$99)/month (up to US$20,000/month partner revenue); Pro A$308.45 (US$199)/month</td>
+<td>https://www.rewardful.com/pricing ; https://tolt.com/pricing</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Recommended combination:</strong> Next.js on Vercel + Supabase + Cloudflare R2 + fal.ai + Inngest + Stripe + Resend + Kit + PostHog. Fixed monthly cost at launch: US$45 (about A$69.75), plus domain and usage. If building without code, use Lovable or Bubble instead and keep the same payment, storage and deletion rules.</p>
+<p><strong>Model selection test:</strong> run 5 product photos through 3 editing models; record <code>Model | Cost | Time | Pass/Fail</code>. Pick the cheapest model passing at least 4 of 5, then run the full 20-photo test set.</p>
+<h3>Per-order compute cost (Standard pack, A$39)</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Normal</th>
+<th>Maximum within limits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Generated images</td>
+<td>20</td>
+<td>30 (5 automatic retries + 5 customer redos)</td>
+</tr>
+<tr>
+<td>fal Nano Banana 2 at US$0.08</td>
+<td>US$1.60</td>
+<td>US$2.40</td>
+</tr>
+<tr>
+<td>Allowance for automated quality checks (budget assumption)</td>
+<td>US$0.10</td>
+<td>US$0.15</td>
+</tr>
+<tr>
+<td>Total AI cost</td>
+<td>US$1.70 = A$2.64</td>
+<td>US$2.55 = A$3.95</td>
+</tr>
+<tr>
+<td>Stripe fee</td>
+<td>A$0.94 domestic</td>
+<td>A$1.67 international</td>
+</tr>
+<tr>
+<td><strong>Remaining before GST, refunds, free previews, ads and fixed costs</strong></td>
+<td><strong>A$35.42</strong></td>
+<td><strong>A$33.38</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>100 unused free previews cost US$8 = A$12.40.</li>
+<li>100 Standard orders at normal cost ≈ A$264 in AI usage.</li>
+<li>Payment fees on A$39: Paddle ≈ A$2.73; Stripe international + Managed Payments ≈ A$3.03, before currency conversion fees.</li>
+<li>Founding Customer pack: A$15 for 40 images; normal AI cost US$3.20 (A$4.96) before checks.</li>
+<li>Spreadsheet: B1 image price (US$), B2 images per order, B3 exchange rate, B4 check allowance (US$) → AI cost AUD <code>=(B1*B2+B4)*B3</code>.</li>
+<li>After the first 10 real orders, replace estimates with actual provider usage.</li>
+</ul>
+<h3>Merchant of record and global tax</h3>
+<ul>
+<li>With standard Stripe, the business is the seller and must assess GST, VAT and US sales tax obligations.</li>
+<li>A merchant of record (Paddle or Stripe Managed Payments) is the seller to the customer and handles indirect sales tax collection and remittance.</li>
+<li>Choose by buyer location: e.g. if 8 of 10 pre-orders are Australian, start with Stripe; if 7 are spread across the US, UK and Germany, compare Paddle.</li>
+</ul>
+<h3>Australian basics (general information, not tax or legal advice)</h3>
+<ul>
+<li><strong>ABN:</strong> free through the Australian Business Register. Register a business name if trading under a name different from your own.</li>
+<li><strong>GST:</strong> register when GST turnover (gross income from all your businesses, before expenses) is A$75,000 or more. Register within 21 days of becoming aware you'll exceed the threshold. Voluntary registration is possible. Set a review alert at A$60,000.</li>
+<li><strong>Overseas sales:</strong> exports of services and other intangibles are generally GST-free if the recipient is outside Australia and the service is used outside Australia, subject to exceptions. GST-free exports generally still count towards GST turnover. The buyer's country may impose its own VAT or sales tax.</li>
+<li><strong>GST amount:</strong> GST is 1/11 of a GST-inclusive price; A$39 includes about A$3.55 GST. Record buyer country at checkout.</li>
+<li><strong>Privacy:</strong> most businesses with turnover of A$3 million or less are generally exempt from the Privacy Act, with exceptions; overseas privacy laws may still apply.</li>
+<li><strong>Marketing email:</strong> under the Spam Act, get consent, identify the sender and include a working unsubscribe link.</li>
+<li>Publish terms, privacy policy and refund policy; have a lawyer review them.</li>
+</ul>
+<h2>8. Accounts to create checklist</h2>
+<p><em>Create in this order. Use a dedicated business email, a password manager and two-factor authentication. Prepare each step, and ask me before any registration, purchase or paid upgrade.</em></p>
+<ol>
+<li><strong>ABN and business name:</strong> apply free at https://www.abr.gov.au if not already held; register a business name through ASIC/business.gov.au if needed.</li>
+<li><strong>Domain and business email:</strong> buy the domain (Cloudflare Registrar or another registrar; check the price at checkout), create <code>hello@</code> and keep using the Part 1 Carrd waitlist until the app replaces it.</li>
+<li><strong>GitHub:</strong> private repository for the code.</li>
+<li><strong>Product Hunt:</strong> create a personal account in week 1.</li>
+<li><strong>AI providers:</strong> fal.ai main account; xAI or OpenAI as backup; separate account for the vision-check model if needed. Store keys only as server-side secrets. Set spending alerts.</li>
+<li><strong>Cloudflare:</strong> private R2 bucket, lifecycle rules and Turnstile.</li>
+<li><strong>Supabase:</strong> project, database tables (users, orders, credits, jobs, consent, processed webhook events), passwordless auth, row level security.</li>
+<li><strong>Vercel:</strong> connect the GitHub repo; Hobby for private development, Pro before taking public payments.</li>
+<li><strong>Inngest:</strong> background generation and daily deletion jobs.</li>
+<li><strong>Resend and Kit:</strong> verify the sending domain; import only opted-in waitlist contacts into Kit.</li>
+<li><strong>Stripe or Paddle:</strong> start in test mode; create the three one-time packs and webhook. Complete identity verification and activate live mode before week 4.</li>
+<li><strong>PostHog, Plausible (optional) and Google Search Console:</strong> track upload page viewed, photo uploaded, preview created, checkout started, payment completed.</li>
+<li><strong>Supabase Pro:</strong> upgrade before week 4 so the live database has daily backups.</li>
+<li><strong>Affiliate tool:</strong> Rewardful or Tolt only after manual affiliate sales justify the monthly fee; confirm compatibility with the chosen payment provider.</li>
+</ol>
+<p><strong>End-to-end acceptance tests:</strong> two accounts cannot see each other's orders; duplicate webhook adds credits once; test refund works; failed generation returns credit; delete button removes files; delivery email reaches Gmail and Outlook inboxes; no secret keys appear in browser code.</p>
+<h2>9. Marketing &amp; launch plan</h2>
+<p><strong>Tracking:</strong> tag every link, e.g. <code>?utm_source=producthunt&amp;utm_medium=launch</code> or <code>?utm_source=taaft&amp;utm_medium=directory</code>. Log each channel in <code>Channel | Visitors | Previews | Paid Orders | Refunds | Revenue | Spend</code>.</p>
+<h3>Product Hunt and directories</h3>
+<ul>
+<li><strong>Product Hunt:</strong> free submission. Prepare a week ahead. Tagline: <code>Four listing photos from one phone snap of your product.</code> First comment: <code>Hi Product Hunt, I built this for people who photograph handmade products on their kitchen table. Here's a candle photographed next to my washing basket, and the four results.</code> Never ask for upvotes or pay for votes. Check the launch time converted from Pacific Time.</li>
+<li><strong>Directories:</strong> There's An AI For That (its contact page lists a US$49 one-time standard listing; maximum exposure US$437) and Futurepedia (current submission price not verified). Start with free directories. Tracker: <code>Directory | Submission URL | Cost | Submitted | Live | Visitors | Sales</code>.</li>
+<li>Review each directory after 30 days; only pay for similar listings if the tracked sales justify it.</li>
+</ul>
+<h3>SEO landing pages</h3>
+<ul>
+<li>Publish 5 hand-written pages: AI product photos for jewellery, candles, ceramics and soap, plus white background product photos.</li>
+<li>Each page: 4 real before-and-after pairs for that product type, photography tips specific to it, and a button that opens the upload screen with a suitable preset selected.</li>
+<li><strong>Programmatic SEO:</strong> wait 4–6 weeks after the first 5 pages. If pages gain impressions and signups in Google Search Console, add 5 more with unique examples. Google treats many pages generated mainly to manipulate rankings as scaled content abuse. Skip any page that differs only by the product name.</li>
+<li>Submit <code>/sitemap.xml</code> in Google Search Console. Every two weeks, review queries with impressions and few clicks and improve those pages.</li>
+</ul>
+<h3>Short-form video</h3>
+<ul>
+<li>15–20 second vertical videos for TikTok, Instagram Reels and YouTube Shorts: finished image in the first 2 seconds, then the original, then the upload and four results. Caption: <code>One phone photo, four listing photos.</code></li>
+<li>Record 6 videos in one afternoon; post 3 per week. Make more of whichever product type brings the most tracked visits.</li>
+</ul>
+<h3>Reddit and communities</h3>
+<ul>
+<li>Read each community's rules. Reddit prohibits repeated or unsolicited spam. Disclose ownership.</li>
+<li>Example reply where links/self-promotion are allowed: <code>Try placing it beside a window with a sheet of white paper on the opposite side to bounce light back. I also built a tool for this, but the paper trick works with any phone.</code></li>
+<li>Routine: 15 minutes Monday, Wednesday and Friday; answer questions in r/Etsy and one handmade sellers Facebook group. Draft replies for my approval.</li>
+</ul>
+<h3>Affiliates</h3>
+<ul>
+<li>Start manually with unique Stripe codes, e.g. <code>CRAFTS20</code>, for the first 3 partners.</li>
+<li>Commission: 20% (A$7.80 on A$39), paid after the 30-day refund window.</li>
+<li>Invitation: <code>Hi, I liked your video on photographing ceramics. I make a product-photo tool for handmade sellers. Would you like a free pack to test? If you choose to recommend it, I pay 20% of each sale.</code></li>
+<li>Require affiliates to disclose affiliate links. Move to Rewardful or Tolt when commissions and volume justify the subscription.</li>
+</ul>
+<h3>Paid ads</h3>
+<ul>
+<li>Start only after organic paid sales. Google Search, exact-match keywords: <code>"AI product photography"</code>, <code>"AI product photo generator"</code>, <code>"product photo background remover"</code>.</li>
+<li>Budget: A$10/day for 10 days = <strong>A$100</strong>. Check daily; Google says most campaigns may spend up to 2× the average daily budget on a given day.</li>
+<li>Negative keywords: free download, jobs, course, stock photos, camera repair. Review search terms every 2 days.</li>
+<li><strong>Stop-loss:</strong> pause at <strong>A$50 spent with 0 paid orders</strong>, or at <strong>A$100 spent if cost per paid order exceeds A$20</strong>.</li>
+<li><strong>Scale:</strong> if within target (e.g. 8 sales from A$100 = A$12.50 each), raise budget by at most 50%, e.g. A$10 to A$15/day, keeping the A$20 limit. Test one platform at a time; give any later Meta or Pinterest test a separate A$100 budget with the same rules.</li>
+<li>Initial paid marketing cap: <strong>A$100 in ads</strong>, plus up to about A$76 (US$49) for one optional directory listing. Affiliates are paid only after sales.</li>
+</ul>
+<h3>Launch tactics</h3>
+<ul>
+<li>Deliver to Founding Customers first, then open to the opted-in waitlist, then launch on Product Hunt.</li>
+<li>Waitlist email: <code>The app is open. Your first preview is free, and packs start at A$19.</code> For waitlist subscribers promised 50% off on the Part 1 landing page, append: <code>Use code WAITLIST50 for 50% off your first pack.</code></li>
+<li>Product Hunt morning email: <code>We're on Product Hunt today. Come and try it and tell us what you think.</code></li>
+<li>Use only real deadlines for launch offers. Make one live purchase and refund it on launch morning.</li>
+<li>Use only real customer images and testimonials, with permission.</li>
+</ul>
+<h2>10. 30/60/90-day plan</h2>
+<h3>Eight-week launch plan</h3>
+<table>
+<thead>
+<tr>
+<th>Week</th>
+<th>Work</th>
+<th>Done when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Lock scope; ABN if needed; domain; GitHub; Product Hunt account; compare AI models on 20 photos</td>
+<td>Main and backup models chosen</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Build upload, consent, sign-in, preview and generation</td>
+<td>Private end-to-end generation works</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Add payments, delivery email, private storage, deletion; draft legal pages; publish 2 SEO pages; start community answers</td>
+<td>Acceptance tests mostly passing</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Run all acceptance tests; deliver 10 credits to each Founding Customer by the promised date (4 weeks from pre-sale); email: <code>Which of your photos would you actually use in a listing, and which wouldn't you use?</code></td>
+<td>Founding Customers served; failures fixed</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Fix common problems; soft launch to opted-in waitlist; publish 2 more SEO pages; start 3 short videos/week</td>
+<td>Public purchases working</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Product Hunt launch; submit to free directories; publish the 5th SEO page</td>
+<td>Launch page and directory tracker live</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Invite 5 potential affiliates; run A$100 Google Search test with stop-loss</td>
+<td>Ad test completed or stopped</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Review channel results, refunds and actual AI cost; choose the top 2 channels</td>
+<td>Written Decision Log entry</td>
+</tr>
+</tbody>
+</table>
+<h3>Days 57–90</h3>
+<ul>
+<li>Continue the top 2 channels and publish the next SEO pages only if Search Console shows traction.</li>
+<li>Offer the A$29 monthly plan if 10 customers have bought a second pack within 60 days.</li>
+<li>Review costs and milestones against Section 12.</li>
+</ul>
+<h3>Grok Bot build prompt</h3>
+<p><code>Using Sections 5–10 of this plan, create the repository and implement v1 of the product-photo app. Start with the upload page only: one JPEG, PNG or WebP under 10 MB, three background presets, private storage. Then add sign-in, preview, payments, background generation, delivery and deletion one at a time. Use payment test mode. Keep all secret keys server-side. Stop and ask me before creating paid accounts, deploying publicly, sending emails or spending money.</code></p>
+<hr />
+<h2>11. Low-touch support policy</h2>
+<p><em>Added in Part 3 (30 Dec 2026). Target (plan target, not a promise): under 30 minutes of support a week by month 3; under 5 support emails per 100 orders.</em></p>
+<h3>Refunds (self-serve)</h3>
+<ul>
+<li>Never write "no refunds" or "all digital sales are final". The ACCC says a business can't take away consumer guarantee rights with a "no refunds" sign or by saying refunds aren't available (at all or after a set number of days).</li>
+<li>Voluntary promise (checkout, terms, every delivery email), word for word: <code>If you're unhappy with your photos, email us within thirty days of purchase and we'll refund your payment in full. This promise is in addition to your rights under the Australian Consumer Law and other laws that apply to you, and it doesn't limit those rights.</code></li>
+<li>"Request a refund" button on the order page, with one dropdown: Photos didn't look like my product / Photos weren't good enough to use / I bought the wrong pack / I was charged twice / Something else.</li>
+<li>Automatic rule: order &lt; 30 days old AND first refund for that email → refund via the payment provider's refund API and remove unused credits. Repeat refunder or "Something else" → daily review list.</li>
+<li>Confirmation text: <code>Your refund of A$39 is on its way to the card you paid with. Banks usually show it within five to ten business days. Your unused credits have been removed. If you'd like to try again later, your account is still here.</code></li>
+<li>Failed generation after 1 automatic retry → credit returned automatically (Part 2 wording).</li>
+<li>Duplicate identical payments within 10 minutes → auto-refund the second: <code>You were charged twice for the same pack, so we've refunded the second payment. Nothing else to do.</code></li>
+<li>Proof point: HeadshotPro switched on automatic refunds about two months after its March 2023 launch (AI Founder Files) and says 96.7% of customers were satisfied and 3.3% refunded across 217,879 purchases, 2023–2026 (company claim).</li>
+</ul>
+<h3>Chargebacks</h3>
+<ul>
+<li>Stripe AUD dispute fee A$25, plus A$25 if you counter (Seamline table of Stripe's schedule, checked 21 Nov 2026).</li>
+<li>Clear statement descriptor matching the domain, e.g. <code>PRODUCTPHOTO APP</code>; repeat it in the receipt: <code>This charge will appear on your statement as PRODUCTPHOTO APP.</code></li>
+<li>Early fraud warning rule: order under A$70 with most credits unused → refund immediately and block the card. (Stripe: a significant number of Visa/Mastercard early fraud warnings become fraud disputes if not refunded.)</li>
+<li>Stripe Radar: pay-as-you-go from A$0.08 per screened transaction (Stripe AU pricing page). Enable 3D Secure for risky payments.</li>
+<li>Any email mentioning "chargeback", "dispute", "scam" or "my bank": refund within 24 hours: <code>I'm sorry about this. I've refunded your A$39 in full, so there's no need to contact your bank. You'll see it in five to ten business days.</code></li>
+<li>Only counter a dispute with clear evidence: order time, email, sign-in record, download times, accepted refund terms.</li>
+<li>Keep disputes / orders well under 1% (e.g. 2 in 500 = 0.4% fine; 5 in 500 = 1%, investigate).</li>
+</ul>
+<h3>Self-serve help (4 pieces)</h3>
+<ol>
+<li><strong>"How to get great photos" page</strong> above the upload button and in the welcome email: Daylight, not a ceiling light / One product per photo / Fill half the frame, each with a good and bad example.</li>
+<li><strong>10-question FAQ</strong> (FAQ page + bottom of pricing page):</li>
+<li>How many photos do I get? <code>Each credit is one product and gives you four photos: two on white and two in the background you pick.</code></li>
+<li>Do my credits expire? <code>You can use your credits any time in the next twelve months.</code></li>
+<li>What if a photo doesn't look right? <code>Press Redo this photo. Each product includes one free redo.</code></li>
+<li>What photos work best? → link to photo tips.</li>
+<li>Can I use these on Etsy, Amazon or my own shop? <code>Yes, you can use them for selling your products. Check each marketplace's photo rules, and include at least one unedited photo of your real product.</code></li>
+<li>Do you keep my photos? <code>Uploads and results are deleted automatically after the number of days stated in our privacy policy. You can delete them sooner from your account page.</code></li>
+<li>How do I get a tax invoice? <code>Your receipt email includes a tax invoice, and you can download it again from your account page.</code></li>
+<li>Can I get a refund? → the 30-day promise word for word.</li>
+<li>Can you edit my photo by hand or match an exact background? → no-custom reply below.</li>
+<li>How do I delete my account? <code>Account settings, then Delete account. This deletes your photos and personal details.</code></li>
+<li><strong>Status banner</strong> switch in admin: <code>Photo generation is slower than usual right now. Your order is saved and will finish automatically, and you'll get an email when it's ready.</code></li>
+<li><strong>Eight saved replies:</strong> (1) lost link: <code>Here's your link again. You can also sign in at any time with this email address to download your photos.</code> (2) photo quality: <code>Sorry these didn't work. The best fix is a new photo in daylight with the product filling half the frame. I've added one extra credit to your account so you can try again.</code> (3) tax invoice (4) refund done (5) chargeback threat (6) deletion done (7) feature request: <code>Thanks, I've added it to our ideas list. I can't promise when or if we'll build it.</code> (8) custom work (below).</li>
+<li><strong>Rule of three:</strong> same question 3 times → fix the cause and add an FAQ (e.g. 3 × "I can't find my photos" → big "Your photos" button on every page).</li>
+<li><strong>Reply-time promise</strong> on the contact page: <code>We reply within two business days, usually sooner. Most answers are on our help page.</code></li>
+<li><strong>Account page:</strong> credits left and expiry, past orders with download buttons, receipts/tax invoices, Request a refund, Delete my account.</li>
+</ol>
+<h3>No-custom-work rule</h3>
+<ul>
+<li>Reply 8: <code>Thanks for asking. Our app is fully automatic, so we can't do hand edits or custom backgrounds. The three backgrounds on the upload page are the ones we can guarantee. If you need retouching, a freelance photo editor is the best option. I've added your idea to our list for future versions.</code></li>
+<li>Log every request in <strong>Version Two Ideas</strong> (date, request, order number), e.g. <code>15 Jan, wants a sage green background, order 1213</code>. Sort monthly; build only what many customers ask for, once, for everyone.</li>
+<li>Bulk orders: no email quotes. Add a bigger fixed-price self-serve pack (e.g. 25 products) if demand appears.</li>
+<li>Terms: customers may only upload photos of products they own or have the right to use. Refuse photos where a person is the main subject: <code>This app is for product photos. Please upload a photo of the product only.</code></li>
+</ul>
+<h3>Keeping it running without you</h3>
+<ul>
+<li>Uptime check every 5 minutes on homepage and upload page; alert after 2 failures (name checks clearly, e.g. "Upload page loads").</li>
+<li>Stuck-order alert: any order "processing" &gt; 15 minutes → email <code>Three orders stuck in processing for over fifteen minutes. Oldest: order 1388.</code> → switch on status banner.</li>
+<li>Spending alarm: daily AI ceiling in code (e.g. normal ~A$30/day → ceiling A$90) plus any provider usage alert/limit. When hit: pause free previews automatically, email yourself; paid orders continue.</li>
+<li>Pin exact model versions (never "latest"). New model → run 20-photo test set; switch only if it passes at least as many at similar cost; log e.g. <code>2 Mar, new model 19/20, old 18/20, same price, switched on order 2210.</code></li>
+<li>Two-line changelog on the help page, e.g. <code>March: better results for glass and metal products.</code></li>
+<li>Privacy: private storage bucket, download links expire (e.g. 10 minutes), automatic deletion on; monthly test that an old link no longer works.</li>
+</ul>
+<h3>Reviews and testimonials (automatic)</h3>
+<ul>
+<li>Day-3-after-download email: <code>Did your new photos work for your listings? Reply with one sentence about how you used them, and if you're happy for us to quote you, say so. If anything went wrong, press this link to redo a photo or request a refund.</code></li>
+<li>Quote only with written permission, exact words; never write or invent reviews. Testimonials tab: date, quote, first name + initial, permission note.</li>
+<li>Ask happy customers for a before-and-after: <code>Could we show your original photo next to the new one on our examples page? We'll only use your first name.</code></li>
+</ul>
+<h2>12. Real costs, milestones, metrics &amp; kill criteria</h2>
+<p><em>Added in Part 3. AUD at planning rate US$1 = A$1.55. Illustrative numbers are for planning, not forecasts or anyone's real results.</em></p>
+<h3>Startup costs</h3>
+<ul>
+<li><strong>Lean:</strong> Vercel Pro US$20/mo (Hobby is non-commercial only) + Supabase Pro US$25/mo = US$45 ≈ A$70/mo; R2, Inngest, Resend, Kit, PostHog on free tiers. First 3 months ≈ A$210 tools + ~A$30 domain + A$50 model testing + A$100 Google Search test ≈ <strong>A$400</strong>, plus a fixed-quote legal review of terms.</li>
+<li><strong>Comfortable (once revenue arrives):</strong> add Lovable Pro US$25/mo (if no-code), Plausible US$9/mo, Rewardful US$49/mo, Termly ~A$15.50/mo (billed annually) → a little over A$200/mo in tools, plus ads.</li>
+<li>Rule: upgrade a tool only when it saves more than it costs (e.g. no Rewardful until 3 affiliates each made a sale via a discount code).</li>
+</ul>
+<h3>Unit economics (Standard pack A$39)</h3>
+<ul>
+<li>AI ≈ A$2.64 (worst case within limits A$3.95); Stripe domestic ≈ A$0.94; remaining ≈ A$35.42 before GST, refunds, previews, ads and fixed costs.</li>
+<li>GST = 1/11 of GST-inclusive price (A$39 includes ~A$3.55). Register at A$75,000 GST turnover; alert at A$60,000.</li>
+<li>Compute is small: Pieter Levels reported Interior AI at ~US$45k/month on ~US$200/month GPU, ~1¢ per render (Mar 2024, via Catalora).</li>
+</ul>
+<h3>Illustrative month 6</h3>
+<table>
+<thead>
+<tr>
+<th>Line</th>
+<th>A$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sales: 60 Starter × 19 + 180 Standard × 39 + 60 Catalogue × 69 (300 orders, AOV A$41)</td>
+<td>12,300</td>
+</tr>
+<tr>
+<td>AI: 6,480 images × US$0.08 + 10% retries/checks</td>
+<td>−884</td>
+</tr>
+<tr>
+<td>2,000 free previews</td>
+<td>−248</td>
+</tr>
+<tr>
+<td>Stripe fees (domestic)</td>
+<td>−293</td>
+</tr>
+<tr>
+<td>Tools</td>
+<td>−150</td>
+</tr>
+<tr>
+<td>Affiliates (15% of sales at 20%)</td>
+<td>−369</td>
+</tr>
+<tr>
+<td>Ads</td>
+<td>−600</td>
+</tr>
+<tr>
+<td>Refunds (4%)</td>
+<td>−492</td>
+</tr>
+<tr>
+<td><strong>Left before GST and income tax</strong></td>
+<td><strong>≈ 9,264</strong></td>
+</tr>
+<tr>
+<td>- If GST-registered and 70% of sales are Australian: ~A$783 GST payable.</td>
+<td></td>
+</tr>
+<tr>
+<td>- A$250k/yr at A$41 AOV ≈ 508 orders/month ≈ 17/day. Levers: traffic (more search pages, affiliates), bigger orders ("Most popular" on Standard; show per-image price A$2.38 / A$1.95 / A$1.73), repeat buyers (A$29/mo plan after 10 customers buy a second pack within 60 days).</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3>Price test</h3>
+<ul>
+<li>4 weeks baseline (orders per 100 previews), then Standard A$39 → A$49 for new visitors for 4 weeks. Higher price wins if orders per 100 previews fall by less than ~20% (39/49). Example: 12 × A$39 = A$468 vs 10 × A$49 = A$490. Honour prices already shown to buyers; log in Decision Log.</li>
+</ul>
+<h3>Milestones and actions</h3>
+<ol>
+<li><strong>10 paid orders from strangers</strong> → email each: <code>What did you use the photos for, and what nearly stopped you buying?</code></li>
+<li><strong>100 paying customers</strong> → fix the top refund cause before building anything new. E.g. if most refunds say "Photos didn't look like my product", tighten the quality check for labels and glass before adding a new background.</li>
+<li><strong>A$5k month</strong> → move to a proper affiliate tool; invite 20 more partners (e.g. YouTubers teaching handmade selling).</li>
+<li><strong>A$10k month</strong> → launch a sister app on the same engine for a neighbouring job (e.g. second-hand clothing resellers).</li>
+<li><strong>~A$20.8k month (A$250k/yr pace)</strong> → decide: keep growing, hire a part-time contractor for support/testing, or list for sale (RoomGPT was listed in 2023 ~6 months after launch with US$241k total revenue, per Catalora).</li>
+</ol>
+<h3>Friday 15-minute dashboard (one row per week)</h3>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Plan target / flag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Visitors</td>
+<td>trend</td>
+</tr>
+<tr>
+<td>Free previews; preview rate (<code>=C2/B2</code>)</td>
+<td>trend</td>
+</tr>
+<tr>
+<td>Paid orders; order rate (orders ÷ previews)</td>
+<td>trend</td>
+</tr>
+<tr>
+<td>Average order value</td>
+<td>≥ A$41</td>
+</tr>
+<tr>
+<td>AI cost per order; AI cost % of sales</td>
+<td>≤ 15%</td>
+</tr>
+<tr>
+<td>Refund rate (<code>=G2/D2</code>)</td>
+<td>&lt; 5% (HeadshotPro publishes 3.3%, company figure)</td>
+</tr>
+<tr>
+<td>Dispute rate</td>
+<td>well under 1%; flag &gt; 0.5%</td>
+</tr>
+<tr>
+<td>Support emails per 100 orders</td>
+<td>&lt; 5 by month 3</td>
+</tr>
+<tr>
+<td>- Watch trends: refunds rising 3% → 4% → 6% → 8% = rerun the 20-photo test set that day.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3>Six risks (+1)</h3>
+<ol>
+<li><strong>Big AI assistants do it free.</strong> Sensor Tower (via TechCrunch/Catalora): &gt;US$5B consumer spend on generative AI apps in 2025, but all top-10 AI apps by downloads were general assistants that now edit images. Defence: sell a finished, checked result for one buyer. Homepage line: <code>Four marketplace-ready photos of your real product, checked for accuracy.</code></li>
+<li><strong>Google dependence.</strong> Danny Postma says a Google search update and Gemini cut HeadshotPro's forecasts, and roughly half its revenue goes back to Google in AI, cloud and ads (AI Founder Files). Defence: email list from day one (opt-in tick box for a monthly listing-photo tips email).</li>
+<li><strong>Provider changes.</strong> Prices change, models retire, platforms close (Lemon Squeezy: new sign-ups closed 16 Nov 2026, stops processing 31 Mar 2027). Defence: tested backup model; monthly 5-photo backup test log.</li>
+<li><strong>Viral spikes fade.</strong> Appfigures estimated Lensa &gt;US$37M net revenue in 60 days (late 2022), then "Is the ride over for Lensa AI?" (Jan 2023). Plan on the 8-week average.</li>
+<li><strong>Fraud and abuse.</strong> Stolen cards, multi-email preview farming, form bots. Defences: 1 preview per verified email, bot check, daily free-spend cap, Radar, refund on early fraud warnings.</li>
+<li><strong>Rules on AI images.</strong> Etsy requires at least one unedited photo of the real item on most listings (since Oct 2026). EU AI Act Article 50 transparency duties apply from 2 Aug 2026: providers of image-generating systems must mark outputs in a machine-readable way. Ask your model provider in writing whether outputs carry a mark, never strip it, get legal advice.</li>
+<li><strong>Privacy slip.</strong> See privacy controls in Section 11.</li>
+</ol>
+<h3>Why most fail</h3>
+<ul>
+<li>TrustMRR long tail (payment-verified): an AI headshot app founded Sep 2025 shows ~US$1,015 all-time (Dec 2026, via Catalora); Part 1's "Headshots" US$81,365 all-time, US$182 last 30 days.</li>
+<li>Five habits: model-first not job-first; building for months before anyone pays; no distribution plan (Aragon's founder: cold email, Meta ads, PR didn't work); too much free compute; saying yes to custom work.</li>
+</ul>
+<h3>Kill criteria (this plan's rules; adjust to your situation)</h3>
+<ul>
+<li><strong>Day 30 after public launch:</strong> ≥1,000 visitors and &lt;10 paid orders → change one big thing (niche or headline), run another 30 days.</li>
+<li><strong>Day 90:</strong> &lt;100 paying customers total, OR refunds &gt;10%, OR AI cost &gt;15% of sales → pivot to a neighbouring job or buyer.</li>
+<li><strong>Day 180:</strong> monthly sales &lt;A$3,000 and flat for 3 months → stop, or list for sale; keep code and lessons.</li>
+<li><strong>Decision Log</strong> line example: <code>Day 90, 82 customers, refund rate 6%, decision: pivot to clothing resellers, review again on day 120.</code></li>
+</ul>
+<h3>Admin (general information for Australian sellers, not tax advice)</h3>
+<ul>
+<li>ATO generally requires business records to be kept for 5 years: monthly payments report + AI provider invoice into e.g. <code>Records 2027/&lt;month&gt;</code>.</li>
+<li>Once GST-registered, lodge a BAS (usually quarterly for small business).</li>
+<li>Move a fixed % of weekly takings to a tax savings account (e.g. 30% every Friday; confirm the % with an accountant).</li>
+<li>Recheck the exchange-rate assumption quarterly (e.g. A$1.55 → A$1.65 per US$ moves AI cost A$2.64 → ~A$2.81).</li>
+</ul>
+<h2>13. Grok Bot team</h2>
+<p><em>Added in Part 3.</em></p>
+<p><strong>Ground rule for every bot (paste into each):</strong> <code>You research, draft, calculate and flag. Never publish a page, send a customer email, issue a refund, change an ad budget or deploy code without my approval.</code></p>
+<p><strong>Shared Google Sheet "Photo App HQ"</strong> with tabs: Ideas, Test Results, Support Log, Version Two Ideas, Ads, Friday Dashboard, Decision Log, Tool Costs, Testimonials. Give each bot only the tabs/folders it needs.</p>
+<p><strong>Rollout:</strong> build weeks → Niche Scout + Quality Check. Launch → Support Drafts + Search Pages. Revenue flowing → Ads and Affiliates + Numbers.</p>
+<p><strong>Creating the first bot (say this to Grok Bot):</strong> <code>Create a bot called Niche Scout Bot. Give it web search and access to my Google Sheet called Photo App HQ, Ideas tab only. Add a routine every Monday at 7 a.m. using the prompt I'm about to paste.</code> Check its first report before trusting the next.</p>
+<table>
+<thead>
+<tr>
+<th>Bot</th>
+<th>Job</th>
+<th>Routine</th>
+<th>Connectors / access</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Niche Scout Bot</td>
+<td>New paid photo jobs; competitor price changes</td>
+<td>Mon 7:00</td>
+<td>Web search; Sheet: Ideas</td>
+</tr>
+<tr>
+<td>2. Quality Check Bot</td>
+<td>Catch quality drift before customers do</td>
+<td>Daily 8:00</td>
+<td>Sheet: Test Results (filled by the app: check result, retries, redos, refund reason)</td>
+</tr>
+<tr>
+<td>3. Search Pages Bot</td>
+<td>Draft SEO landing pages</td>
+<td>Wed 8:00</td>
+<td>Web search; Drive folder: Page Drafts</td>
+</tr>
+<tr>
+<td>4. Support Drafts Bot</td>
+<td>Triage inbox, draft replies, rule of three</td>
+<td>Weekdays 9:00 &amp; 16:00</td>
+<td>Gmail (read + create drafts only); Sheets: Support Log, Version Two Ideas</td>
+</tr>
+<tr>
+<td>5. Ads and Affiliates Bot</td>
+<td>Stop wasted spend; find partners</td>
+<td>Thu 17:00</td>
+<td>Sheet: Ads (weekly export); web search</td>
+</tr>
+<tr>
+<td>6. Numbers Bot</td>
+<td>Friday dashboard, quit rules, monthly price check, Saturday summary</td>
+<td>Fri 8:00; 1st business day monthly; Sat 9:00</td>
+<td>Drive folder: Weekly Exports; Sheets: Friday Dashboard, Decision Log, Tool Costs</td>
+</tr>
+<tr>
+<td>Optional: coding agent</td>
+<td>Code fixes on a branch for review (if code is on GitHub)</td>
+<td>On demand</td>
+<td>GitHub</td>
+</tr>
+</tbody>
+</table>
+<h3>Starter prompts</h3>
+<ol>
+<li><strong>Niche Scout Bot:</strong> <code>You are my Niche Scout Bot for an AI product-photo app for small online sellers. Every Monday at 7 a.m., search Reddit communities for online sellers, Etsy seller forums, Product Hunt and AI tool directories for posts from the past seven days where people complain about product photos, ask for an app, or mention a price they paid. List the five strongest complaints, with links and quotes. Then check our three main competitors' pricing pages and tell me if any price or pack changed. Add each new idea to the Ideas tab with a score from 1 to 5 for pain, willingness to pay and how easy it is to automate. Never post or message anyone.</code></li>
+<li><strong>Quality Check Bot:</strong> <code>You are my Quality Check Bot. Every morning at 8, read yesterday's rows in the Test Results tab. Report the number of orders, the percentage that needed an automatic retry, the percentage where the customer pressed Redo, and refunds by reason. Compare each number with the average of the previous 14 days and flag anything that has doubled. Group the failure notes into causes (e.g. reflective products, dark photos, text on labels changed). Suggest one change to our photo tips or checking prompt. Don't change any settings.</code></li>
+<li><strong>Search Pages Bot:</strong> <code>You are my Search Pages Bot. Every Wednesday at 8 a.m., pick the highest-scoring unused topic from the Ideas tab (e.g. "product photos for handmade soap"). Draft one ~600-word landing page with: a headline that matches the search, three before-and-after examples I should create, step-by-step instructions, three FAQ answers, and a call to action for a free preview. Plain English, no claims we can't prove, no competitors named. Save as a Google Doc in Page Drafts and tell me the title. Never publish.</code> (Before publishing: add your own real before-and-afters; replace e.g. "perfect results every time" with "four listing photos from one phone photo, with one free redo".)</li>
+<li><strong>Support Drafts Bot:</strong> <code>You are my Support Drafts Bot for our support inbox. At 9 a.m. and 4 p.m. on weekdays, read new customer emails. For each one, write a draft reply in Gmail using our eight saved replies, and log it in the Support Log tab with date, order number and category: lost link, photo quality, tax invoice, refund, chargeback threat, deletion, feature request or custom work. If an email mentions chargeback, dispute, scam or my bank, put URGENT at the top of your summary. Add every feature or custom request to Version Two Ideas. When any category reaches three emails in a month, draft a new FAQ answer that would prevent it. Never send emails or issue refunds.</code></li>
+<li><strong>Ads and Affiliates Bot:</strong> <code>You are my Ads and Affiliates Bot. Every Thursday at 5 p.m., read this week's rows in the Ads tab. Flag any keyword that has spent more than A$30 with no sale, and any campaign whose sales are less than 1.5 times its spend. List suggested negative keywords from the search terms report. Then find five YouTube channels or blogs that published content in the last 60 days about selling handmade products online, and draft a short, personal invitation to our 20% affiliate program for each. Never change ad budgets and never send outreach.</code></li>
+<li><strong>Numbers Bot:</strong> <code>You are my Numbers Bot. Every Friday at 8 a.m., read the newest exports in the Weekly Exports folder and fill in one row of the Friday Dashboard: visitors, free previews, preview rate, paid orders, order rate, average order value, AI cost per order, AI cost as a percentage of sales, refund rate, dispute rate and support emails per 100 orders. Compare each with last week and the four-week average. Flag AI cost above 15% of sales, refunds above 5%, or disputes above 0.5%. On days 30, 90 and 180 after launch, check our quit rules and write a one-paragraph recommendation for the Decision Log. Show your working.</code></li>
+<li>Monthly routine: <code>On the first business day of each month, check the pricing pages for our AI model provider, hosting, database, payments and email tools. Compare them with the Tool Costs tab and list anything that changed, with the new monthly cost and the effect on cost per Standard pack.</code></li>
+<li>Saturday routine: <code>Every Saturday at 9 a.m., send me one summary: the three most important numbers this week, the one biggest problem, and the one action you recommend for next week, with a link to the evidence.</code></li>
+<li><strong>Coding agent example:</strong> <code>The upload page accepts HEIC files from iPhones but then fails. Find out why, fix it on a branch and tell me what you changed.</code> Review before anything goes live.</li>
+</ol>
+<h3>Weekly rhythm</h3>
+<p>Mon: Niche Scout summary (5 min). Daily: Quality Check glance (2 min). Weekdays twice: approve support drafts (5–10 min). Wed: review one page draft + add real examples (30 min). Thu: approve/reject ad and affiliate suggestions (10 min). Fri: dashboard + one decision (15 min).</p>
+<h3>First 30 days after this plan</h3>
+<ul>
+<li>Week 1: create Niche Scout Bot; run the 14-day validation sprint (Section 4).</li>
+<li>Week 2: if Go, start building with the Section 10 build prompt; create Quality Check Bot once the app logs test orders.</li>
+<li>Week 3: support inbox, 8 saved replies, 10-question FAQ; create Support Drafts Bot.</li>
+<li>Week 4: write quit rules + first Decision Log line; create Search Pages Bot; publish first two search pages with your own examples.</li>
+<li>Fixing a bot: say exactly what was wrong and add a rule, e.g. <code>Your summary called refunds 'returns'. Always use the word refunds, and always show the calculation.</code></li>
+</ul>
+<hr />
+<h2>Sources (Part 1, verified 27 Dec 2026)</h2>
+<ul>
+<li>HeadshotPro About page (US$10M+ revenue since launch; 17,000,000 headshots; 200,000+ shoots; quality "good enough for everyday professional use" by early 2025): https://www.headshotpro.com/about</li>
+<li>AI Founder Files, "How Danny Postma built HeadshotPro on image AI" (20 Dec 2026; idea sequence, domain US$3,000, affiliates 20% from 17 Mar 2023, automatic refunds, July 2026 posts, pricing US$29/30 headshots to US$59/70, privacy claims): https://aifounderfiles.com/files/danny-postma-headshotpro/</li>
+<li>Startup Founder Stories, HeadshotPro (first-person account; over US$100,000 two weeks after launch): https://startupfounderstories.com/stories/danny-postma-headshotpro-100k-2-weeks</li>
+<li>Starter Story, HeadshotPro breakdown (12 Dec 2024; "Estimated from public sources"; US$300K/month; 222K traffic; 200+ programmatic pages): https://www.starterstory.com/stories/headshotpro-breakdown</li>
+<li>Rewardful case study, HeadshotPro (US$50k+ monthly affiliate revenue, 15%+ of revenue): https://www.rewardful.com/case-studies/headshotpro</li>
+<li>Small Start, HeadshotPro case (secondary summary): https://small-start.com/en/cases/global-headshotpro/</li>
+<li>Pieter Levels, Photo AI launch post (10 Feb 2023): https://levels.io/photoai-photorealistic-ai-photo-studio</li>
+<li>Pieter Levels, 3 Jul 2023 (1,872 paying customers, US$61,808/month): https://levels.io/photoai-14000-lines-raw-php-revenue</li>
+<li>Pieter Levels, 6 Mar 2026 (US$105,000/month revenue, US$80,000/month profit): https://levels.io/photoai-40870-line-index-php-105k-mo-revenue</li>
+<li>The AI Receipts, Photo AI (X bio US$86K/m on 26 Oct 2026, US$68K/m on 18 Nov 2026; open to buyers Oct 2026): https://theaireceipts.com/case-studies/photo-ai/</li>
+<li>Aituts, Photo AI builder story (secondary; PHP + SQLite on one server): https://aituts.com/case-study/photo-ai-pieter-levels/</li>
+<li>Indie Hackers, Wesley Tian / Aragon interview (29 Mar 2025): https://www.indiehackers.com/post/building-one-of-the-first-ai-headshot-products-and-hitting-900k-mo-in-3-years-UK9omiPofFtha5Kps2Fj</li>
+<li>Catalora, AI photo apps article (updated 21 Dec 2026; TrustMRR long tail, Lensa/Appfigures, AI assistants): https://catalora.ai/articles/ai-photo-apps-indie-revenue</li>
+<li>TrustMRR, "Headshots" (Stripe-verified; US$81,365 all-time; US$182 last 30 days; founded Oct 2024): https://trustmrr.com/startup/ai-pro-portrait</li>
+<li>Keywords Everywhere pricing (Bronze US$84/yr): https://keywordseverywhere.com/ctl/subscriptions</li>
+<li>Ahrefs pricing guide (Digital Boom, 13 Dec 2026; Starter US$29, Lite US$129/mo): https://adigitalboom.com/guides/ahrefs-pricing/</li>
+<li>Carrd Pro pricing (Pro Standard US$19/yr): https://carrd.co/pro</li>
+<li>Stripe Australia pricing: https://stripe.com/au/pricing</li>
+<li>business.gov.au, Register for GST (A$75,000 threshold): https://business.gov.au/registrations/register-for-taxes/register-for-goods-and-services-tax-gst</li>
+</ul>
+<hr />
+<h2>Sources (Part 2, verified 29 Dec 2026)</h2>
+<ul>
+<li>fal.ai pricing: https://fal.ai/pricing</li>
+<li>fal.ai Nano Banana 2 edit: https://fal.ai/models/fal-ai/nano-banana-2/edit</li>
+<li>fal.ai data retention: https://fal.ai/docs/documentation/model-apis/media-expiration</li>
+<li>Replicate pricing: https://replicate.com/pricing</li>
+<li>OpenAI API pricing: https://developers.openai.com/api/docs/pricing</li>
+<li>xAI API pricing: https://docs.x.ai/docs/pricing</li>
+<li>Hugging Face Inference Providers pricing: https://huggingface.co/docs/inference-providers/pricing</li>
+<li>Hugging Face pricing: https://huggingface.co/pricing</li>
+<li>Vercel pricing: https://vercel.com/pricing</li>
+<li>Vercel Pro plan: https://vercel.com/docs/plans/pro-plan</li>
+<li>Vercel fair use guidelines: https://vercel.com/docs/limits/fair-use-guidelines</li>
+<li>Supabase pricing: https://supabase.com/pricing</li>
+<li>Cloudflare R2 pricing: https://developers.cloudflare.com/r2/pricing/</li>
+<li>Cloudflare R2 object lifecycles: https://developers.cloudflare.com/r2/buckets/object-lifecycles/</li>
+<li>Cloudflare Turnstile plans: https://developers.cloudflare.com/turnstile/plans/</li>
+<li>Inngest pricing: https://www.inngest.com/pricing</li>
+<li>Lovable pricing: https://lovable.dev/pricing</li>
+<li>Lovable code export: https://lovable.dev/faq/code-export</li>
+<li>Bubble pricing plans: https://manual.bubble.io/account-and-marketplace/account-and-billing/pricing-plans</li>
+<li>Stripe Australia pricing: https://stripe.com/au/pricing</li>
+<li>Stripe Managed Payments pricing: https://support.stripe.com/questions/managed-payments-pricing</li>
+<li>Stripe webhooks: https://docs.stripe.com/webhooks</li>
+<li>Paddle pricing: https://www.paddle.com/pricing</li>
+<li>Lemon Squeezy, Saying goodbye to Lemon Squeezy (16 Nov 2026): https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy</li>
+<li>Resend pricing: https://resend.com/pricing</li>
+<li>Kit pricing: https://kit.com/pricing</li>
+<li>Loops pricing: https://loops.so/pricing</li>
+<li>Plausible pricing: https://plausible.io/#pricing</li>
+<li>Plausible cookieless analytics: https://plausible.io/cookieless-web-analytics</li>
+<li>PostHog product analytics pricing: https://posthog.com/product-analytics/pricing</li>
+<li>Figma pricing: https://www.figma.com/pricing/</li>
+<li>Termly pricing: https://termly.io/pricing/</li>
+<li>Rewardful pricing: https://www.rewardful.com/pricing</li>
+<li>Tolt pricing: https://tolt.com/pricing</li>
+<li>business.gov.au, Register for an ABN: https://business.gov.au/registrations/register-for-an-australian-business-number-abn</li>
+<li>business.gov.au, Choose a business name: https://business.gov.au/planning/new-businesses/choose-a-business-name</li>
+<li>business.gov.au, Register for GST: https://business.gov.au/registrations/register-for-taxes/register-for-goods-and-services-tax-gst</li>
+<li>ATO, Registering for GST: https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/registering-for-gst</li>
+<li>ATO, Exports and GST: https://www.ato.gov.au/businesses-and-organisations/international-tax-for-business/australians-doing-business-overseas/exports-and-gst</li>
+<li>GST Register, What is GST turnover? (secondary): https://www.gstregister.com.au/what-is-gst-turnover</li>
+<li>ACCC, small business rights and responsibilities: https://www.accc.gov.au/business/small-business/small-business-toolkit/rights-and-responsibilities-of-your-small-business/small-business-rights-and-responsibilities</li>
+<li>ACCC, online shopping return policies: https://www.accc.gov.au/media-release/accc-sweep-uncovers-concerning-online-shopping-return-policies-and-terms-and-conditions</li>
+<li>OAIC, small business: https://oaic.gov.au/privacy/privacy-for-organisations/small-business</li>
+<li>ACMA, Avoid sending spam: https://www.acma.gov.au/avoid-sending-spam</li>
+<li>Your Europe, returns and withdrawal: https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_de.htm</li>
+<li>Etsy Community, updates to AI on Etsy (Nov 2026): https://community.etsy.com/forum/announcements-290/topic/updated-nov-6-important-updates-to-ai-on-etsy-190573/</li>
+<li>Google Search spam policies: https://developers.google.com/search/docs/essentials/spam-policies</li>
+<li>Reddit Help, Spam: https://support.reddithelp.com/hc/en-us/articles/360043504051-Spam</li>
+<li>There's An AI For That, contact page: https://theresanaiforthat.com/contact-us/</li>
+<li>Product Hunt (secondary summary of launch guide): https://vibes.engineering/guides/product-hunt-launch/ ; https://saascity.io/directories/product-hunt</li>
+<li>Google Ads spending limits: https://support.google.com/google-ads/answer/10486637</li>
+<li>USD/AUD exchange rate, 29 Dec 2026: https://currencies.zone/history/usd-to-aud</li>
+</ul>
+<h2>Sources (Part 3, verified 30 Dec 2026)</h2>
+<ul>
+<li>AI Founder Files, HeadshotPro (automatic refunds ~2 months after launch; 96.7% satisfied / 3.3% refunded across 217,879 purchases 2023–2026, company claim; Google update + Gemini cut forecasts; ~half of revenue back to Google, Danny's account): https://aifounderfiles.com/files/danny-postma-headshotpro/</li>
+<li>ACCC, Consumer rights and guarantees ("no refunds" signs can't take away rights): https://www.accc.gov.au/consumers/buying-products-and-services/consumer-rights-and-guarantees</li>
+<li>Stripe Australia pricing (1.65% + A$0.30 domestic; 3.5% + A$0.30 international; Radar from A$0.08 per screened transaction): https://stripe.com/au/pricing</li>
+<li>Stripe, How disputes work (early fraud warnings; significant number become fraud disputes if not refunded): https://docs.stripe.com/disputes/how-disputes-work</li>
+<li>Seamline, Stripe dispute fees by currency (AUD A$25 received, A$25 countered; schedule checked 21 Nov 2026): https://seamlinecfo.com/en/blog/payments-reconciliation/dispute-fee-by-country</li>
+<li>Catalora, AI photo apps (updated 21 Dec 2026; Interior AI ~US$45k/mo on ~US$200 GPU; RoomGPT US$241k total, listed for sale 2023; Lensa Appfigures US$37M in 60 days; TrustMRR US$1,015 all-time; Sensor Tower via TechCrunch US$5B+ 2025, top-10 assistants; Aragon what didn't work): https://catalora.ai/articles/ai-photo-apps-indie-revenue</li>
+<li>European Commission, Transparency obligations under Article 50 AI Act (FAQ): https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act</li>
+<li>Firecrux, EU AI Act Article 50 after the Digital Omnibus (Article 50 applying from 2 Aug 2026): https://firecrux.com/blog/eu-ai-act-august-2026/</li>
+<li>ATO, Record keeping for business (keep records for 5 years): https://www.ato.gov.au/businesses-and-organisations/preparing-lodging-and-paying/record-keeping-for-business</li>
+<li>Lemon Squeezy wind-down (see Part 2 sources).</li>
+</ul>
+<h2>Plain text (select all and copy)</h2><textarea id="raw" readonly># Build Plan: AI-Powered Single-Purpose Web App
+_Daily Drive Blueprint series (3 parts): Part 1 (proof, finding the pain, scoring, 14-day validation sprint: COMPLETE below), Part 2 (v1 product spec, pricing, tool stack, AU basics, marketing &amp; launch plan: COMPLETE in Sections 5–10), Part 3 (low-touch support, costs/milestones, risks &amp; kill criteria, Grok Bot team: COMPLETE in Sections 11–13). Paste this whole document into Grok Bot._
+
+**To Grok Bot:** I want to start a remote, low-touch, self-serve AI web app that does ONE job (for example, turning phone photos into studio-style product photos, professional headshots for one profession, or restoring old photos). The customer uploads, the AI does the work, the customer pays and downloads, with no onboarding calls and no custom work. Use this plan to run the market research, build the scoring sheet, draft the validation landing page and waitlist/pre-sale copy, track the 14-day validation sprint, and then build v1, set up pricing and payments, and prepare the marketing and eight-week launch. Ask me before creating any paid account, posting anything publicly, emailing anyone, or spending money. Never write fake reviews, fake testimonials or pretend customer posts. Respect privacy: uploaded photos of people must have a clear retention and deletion promise, and never build features that generate images of other people without consent, celebrities, or minors.
+
+---
+
+## 1. Goal and target numbers
+- **Business:** A browser-based AI tool that does one job end to end (upload, process, download), sold as one-time packs or a subscription. Fully remote, self-serve, no calls, no custom orders.
+- **Long-term target:** A$250,000/year in gross sales.
+  - **Scenario A (one-time pack, A$39):** 6,411 orders/year = ~17.6 orders/day.
+  - **Scenario B (subscription, A$29/month, for repeat jobs like product photos):** A$250,000/year = ~A$20,833/month = ~718 active subscribers.
+- **Margins:** AI apps pay compute on every order. Pieter Levels reported Photo AI at US$105,000/month revenue and US$80,000/month profit in March 2026 (~76%). Plan for roughly 70–80% gross margin, not 95%.
+- **Payment fees:** Stripe Australia lists 1.65% + A$0.30 for domestic cards and 3.5% + A$0.30 for international cards. Budget ~4–5% if most buyers are overseas.
+- **Unit-economics sheet (Google Sheets):**
+  - Row 1: `Target Annual Revenue (AUD)` | `250000`
+  - Row 2: `Price Per Pack (AUD)` | `39`
+  - Row 3: `Orders Per Year` | `=B1/B2` (6,411)
+  - Row 4: `Orders Per Day` | `=B3/365` (17.6)
+  - Row 5: `Compute Cost Per Order (AUD)` | `4`
+  - Row 6: `Payment Fees Percent` | `5`
+  - Row 7: `Gross Margin Percent` | `=1-(B5/B2)-(B6/100)` (~85% with these inputs)
+- **First milestone (14-day validation):** 300+ targeted visitors, 10–20% waitlist signup rate, and **10+ paid Founding Customer pre-orders**.
+- **Validation budget cap:** A$100 for the whole 14-day sprint.
+- **Time budget:** 20–45 minutes/day during the 7-day setup sprint.
+
+---
+
+## 2. Proof that this model works (real, sourced)
+| Founder | Product | Numbers (self-reported or company-stated unless noted) | Source |
+|---|---|---|---|
+| **Danny Postma** (Dutch), HeadshotPro | AI professional headshots from a handful of selfies; one-time purchases for individuals, team plans for companies | Announced 16 Mar 2023 after earlier tries (Stock AI dropped after 3 months and ~US$1,500; ProfilePicture.AI; Deep Agency). Over **US$100,000 two weeks after launch** (first-person account via Startup Founder Stories / The Bootstrapped Founder). Company About page: **US$10,000,000+ revenue since launch**, 17,000,000 headshots, 200,000+ shoots. Starter Story (Dec 2024, labelled &quot;estimated from public sources&quot;): ~US$300K/month, ~222K monthly visits. Rewardful case study: affiliates bring **US$50K+/month, 15%+ of revenue**. July 2026: said a Google update, Gemini competition and rivals cut forecasts &quot;by a lot&quot;, and revenue is &quot;stable at still a beautiful number&quot;. | headshotpro.com/about ; startupfounderstories.com ; starterstory.com ; rewardful.com ; aifounderfiles.com |
+| **Pieter Levels** (Dutch, solo), Photo AI | AI photo studio: upload photos, train a model of the person, generate photo shoots | Launched 10 Feb 2023 after ~2 months building. 3 Jul 2023: **1,872 paying customers, US$61,808/month**. 6 Mar 2026: **US$105,000/month revenue, US$80,000/month profit**, &quot;40,870 line index.php&quot;. The AI Receipts: X bio showed US$86K/month (26 Oct 2026) and US$68K/month (18 Nov 2026). | levels.io launch post ; levels.io 3 Jul 2023 ; levels.io 6 Mar 2026 ; theaireceipts.com |
+| **Wesley Tian &amp; co-founder**, Aragon | AI headshot generator (plus AI photo editor/generator) | Started with US$15k–20k savings and a site with 12 waitlisted &quot;apps&quot;; people picked professional headshots. Prototype in a day with Gradio. Feb 2023 launch made US$3k. &quot;**We made $4.5M in 2024, and we&#x27;re currently at $900k/mo**&quot; (Mar 2025). US$35–75 packages vs ~US$250 US studio sessions. 1.3M+ users, 30M+ photos. Cold email, Meta ads and PR did not work; guerrilla marketing, building in public and affiliates did. | indiehackers.com interview, 29 Mar 2025 |
+
+**Reality check (payment-verified):** TrustMRR lists &quot;Headshots&quot;, a solo bootstrapped AI headshot app founded Oct 2024, with **US$81,365 all-time revenue but only US$182 in the last 30 days** (15 active subscriptions), as of 27 Dec 2026. Catalora (Dec 2026) reported another TrustMRR headshot app founded Sept 2025 with ~US$1,015 all-time. Viral avatar trends fade (Appfigures estimated Lensa earned US$37M+ in 60 days in late 2022, then asked if the ride was over). **Conclusion:** generic headshot clones are late; target a finished deliverable for one specific buyer.
+
+**Patterns to copy:** Replace a job people already paid for; sell a finished result, not model access; search + affiliates for long-term traffic; charge from the start; test cheaply and drop ideas that don&#x27;t sell; follow sales, not applause.
+
+---
+
+## 3. Customer, validated pain, red lines &amp; market-scoring checklist
+
+### Red lines
+1. **Privacy:** state how long uploaded photos are kept, whether you train on them, and delete on request. Example promise: _&quot;We delete your uploaded photos within 7 days and never train on them.&quot;_
+2. **Consent and likeness:** upload screen text: _&quot;Only upload photos of yourself, or photos you have permission to use.&quot;_ No celebrity lookalikes, no images of minors.
+3. **Provider rules:** read the acceptable-use policy of your AI model provider before building.
+4. **Honesty:** no fake reviews, testimonials or pretend posts.
+
+### Six traits of a great target (each with an example)
+1. **Already paid job:** e.g. a studio headshot session. Bad: a fun filter nobody pays for.
+2. **Clear, repeatable input and output:** e.g. upload 10 selfies, get 40 headshots. Bad: &quot;help me with my marketing&quot;.
+3. **Specific buyer with a deadline or listing:** e.g. job seeker needing a LinkedIn photo this week. Bad: casual fun users.
+4. **Visible search demand:** e.g. &quot;restore old photos online&quot;. Bad: a made-up category.
+5. **Beatable incumbents:** e.g. generic tools with likeness/watermark complaints. Bad: beloved tools plus free features in giant AI assistants.
+6. **Safe, low-risk content:** e.g. restoring old family photos. Bad: celebrity or minor imagery.
+
+**Trait 1 worksheet:** `Job | Who Pays Today | What They Pay and How Long It Takes`. Example: &quot;Product photos&quot; | &quot;Online shop owners&quot; | &quot;Lightbox, camera, editing or a freelance editor&quot;.
+**Trait 4 search test:** Google the job; ads, &quot;best AI ...&quot; comparison articles and dedicated tool pages signal buyer intent.
+**Trait 6 safety check:** (1) photos of people who didn&#x27;t upload them? (2) celebrities or minors? (3) allowed by the provider&#x27;s policy?
+
+### Where to mine pain (copyable searches)
+- **Launch directories:** Product Hunt (AI and Photography categories, top of month, read comments and maker replies); There&#x27;s An AI For That and Futurepedia (search the job, e.g. &quot;product photo&quot;, &quot;headshot&quot;, &quot;restore photo&quot;, &quot;floor plan&quot;; count tools and launch dates).
+- **Reddit:** r/Entrepreneur, r/SideProject, r/SaaS, r/microsaas, r/indiehackers, r/photography, r/linkedin, r/Etsy, r/Flipping (read rules first). Past-year searches:
+  - `site:reddit.com &quot;AI headshot&quot; &quot;doesn&#x27;t look like me&quot; OR &quot;refund&quot;`
+  - `site:reddit.com &quot;product photos&quot; &quot;expensive&quot; OR &quot;takes forever&quot;`
+  - `site:reddit.com &quot;restore old photos&quot; &quot;recommend&quot; OR &quot;worth it&quot;`
+  - `site:reddit.com &quot;is there an app&quot; &quot;photo&quot; &quot;for my listings&quot;`
+  - `site:reddit.com &quot;I wish there was&quot; AI tool photo`
+- **YouTube:** &quot;best AI headshot generator&quot;, &quot;AI product photography tutorial&quot;, filter to this year; open 5 videos with 10,000+ views; Ctrl+F comments for &quot;doesn&#x27;t look like&quot;, &quot;expensive&quot;, &quot;refund&quot;, &quot;cancel&quot;, &quot;alternative&quot;.
+- **Reviews:** Trustpilot or G2 (top 3 tools, 2–3 star reviews); Apple App Store and Google Play (top 5 apps, 3 stars or lower).
+- **Facebook groups:** e.g. &quot;Etsy Sellers&quot;, &quot;Real Estate Agents&quot;, &quot;LinkedIn Job Seekers&quot;; join 2, observe 1 week.
+- **Freelance marketplaces:** Fiverr and Upwork, e.g. &quot;product photo editing&quot;, &quot;photo restoration&quot;; note price and delivery time of top sellers.
+- **3-question DM (zero pitch):**
+  &gt; _&quot;Hey [Name], saw your post about [tool or task], thanks for the honest breakdown. I&#x27;m researching photo tools for [type of buyer], zero pitch, nothing for sale. If you have 60 seconds: (1) what did you try, and what did you pay? (2) what exactly went wrong with the result? (3) what would the perfect result look like, and what would you pay for it?&quot;_
+
+### Research spreadsheets &amp; Grok Bot prompts
+- **AI Tool Pain Log (4 columns):** `Candidate Idea | Source URL | Exact Buyer Quote | Product Wedge`; tag each quote quality / price / billing / speed. Collect 20 quotes per idea.
+- **Competitor Teardown (6 columns):** `Competitor | What It Does | Price | Free Tier or Not | Top Praise | Top Complaint`.
+- **Keyword Audit Table (5 columns):** `Keyword | Search Signal | CPC Signal | Buyer Intent | Content Use`.
+  - Five patterns: `AI &lt;job&gt;`, `&lt;job&gt; generator`, `&lt;job&gt; online`, `&lt;job&gt; for &lt;buyer&gt;`, `best &lt;job&gt; AI`.
+  - Tools (checked Dec 2026): **Google Trends** (free), **Google autocomplete / People also ask / related searches** (free), **Google Keyword Planner** (in Google Ads), **Keywords Everywhere Bronze** US$84/yr billed annually, 100,000 credits, **Ahrefs** Starter US$29, Lite US$129/mo (per a 13 Dec 2026 pricing guide).
+- **Prompt 1:** `Research these three AI tool ideas: [Idea 1], [Idea 2], [Idea 3]. For each, cite with URLs: the top 5 existing tools and their prices, the top 5 recurring complaints from Trustpilot, app store and Reddit reviews, any launch on Product Hunt in the last 12 months, and whether Google Trends shows steady, rising or fad-like interest. Output a markdown table.`
+- **Prompt 2:** `Here are 20 verbatim complaints about existing tools for [Idea]: [paste quotes]. Group them into the top 4 pain themes ranked by frequency, and for each theme write one product feature and one landing-page bullet.`
+- **Prompt 3 (score challenge):** `Here is my scoring sheet: [paste]. For each score, argue the opposite case in one sentence and suggest whether the score should change.`
+
+### Six-column scoring sheet (1–5 each, max 30; advance only 24+/30)
+1. **Already Paid Job** (5 = people pay humans/studios; 1 = nobody pays)
+2. **Search Demand** (5 = steady/rising buyer searches; 1 = almost none)
+3. **Specific Buyer** (5 = clear buyer with deadline/listing; 1 = casual fun users)
+4. **Incumbent Weakness** (5 = loud repeated complaints; 1 = beloved tools or free assistant features)
+5. **Price Versus Compute** (5 = buyers pay US$30+ and compute is a few dollars or less per order; 1 = free expectations, expensive compute)
+6. **Safety and Simplicity** (5 = low-risk content, simple I/O; 1 = others&#x27; faces, minors, celebrities, custom work)
+
+_Illustrative scores (rubric examples, not measured data):_ generic AI headshots 5/5/3/1/4/4 = **22** (skip, crowded); AI product photos for handmade sellers 4/4/5/3/4/5 = **25** (validate); AI pet portraits 3/4/2/3/3/5 = **20** (skip for now). Write the evidence next to every score.
+
+**Price check before scoring:** old service price vs top AI competitor price vs estimated compute per order. **Repeat check:** mark each idea &quot;one-off&quot; (e.g. headshots, often one-time packs) or &quot;repeat&quot; (e.g. monthly product photos, subscription).
+
+---
+
+## 4. 14-Day Validation Sprint &amp; Go / Pivot / Kill Criteria
+
+### Test 1: One-page landing page + waitlist (Carrd; Pro Standard US$19/yr adds custom domains and forms)
+- **Headline:** `Studio-quality product photos from one phone snap.`
+- **Subheadline:** `Upload a photo of your handmade product and get 8 clean, correctly sized listing photos in 2 minutes. No lightbox, no editing skills.`
+- **Bullets:** White background, lifestyle background and square crop, ready for your shop. / Consistent style across your whole catalogue. / Pay per pack, no subscription.
+- **Price line:** `Launch price: A$29 for 40 photos.` Show 3–6 real self-made samples.
+- **Button:** `Join the waitlist and get 50% off at launch.`
+- **Target:** 10–20% waitlist signup rate from targeted visitors.
+
+### Test 2: Paid Founding Customer pre-sale (Stripe Payment Link)
+- **Thank-you page:** _&quot;You&#x27;re on the list. Want to lock in Founding Customer pricing? Pay A$15 today instead of A$29 and get 40 listing photos when we launch on [date 4 weeks out]. If we miss that date, or you&#x27;re not happy with your results, email us for a full refund.&quot;_
+- **Day-2 email:** Subject `Quick question about your product photos`. _&quot;Hi, thanks for joining the waitlist. One quick question: what kind of products do you sell, and what&#x27;s the hardest part of photographing them? Hit reply and tell me in one line. P.S. Founding Customer pricing at A$15 stays open until [date].&quot;_
+- **Day-7 email:** Subject `48 hours left for A$15 Founding Customer access`. _&quot;Hi, thanks to everyone who replied. Handmade jewellery and candles came up most, so those styles will be ready first. Founding Customer pricing at A$15 closes in 48 hours on [date]. Full refund if we miss launch or you&#x27;re not happy. Grab your spot here: [link].&quot;_
+
+### Test 3: Value-first community post (no sales link)
+- **Title:** `I tested AI product photos on 5 handmade items: good enough for listings or not?`
+- **Body:** _&quot;I ran 5 phone photos of handmade products through an AI photo tool I&#x27;m building and posted the before and after below. Honest feedback welcome: would you use these in your shop? What&#x27;s missing? If you want to try it on your own product, comment or DM me and I&#x27;ll add you to the early list.&quot;_
+- Honest alternative to guerrilla posts: _&quot;I turned 5 phone selfies into LinkedIn headshots with an AI tool I built. Here are the raw selfies and the results, honest feedback welcome.&quot;_
+- **Traffic sources:** 1–2 relevant subreddits, 1–2 Facebook groups, own network/social, free directory listing once a demo exists. Tag links with UTM, e.g. `?utm_source=reddit`.
+
+### Optional multi-idea waitlist test (Wesley&#x27;s 12-app test, scaled down)
+One page listing 3–5 ideas, each with its own &quot;Join the waitlist&quot; button, e.g. &quot;AI headshots for real estate agents&quot;, &quot;AI product photos for handmade sellers&quot;, &quot;AI old photo restoration&quot;. After 7 days, build only the one with the most signups.
+
+### Validation Tracker &amp; rules (Day 14)
+- **Tracker (7 columns):** `Date | Traffic Source | Visitors | Waitlist Signups | Signup % | Paid Pre-Orders | Revenue AUD`.
+- **GO:** 300+ targeted visitors, 10%+ signups, 10+ paid pre-orders. Proceed to Part 2.
+- **PIVOT:** good signups but &lt;3 pre-orders. Email non-buyers: _&quot;Honest 1-line feedback: what stopped you grabbing Founding Customer access: price, quality of the samples, or timing?&quot;_ Change ONE thing and re-test 7 days.
+- **KILL:** &lt;5% signups after 3 active communities. Refund within 24 hours: _&quot;Hi [Name], quick update: I didn&#x27;t get enough Founding Customers to build this tool to the standard it deserves, so I&#x27;ve issued a full refund today. Thanks for backing the idea, and reply anytime if you&#x27;d like to hear what I build next.&quot;_
+- **Decision Log:** `Date | Idea | Evidence | Decision`, e.g. &quot;Jan 10, 2027 | AI product photos for handmade sellers | 350 visitors, 52 signups, 14 pre-orders | GO, build v1&quot;.
+
+### Early traps
+1. **Generic clone:** top 5 results are established apps with thousands of reviews; narrow to one buyer.
+2. **Viral fad:** Trends spike fell by more than half; treat as fad unless need recurs.
+3. **Ignoring compute:** run 10 test orders; compute should be under 15% of price.
+4. **Ignoring privacy:** write the data promise before launch.
+5. **Compliments vs demand:** count payments, not likes.
+
+### 7-Day Action Plan
+- **Day 1 (30m):** Build scoring sheet; list 5 ideas, e.g. AI product photos for handmade sellers, AI headshots for real estate agents, AI old photo restoration, AI menu photos for cafes, AI pet portraits. Create a Google Drive folder &quot;AI Micro App&quot;.
+- **Day 2 (40m):** Run Prompt 1; check Product Hunt and There&#x27;s An AI For That; narrow to top 3.
+- **Day 3 (45m):** Collect 20 verbatim complaints per idea; cluster with Prompt 2.
+- **Day 4 (30m):** Google Trends, autocomplete, Keyword Planner/Keywords Everywhere across 5 keyword patterns; fill Keyword Audit Table.
+- **Day 5 (30m):** Score top 3; pick one at 24+; run 10 test outputs with an existing AI tool to check quality and compute; write one-sentence promise, e.g. &quot;Studio-quality listing photos from one phone snap, in 2 minutes.&quot;
+- **Day 6 (45m):** Make 5 real before-and-after samples; publish Carrd landing page + waitlist; add Founding Customer pre-sale via Stripe Payment Link.
+- **Day 7 (30m):** Publish no-link before-and-after post in one subreddit and one Facebook group; start 14-day clock; send Day-2 and Day-7 emails; Go/Pivot/Kill on Day 14.
+
+---
+
+## 5. Product spec v1
+_To Grok Bot: use Sections 5–10 to build and launch v1 after a GO decision. Worked example: AI product photos for handmade sellers. Keep the product fully self-serve, with no onboarding calls and no custom work. Ask me before creating paid accounts, publishing, sending messages or spending money._
+
+**Scope sentence:** The customer uploads one phone photo of a handmade product and receives one zip file containing four listing photos.
+
+- **Input:** one JPEG, PNG or WebP, up to 10 MB. Resize to max 2,000 px on the longest side and strip metadata.
+- **Preset choice:** Timber table, Linen and daylight, or Gift season. No free-text prompt box.
+- **Output:** 1 credit = 1 product = 4 square JPEG images (2 on plain white, 2 in the chosen background), delivered as one ZIP.
+- **Free preview:** one watermarked image per verified email. If the customer buys, reuse that image as one of the four.
+- **Locked generation prompt:** `Keep the product&#x27;s shape, colour, texture, label and markings exactly as in the uploaded photo. Change only the background and lighting to [preset].`
+- **Later list (not v1):** mobile apps, team accounts, video, batch uploads, custom brand templates. Log requests as `Date | Request | Order ID` and review monthly.
+- **Consistency update:** the Part 1 validation copy mentioned both 8 photos and 40 photos. Replace public landing-page copy with the offers in Section 6. Honour every existing Founding Customer pre-order exactly as sold. Honour the Part 1 waitlist promise as well: give every existing waitlist subscriber who was promised 50% off at launch a code, such as `WAITLIST50`, for 50% off their first pack, usable once per customer.
+
+### Upload-to-delivery flow
+1. **Landing page:** show 5 real before-and-after pairs of products the owner photographed.
+2. **Upload screen:** `One product per photo. Use daylight. Fill at least half the frame with the product. JPEG, PNG or WebP, up to 10 MB.` Show one good and one blurry example. Error copy: `This file is 14 MB. Please upload a photo under 10 MB.`
+3. **Sign-in and consent:** passwordless email link or code through Supabase Auth. Require the consent checkbox below.
+4. **Preview:** generate one watermarked image. Protect with Cloudflare Turnstile. Stop new free previews when daily free-preview spend reaches A$10.
+5. **Payment:** hosted checkout. Add credits only after a verified payment webhook. Store processed event IDs and ignore duplicates.
+6. **Generation:** deduct 1 credit when the job starts. Run remaining images through Inngest. Progress text: `Creating photo 3 of 4. You can close this page and we&#x27;ll email you.`
+7. **Failure:** if 4 usable images cannot be produced, automatically return the credit. Email: `We couldn&#x27;t finish your photos. Your credit has been returned, and you can try again from your orders page.`
+8. **Delivery:** email a link to the private orders page. Subject: `Your listing photos are ready`. Body: `Your four photos are ready to download as a zip file. We&#x27;ll keep them for thirty days, so save them to your device before then.`
+9. **Download page notice:** `These images are for your extra listing photos. Include an unedited photo of the real product as well, and check that every image matches what you&#x27;ll send.` Most Etsy listings must include at least one unedited photo of the actual item (Etsy policy from 22 Oct 2026).
+
+### Self-serve rules
+- Under the pricing table: `Every pack includes the same four photo types and three background styles. We don&#x27;t offer custom edits.`
+- Reply to custom requests: `Thanks for asking. We don&#x27;t do custom edits, but you can use another credit and choose the linen background. I&#x27;ve added your suggestion to our ideas list.`
+- Account page buttons: Download receipt, Buy more credits, Cancel subscription, Delete my photos.
+- Add a new preset for everyone only after repeated requests and a passing 20-product test, e.g. a &quot;dark slate&quot; preset requested by jewellery sellers.
+- Pre-launch usability test: 3 people who haven&#x27;t seen the app complete a test order while the owner stays silent.
+
+### Quality guardrails
+- **Fixed test set:** 20 own photos, including clear glass, shiny jewellery, printed labels, a white object on white, and a dark object. Launch only if at least 18 of 20 products produce 4 usable photos.
+- **Scoring:** pass/fail on shape and colour, label text, extra or missing parts, and sharpness.
+- **Automated check prompt:** `Compare image 2 with image 1. Return pass or fail. Fail if the product shape, colour, label text or number of parts changed, or if the image contains a person.`
+- **Retry limits:** 1 automatic retry per product + 1 customer redo of a single photo per product = maximum 6 generated images per product.
+- **Logging:** store model, prompt version, image count and actual cost for every job. Retest a backup provider on the same 20 photos monthly.
+- **Spending cap:** alert at 70% of a daily AI budget of A$50; pause new jobs at A$50.
+
+### Privacy, consent and deletion
+- **Required checkbox (unticked):** `I own this photo or have permission to use it. I agree to you processing it to create my photos, as described in the privacy policy.`
+- **Optional marketing checkbox (unticked):** `Send me occasional tips and offers by email.`
+- **Optional testimonial permission after delivery:** `You may show this before-and-after on your website.`
+- **Retention promise:** `We delete your uploaded photos within 7 days and your finished photos within 30 days. We don&#x27;t use your photos to train AI models. You can delete everything sooner from your account page.`
+- **Implementation:** private R2 bucket with `uploads/` and `finished/` prefixes; signed download links valid for 10 minutes; daily deletion job removes uploads after 5 days and finished images before day 30; R2 lifecycle rules as backup (Cloudflare says lifecycle removal is typically within 24 hours and can take longer). Delete ZIP files on the same schedule as finished images.
+- **AI provider:** disable fal request-history storage with `X-Fal-Store-IO: 0`, set media expiry to 1 day with `X-Fal-Object-Lifecycle-Preference`, and restrict media access. Check each provider&#x27;s training and retention terms before publishing the promise.
+- **Data stored:** email, orders, credit balance, consent timestamps and policy versions. Card details stay with the payment provider. No photos or emails in analytics.
+- **Delete button confirmation:** `Your photos have been deleted. We keep your payment receipt for accounting.`
+- **If adapting to photos of people:** `Upload photos of yourself only. You must be 18 or older. Don&#x27;t upload photos of children or other people.` Block celebrity lookalikes.
+
+## 6. Pricing &amp; offer
+_Proposed launch prices in AUD, set by this plan for testing. They replace the draft validation prices._
+
+| Offer | Price | Includes | Per image |
+|---|---|---|---|
+| Free preview | A$0 | 1 watermarked image, once per verified email | n/a |
+| Starter pack | A$19 one-time | 2 products, 8 images | A$2.38 |
+| **Standard pack (main offer)** | **A$39 one-time** | **5 products, 20 images** | **A$1.95** |
+| Catalogue pack | A$69 one-time | 10 products, 40 images | A$1.73 |
+| Monthly plan (add later) | A$29/month | 4 products, 16 images per month | A$1.81 |
+
+- **Model choice:** pay-per-pack suits occasional buyers; credits let buyers use a pack over time; subscriptions suit repeat sellers. Launch with one-time packs implemented as credits. Add the monthly plan only after 10 customers buy a second pack within 60 days.
+- **Credit terms:** `Use your credits any time in the next twelve months.` Monthly: `Renews at A$29 each month until you cancel. Monthly credits expire at the end of each billing month.` Have these terms reviewed before publishing.
+- **Founding Customers:** grant 10 credits (40 images) to everyone who prepaid A$15 for 40 photos. Email: `Your founding pack is ready. Sign in with this email address to find your ten credits.`
+- **Offer copy:** `Five products, twenty listing photos, A$39, one payment.`
+- **Upsell:** after the last credit is used, show one message: `That was your last credit. The Standard pack gives you five more products for A$39.`
+- **Refund promise (checkout, terms, delivery email):** `If you&#x27;re unhappy with your photos, email us within thirty days of purchase and we&#x27;ll refund your payment in full. This promise is in addition to your rights under the Australian Consumer Law and other laws that apply to you, and it doesn&#x27;t limit those rights.` Refund to the original payment method. Never use &quot;no refunds&quot; or &quot;all digital sales are final&quot;.
+- **EU/UK checkout:** add a separate unticked checkbox for immediate digital delivery, e.g. `Start creating my photos now. I understand I may lose my withdrawal right once generation begins.` Have a lawyer check it for target countries.
+
+## 7. Tool stack &amp; Australian basics
+_Prices checked 29 Dec 2026. AUD conversions use a rounded planning rate of US$1 = A$1.55; the market rate that day was about US$1 = A$1.534. Exclude taxes unless stated. Recheck prices before buying._
+
+| Job | Tool | Cost | URL |
+|---|---|---|---|
+| **Main image editing API (recommended)** | fal.ai, Nano Banana 2 edit | A$0.124 (US$0.08) per 1K image; A$0.186 (US$0.12) at 2K. Older Nano Banana edit US$0.0398; Nano Banana Pro US$0.15 | https://fal.ai/pricing ; https://fal.ai/models/fal-ai/nano-banana-2/edit |
+| Alternative model host | Replicate | FLUX schnell US$3 per 1,000 images; FLUX dev US$0.025/image; FLUX 1.1 Pro US$0.04/image (these are text-to-image models); some models billed by hardware time | https://replicate.com/pricing |
+| Direct model API | OpenAI image API, GPT Image 2.6 | US$8 per 1M image input tokens; US$30 per 1M image output tokens | https://developers.openai.com/api/docs/pricing |
+| Direct model API / backup | xAI Grok Imagine Image 2.0 | US$0.04 per 1K low image, US$0.06 per 1K medium image, plus US$0.01 per input image | https://docs.x.ai/docs/pricing |
+| Experimenting with open models | Hugging Face Inference Providers | Pass-through provider prices; free users buy credits. PRO A$13.95 (US$9)/month with US$2 monthly credits | https://huggingface.co/pricing |
+| Web app and hosting | Next.js (free) on Vercel | Hobby free, non-commercial only. Pro A$31.00 (US$20)/month, includes US$20 usage credit | https://nextjs.org ; https://vercel.com/docs/plans/pro-plan |
+| Database and sign-in | Supabase | Free (projects pause after 1 week inactivity); Pro from A$38.75 (US$25)/month | https://supabase.com/pricing |
+| Private photo storage | Cloudflare R2 | 10 GB-month free; standard storage US$0.015/GB-month, rising to US$0.0185 from 1 Jan 2027 for new subscriptions (existing ones from 15 Mar 2027); free egress | https://developers.cloudflare.com/r2/pricing/ |
+| Background jobs | Inngest | Free: 50,000 executions/month; Pro from A$153.45 (US$99)/month | https://www.inngest.com/pricing |
+| Bot protection | Cloudflare Turnstile | Free plan | https://developers.cloudflare.com/turnstile/plans/ |
+| AI app builder (alternative) | Lovable | Free; Pro A$38.75 (US$25)/month for 100 credits; code export via GitHub | https://lovable.dev/pricing |
+| No-code builder (alternative) | Bubble | Free to build; web-only Starter A$60.45 (US$39)/month monthly, or A$49.60 (US$32)/month billed annually | https://manual.bubble.io/account-and-marketplace/account-and-billing/pricing-plans |
+| Payments (recommended for mainly Australian buyers) | Stripe Australia | Domestic cards 1.65% + A$0.30; international cards 3.5% + A$0.30 (page notes lower pricing from 1 Apr 2027) | https://stripe.com/au/pricing |
+| Merchant of record | Paddle | 5% + 50¢ per checkout transaction; no monthly fee | https://www.paddle.com/pricing |
+| Merchant of record alternative | Stripe Managed Payments | Additional 3.5% per transaction on top of payment fees | https://support.stripe.com/questions/managed-payments-pricing |
+| Do not use for a new store | Lemon Squeezy | Pricing page still shows 5% + 50¢, but new sign-ups closed 16 Nov 2026; stops processing payments 31 Mar 2027 | https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy |
+| Transactional email | Resend | Free: 3,000/month, 100/day; Pro A$31.00 (US$20)/month for 50,000 | https://resend.com/pricing |
+| Marketing email | Kit | Free up to 10,000 subscribers; Creator for 1,000 subscribers US$390/year (displayed as US$33/month billed annually) | https://kit.com/pricing |
+| Combined email alternative | Loops | Free up to 1,000 subscribed contacts and 4,000 sends per rolling 30 days; Growth from A$75.95 (US$49)/month | https://loops.so/pricing |
+| Product analytics | PostHog | Free 1 million analytics events/month | https://posthog.com/product-analytics/pricing |
+| Privacy-friendly web analytics | Plausible | Starter A$13.95 (US$9)/month, 1 site, 10,000 page views | https://plausible.io/#pricing |
+| Search monitoring | Google Search Console | Free | https://search.google.com/search-console |
+| Design | Figma; Canva | Figma Starter free; Professional full seat A$24.80 (US$16)/month. Canva for social graphics | https://www.figma.com/pricing/ ; https://www.canva.com/ |
+| Policy drafts | Termly | Free: 1 basic policy; Starter A$15.50 (US$10)/month billed annually or A$21.70 (US$14) monthly | https://termly.io/pricing/ |
+| Affiliates | Rewardful; Tolt | Rewardful from A$75.95 (US$49)/month (US$7,500/month affiliate revenue), 0% transaction fee. Tolt Growth A$153.45 (US$99)/month (up to US$20,000/month partner revenue); Pro A$308.45 (US$199)/month | https://www.rewardful.com/pricing ; https://tolt.com/pricing |
+
+**Recommended combination:** Next.js on Vercel + Supabase + Cloudflare R2 + fal.ai + Inngest + Stripe + Resend + Kit + PostHog. Fixed monthly cost at launch: US$45 (about A$69.75), plus domain and usage. If building without code, use Lovable or Bubble instead and keep the same payment, storage and deletion rules.
+
+**Model selection test:** run 5 product photos through 3 editing models; record `Model | Cost | Time | Pass/Fail`. Pick the cheapest model passing at least 4 of 5, then run the full 20-photo test set.
+
+### Per-order compute cost (Standard pack, A$39)
+| Item | Normal | Maximum within limits |
+|---|---|---|
+| Generated images | 20 | 30 (5 automatic retries + 5 customer redos) |
+| fal Nano Banana 2 at US$0.08 | US$1.60 | US$2.40 |
+| Allowance for automated quality checks (budget assumption) | US$0.10 | US$0.15 |
+| Total AI cost | US$1.70 = A$2.64 | US$2.55 = A$3.95 |
+| Stripe fee | A$0.94 domestic | A$1.67 international |
+| **Remaining before GST, refunds, free previews, ads and fixed costs** | **A$35.42** | **A$33.38** |
+
+- 100 unused free previews cost US$8 = A$12.40.
+- 100 Standard orders at normal cost ≈ A$264 in AI usage.
+- Payment fees on A$39: Paddle ≈ A$2.73; Stripe international + Managed Payments ≈ A$3.03, before currency conversion fees.
+- Founding Customer pack: A$15 for 40 images; normal AI cost US$3.20 (A$4.96) before checks.
+- Spreadsheet: B1 image price (US$), B2 images per order, B3 exchange rate, B4 check allowance (US$) → AI cost AUD `=(B1*B2+B4)*B3`.
+- After the first 10 real orders, replace estimates with actual provider usage.
+
+### Merchant of record and global tax
+- With standard Stripe, the business is the seller and must assess GST, VAT and US sales tax obligations.
+- A merchant of record (Paddle or Stripe Managed Payments) is the seller to the customer and handles indirect sales tax collection and remittance.
+- Choose by buyer location: e.g. if 8 of 10 pre-orders are Australian, start with Stripe; if 7 are spread across the US, UK and Germany, compare Paddle.
+
+### Australian basics (general information, not tax or legal advice)
+- **ABN:** free through the Australian Business Register. Register a business name if trading under a name different from your own.
+- **GST:** register when GST turnover (gross income from all your businesses, before expenses) is A$75,000 or more. Register within 21 days of becoming aware you&#x27;ll exceed the threshold. Voluntary registration is possible. Set a review alert at A$60,000.
+- **Overseas sales:** exports of services and other intangibles are generally GST-free if the recipient is outside Australia and the service is used outside Australia, subject to exceptions. GST-free exports generally still count towards GST turnover. The buyer&#x27;s country may impose its own VAT or sales tax.
+- **GST amount:** GST is 1/11 of a GST-inclusive price; A$39 includes about A$3.55 GST. Record buyer country at checkout.
+- **Privacy:** most businesses with turnover of A$3 million or less are generally exempt from the Privacy Act, with exceptions; overseas privacy laws may still apply.
+- **Marketing email:** under the Spam Act, get consent, identify the sender and include a working unsubscribe link.
+- Publish terms, privacy policy and refund policy; have a lawyer review them.
+
+## 8. Accounts to create checklist
+_Create in this order. Use a dedicated business email, a password manager and two-factor authentication. Prepare each step, and ask me before any registration, purchase or paid upgrade._
+
+1. **ABN and business name:** apply free at https://www.abr.gov.au if not already held; register a business name through ASIC/business.gov.au if needed.
+2. **Domain and business email:** buy the domain (Cloudflare Registrar or another registrar; check the price at checkout), create `hello@` and keep using the Part 1 Carrd waitlist until the app replaces it.
+3. **GitHub:** private repository for the code.
+4. **Product Hunt:** create a personal account in week 1.
+5. **AI providers:** fal.ai main account; xAI or OpenAI as backup; separate account for the vision-check model if needed. Store keys only as server-side secrets. Set spending alerts.
+6. **Cloudflare:** private R2 bucket, lifecycle rules and Turnstile.
+7. **Supabase:** project, database tables (users, orders, credits, jobs, consent, processed webhook events), passwordless auth, row level security.
+8. **Vercel:** connect the GitHub repo; Hobby for private development, Pro before taking public payments.
+9. **Inngest:** background generation and daily deletion jobs.
+10. **Resend and Kit:** verify the sending domain; import only opted-in waitlist contacts into Kit.
+11. **Stripe or Paddle:** start in test mode; create the three one-time packs and webhook. Complete identity verification and activate live mode before week 4.
+12. **PostHog, Plausible (optional) and Google Search Console:** track upload page viewed, photo uploaded, preview created, checkout started, payment completed.
+13. **Supabase Pro:** upgrade before week 4 so the live database has daily backups.
+14. **Affiliate tool:** Rewardful or Tolt only after manual affiliate sales justify the monthly fee; confirm compatibility with the chosen payment provider.
+
+**End-to-end acceptance tests:** two accounts cannot see each other&#x27;s orders; duplicate webhook adds credits once; test refund works; failed generation returns credit; delete button removes files; delivery email reaches Gmail and Outlook inboxes; no secret keys appear in browser code.
+
+## 9. Marketing &amp; launch plan
+**Tracking:** tag every link, e.g. `?utm_source=producthunt&amp;utm_medium=launch` or `?utm_source=taaft&amp;utm_medium=directory`. Log each channel in `Channel | Visitors | Previews | Paid Orders | Refunds | Revenue | Spend`.
+
+### Product Hunt and directories
+- **Product Hunt:** free submission. Prepare a week ahead. Tagline: `Four listing photos from one phone snap of your product.` First comment: `Hi Product Hunt, I built this for people who photograph handmade products on their kitchen table. Here&#x27;s a candle photographed next to my washing basket, and the four results.` Never ask for upvotes or pay for votes. Check the launch time converted from Pacific Time.
+- **Directories:** There&#x27;s An AI For That (its contact page lists a US$49 one-time standard listing; maximum exposure US$437) and Futurepedia (current submission price not verified). Start with free directories. Tracker: `Directory | Submission URL | Cost | Submitted | Live | Visitors | Sales`.
+- Review each directory after 30 days; only pay for similar listings if the tracked sales justify it.
+
+### SEO landing pages
+- Publish 5 hand-written pages: AI product photos for jewellery, candles, ceramics and soap, plus white background product photos.
+- Each page: 4 real before-and-after pairs for that product type, photography tips specific to it, and a button that opens the upload screen with a suitable preset selected.
+- **Programmatic SEO:** wait 4–6 weeks after the first 5 pages. If pages gain impressions and signups in Google Search Console, add 5 more with unique examples. Google treats many pages generated mainly to manipulate rankings as scaled content abuse. Skip any page that differs only by the product name.
+- Submit `/sitemap.xml` in Google Search Console. Every two weeks, review queries with impressions and few clicks and improve those pages.
+
+### Short-form video
+- 15–20 second vertical videos for TikTok, Instagram Reels and YouTube Shorts: finished image in the first 2 seconds, then the original, then the upload and four results. Caption: `One phone photo, four listing photos.`
+- Record 6 videos in one afternoon; post 3 per week. Make more of whichever product type brings the most tracked visits.
+
+### Reddit and communities
+- Read each community&#x27;s rules. Reddit prohibits repeated or unsolicited spam. Disclose ownership.
+- Example reply where links/self-promotion are allowed: `Try placing it beside a window with a sheet of white paper on the opposite side to bounce light back. I also built a tool for this, but the paper trick works with any phone.`
+- Routine: 15 minutes Monday, Wednesday and Friday; answer questions in r/Etsy and one handmade sellers Facebook group. Draft replies for my approval.
+
+### Affiliates
+- Start manually with unique Stripe codes, e.g. `CRAFTS20`, for the first 3 partners.
+- Commission: 20% (A$7.80 on A$39), paid after the 30-day refund window.
+- Invitation: `Hi, I liked your video on photographing ceramics. I make a product-photo tool for handmade sellers. Would you like a free pack to test? If you choose to recommend it, I pay 20% of each sale.`
+- Require affiliates to disclose affiliate links. Move to Rewardful or Tolt when commissions and volume justify the subscription.
+
+### Paid ads
+- Start only after organic paid sales. Google Search, exact-match keywords: `&quot;AI product photography&quot;`, `&quot;AI product photo generator&quot;`, `&quot;product photo background remover&quot;`.
+- Budget: A$10/day for 10 days = **A$100**. Check daily; Google says most campaigns may spend up to 2× the average daily budget on a given day.
+- Negative keywords: free download, jobs, course, stock photos, camera repair. Review search terms every 2 days.
+- **Stop-loss:** pause at **A$50 spent with 0 paid orders**, or at **A$100 spent if cost per paid order exceeds A$20**.
+- **Scale:** if within target (e.g. 8 sales from A$100 = A$12.50 each), raise budget by at most 50%, e.g. A$10 to A$15/day, keeping the A$20 limit. Test one platform at a time; give any later Meta or Pinterest test a separate A$100 budget with the same rules.
+- Initial paid marketing cap: **A$100 in ads**, plus up to about A$76 (US$49) for one optional directory listing. Affiliates are paid only after sales.
+
+### Launch tactics
+- Deliver to Founding Customers first, then open to the opted-in waitlist, then launch on Product Hunt.
+- Waitlist email: `The app is open. Your first preview is free, and packs start at A$19.` For waitlist subscribers promised 50% off on the Part 1 landing page, append: `Use code WAITLIST50 for 50% off your first pack.`
+- Product Hunt morning email: `We&#x27;re on Product Hunt today. Come and try it and tell us what you think.`
+- Use only real deadlines for launch offers. Make one live purchase and refund it on launch morning.
+- Use only real customer images and testimonials, with permission.
+
+## 10. 30/60/90-day plan
+### Eight-week launch plan
+| Week | Work | Done when |
+|---|---|---|
+| 1 | Lock scope; ABN if needed; domain; GitHub; Product Hunt account; compare AI models on 20 photos | Main and backup models chosen |
+| 2 | Build upload, consent, sign-in, preview and generation | Private end-to-end generation works |
+| 3 | Add payments, delivery email, private storage, deletion; draft legal pages; publish 2 SEO pages; start community answers | Acceptance tests mostly passing |
+| 4 | Run all acceptance tests; deliver 10 credits to each Founding Customer by the promised date (4 weeks from pre-sale); email: `Which of your photos would you actually use in a listing, and which wouldn&#x27;t you use?` | Founding Customers served; failures fixed |
+| 5 | Fix common problems; soft launch to opted-in waitlist; publish 2 more SEO pages; start 3 short videos/week | Public purchases working |
+| 6 | Product Hunt launch; submit to free directories; publish the 5th SEO page | Launch page and directory tracker live |
+| 7 | Invite 5 potential affiliates; run A$100 Google Search test with stop-loss | Ad test completed or stopped |
+| 8 | Review channel results, refunds and actual AI cost; choose the top 2 channels | Written Decision Log entry |
+
+### Days 57–90
+- Continue the top 2 channels and publish the next SEO pages only if Search Console shows traction.
+- Offer the A$29 monthly plan if 10 customers have bought a second pack within 60 days.
+- Review costs and milestones against Section 12.
+
+### Grok Bot build prompt
+`Using Sections 5–10 of this plan, create the repository and implement v1 of the product-photo app. Start with the upload page only: one JPEG, PNG or WebP under 10 MB, three background presets, private storage. Then add sign-in, preview, payments, background generation, delivery and deletion one at a time. Use payment test mode. Keep all secret keys server-side. Stop and ask me before creating paid accounts, deploying publicly, sending emails or spending money.`
+
+---
+
+## 11. Low-touch support policy
+_Added in Part 3 (30 Dec 2026). Target (plan target, not a promise): under 30 minutes of support a week by month 3; under 5 support emails per 100 orders._
+
+### Refunds (self-serve)
+- Never write &quot;no refunds&quot; or &quot;all digital sales are final&quot;. The ACCC says a business can&#x27;t take away consumer guarantee rights with a &quot;no refunds&quot; sign or by saying refunds aren&#x27;t available (at all or after a set number of days).
+- Voluntary promise (checkout, terms, every delivery email), word for word: `If you&#x27;re unhappy with your photos, email us within thirty days of purchase and we&#x27;ll refund your payment in full. This promise is in addition to your rights under the Australian Consumer Law and other laws that apply to you, and it doesn&#x27;t limit those rights.`
+- &quot;Request a refund&quot; button on the order page, with one dropdown: Photos didn&#x27;t look like my product / Photos weren&#x27;t good enough to use / I bought the wrong pack / I was charged twice / Something else.
+- Automatic rule: order &lt; 30 days old AND first refund for that email → refund via the payment provider&#x27;s refund API and remove unused credits. Repeat refunder or &quot;Something else&quot; → daily review list.
+- Confirmation text: `Your refund of A$39 is on its way to the card you paid with. Banks usually show it within five to ten business days. Your unused credits have been removed. If you&#x27;d like to try again later, your account is still here.`
+- Failed generation after 1 automatic retry → credit returned automatically (Part 2 wording).
+- Duplicate identical payments within 10 minutes → auto-refund the second: `You were charged twice for the same pack, so we&#x27;ve refunded the second payment. Nothing else to do.`
+- Proof point: HeadshotPro switched on automatic refunds about two months after its March 2023 launch (AI Founder Files) and says 96.7% of customers were satisfied and 3.3% refunded across 217,879 purchases, 2023–2026 (company claim).
+
+### Chargebacks
+- Stripe AUD dispute fee A$25, plus A$25 if you counter (Seamline table of Stripe&#x27;s schedule, checked 21 Nov 2026).
+- Clear statement descriptor matching the domain, e.g. `PRODUCTPHOTO APP`; repeat it in the receipt: `This charge will appear on your statement as PRODUCTPHOTO APP.`
+- Early fraud warning rule: order under A$70 with most credits unused → refund immediately and block the card. (Stripe: a significant number of Visa/Mastercard early fraud warnings become fraud disputes if not refunded.)
+- Stripe Radar: pay-as-you-go from A$0.08 per screened transaction (Stripe AU pricing page). Enable 3D Secure for risky payments.
+- Any email mentioning &quot;chargeback&quot;, &quot;dispute&quot;, &quot;scam&quot; or &quot;my bank&quot;: refund within 24 hours: `I&#x27;m sorry about this. I&#x27;ve refunded your A$39 in full, so there&#x27;s no need to contact your bank. You&#x27;ll see it in five to ten business days.`
+- Only counter a dispute with clear evidence: order time, email, sign-in record, download times, accepted refund terms.
+- Keep disputes / orders well under 1% (e.g. 2 in 500 = 0.4% fine; 5 in 500 = 1%, investigate).
+
+### Self-serve help (4 pieces)
+1. **&quot;How to get great photos&quot; page** above the upload button and in the welcome email: Daylight, not a ceiling light / One product per photo / Fill half the frame, each with a good and bad example.
+2. **10-question FAQ** (FAQ page + bottom of pricing page):
+   1. How many photos do I get? `Each credit is one product and gives you four photos: two on white and two in the background you pick.`
+   2. Do my credits expire? `You can use your credits any time in the next twelve months.`
+   3. What if a photo doesn&#x27;t look right? `Press Redo this photo. Each product includes one free redo.`
+   4. What photos work best? → link to photo tips.
+   5. Can I use these on Etsy, Amazon or my own shop? `Yes, you can use them for selling your products. Check each marketplace&#x27;s photo rules, and include at least one unedited photo of your real product.`
+   6. Do you keep my photos? `Uploads and results are deleted automatically after the number of days stated in our privacy policy. You can delete them sooner from your account page.`
+   7. How do I get a tax invoice? `Your receipt email includes a tax invoice, and you can download it again from your account page.`
+   8. Can I get a refund? → the 30-day promise word for word.
+   9. Can you edit my photo by hand or match an exact background? → no-custom reply below.
+   10. How do I delete my account? `Account settings, then Delete account. This deletes your photos and personal details.`
+3. **Status banner** switch in admin: `Photo generation is slower than usual right now. Your order is saved and will finish automatically, and you&#x27;ll get an email when it&#x27;s ready.`
+4. **Eight saved replies:** (1) lost link: `Here&#x27;s your link again. You can also sign in at any time with this email address to download your photos.` (2) photo quality: `Sorry these didn&#x27;t work. The best fix is a new photo in daylight with the product filling half the frame. I&#x27;ve added one extra credit to your account so you can try again.` (3) tax invoice (4) refund done (5) chargeback threat (6) deletion done (7) feature request: `Thanks, I&#x27;ve added it to our ideas list. I can&#x27;t promise when or if we&#x27;ll build it.` (8) custom work (below).
+- **Rule of three:** same question 3 times → fix the cause and add an FAQ (e.g. 3 × &quot;I can&#x27;t find my photos&quot; → big &quot;Your photos&quot; button on every page).
+- **Reply-time promise** on the contact page: `We reply within two business days, usually sooner. Most answers are on our help page.`
+- **Account page:** credits left and expiry, past orders with download buttons, receipts/tax invoices, Request a refund, Delete my account.
+
+### No-custom-work rule
+- Reply 8: `Thanks for asking. Our app is fully automatic, so we can&#x27;t do hand edits or custom backgrounds. The three backgrounds on the upload page are the ones we can guarantee. If you need retouching, a freelance photo editor is the best option. I&#x27;ve added your idea to our list for future versions.`
+- Log every request in **Version Two Ideas** (date, request, order number), e.g. `15 Jan, wants a sage green background, order 1213`. Sort monthly; build only what many customers ask for, once, for everyone.
+- Bulk orders: no email quotes. Add a bigger fixed-price self-serve pack (e.g. 25 products) if demand appears.
+- Terms: customers may only upload photos of products they own or have the right to use. Refuse photos where a person is the main subject: `This app is for product photos. Please upload a photo of the product only.`
+
+### Keeping it running without you
+- Uptime check every 5 minutes on homepage and upload page; alert after 2 failures (name checks clearly, e.g. &quot;Upload page loads&quot;).
+- Stuck-order alert: any order &quot;processing&quot; &gt; 15 minutes → email `Three orders stuck in processing for over fifteen minutes. Oldest: order 1388.` → switch on status banner.
+- Spending alarm: daily AI ceiling in code (e.g. normal ~A$30/day → ceiling A$90) plus any provider usage alert/limit. When hit: pause free previews automatically, email yourself; paid orders continue.
+- Pin exact model versions (never &quot;latest&quot;). New model → run 20-photo test set; switch only if it passes at least as many at similar cost; log e.g. `2 Mar, new model 19/20, old 18/20, same price, switched on order 2210.`
+- Two-line changelog on the help page, e.g. `March: better results for glass and metal products.`
+- Privacy: private storage bucket, download links expire (e.g. 10 minutes), automatic deletion on; monthly test that an old link no longer works.
+
+### Reviews and testimonials (automatic)
+- Day-3-after-download email: `Did your new photos work for your listings? Reply with one sentence about how you used them, and if you&#x27;re happy for us to quote you, say so. If anything went wrong, press this link to redo a photo or request a refund.`
+- Quote only with written permission, exact words; never write or invent reviews. Testimonials tab: date, quote, first name + initial, permission note.
+- Ask happy customers for a before-and-after: `Could we show your original photo next to the new one on our examples page? We&#x27;ll only use your first name.`
+
+## 12. Real costs, milestones, metrics &amp; kill criteria
+_Added in Part 3. AUD at planning rate US$1 = A$1.55. Illustrative numbers are for planning, not forecasts or anyone&#x27;s real results._
+
+### Startup costs
+- **Lean:** Vercel Pro US$20/mo (Hobby is non-commercial only) + Supabase Pro US$25/mo = US$45 ≈ A$70/mo; R2, Inngest, Resend, Kit, PostHog on free tiers. First 3 months ≈ A$210 tools + ~A$30 domain + A$50 model testing + A$100 Google Search test ≈ **A$400**, plus a fixed-quote legal review of terms.
+- **Comfortable (once revenue arrives):** add Lovable Pro US$25/mo (if no-code), Plausible US$9/mo, Rewardful US$49/mo, Termly ~A$15.50/mo (billed annually) → a little over A$200/mo in tools, plus ads.
+- Rule: upgrade a tool only when it saves more than it costs (e.g. no Rewardful until 3 affiliates each made a sale via a discount code).
+
+### Unit economics (Standard pack A$39)
+- AI ≈ A$2.64 (worst case within limits A$3.95); Stripe domestic ≈ A$0.94; remaining ≈ A$35.42 before GST, refunds, previews, ads and fixed costs.
+- GST = 1/11 of GST-inclusive price (A$39 includes ~A$3.55). Register at A$75,000 GST turnover; alert at A$60,000.
+- Compute is small: Pieter Levels reported Interior AI at ~US$45k/month on ~US$200/month GPU, ~1¢ per render (Mar 2024, via Catalora).
+
+### Illustrative month 6
+| Line | A$ |
+|---|---|
+| Sales: 60 Starter × 19 + 180 Standard × 39 + 60 Catalogue × 69 (300 orders, AOV A$41) | 12,300 |
+| AI: 6,480 images × US$0.08 + 10% retries/checks | −884 |
+| 2,000 free previews | −248 |
+| Stripe fees (domestic) | −293 |
+| Tools | −150 |
+| Affiliates (15% of sales at 20%) | −369 |
+| Ads | −600 |
+| Refunds (4%) | −492 |
+| **Left before GST and income tax** | **≈ 9,264** |
+- If GST-registered and 70% of sales are Australian: ~A$783 GST payable.
+- A$250k/yr at A$41 AOV ≈ 508 orders/month ≈ 17/day. Levers: traffic (more search pages, affiliates), bigger orders (&quot;Most popular&quot; on Standard; show per-image price A$2.38 / A$1.95 / A$1.73), repeat buyers (A$29/mo plan after 10 customers buy a second pack within 60 days).
+
+### Price test
+- 4 weeks baseline (orders per 100 previews), then Standard A$39 → A$49 for new visitors for 4 weeks. Higher price wins if orders per 100 previews fall by less than ~20% (39/49). Example: 12 × A$39 = A$468 vs 10 × A$49 = A$490. Honour prices already shown to buyers; log in Decision Log.
+
+### Milestones and actions
+1. **10 paid orders from strangers** → email each: `What did you use the photos for, and what nearly stopped you buying?`
+2. **100 paying customers** → fix the top refund cause before building anything new. E.g. if most refunds say &quot;Photos didn&#x27;t look like my product&quot;, tighten the quality check for labels and glass before adding a new background.
+3. **A$5k month** → move to a proper affiliate tool; invite 20 more partners (e.g. YouTubers teaching handmade selling).
+4. **A$10k month** → launch a sister app on the same engine for a neighbouring job (e.g. second-hand clothing resellers).
+5. **~A$20.8k month (A$250k/yr pace)** → decide: keep growing, hire a part-time contractor for support/testing, or list for sale (RoomGPT was listed in 2023 ~6 months after launch with US$241k total revenue, per Catalora).
+
+### Friday 15-minute dashboard (one row per week)
+| Metric | Plan target / flag |
+|---|---|
+| Visitors | trend |
+| Free previews; preview rate (`=C2/B2`) | trend |
+| Paid orders; order rate (orders ÷ previews) | trend |
+| Average order value | ≥ A$41 |
+| AI cost per order; AI cost % of sales | ≤ 15% |
+| Refund rate (`=G2/D2`) | &lt; 5% (HeadshotPro publishes 3.3%, company figure) |
+| Dispute rate | well under 1%; flag &gt; 0.5% |
+| Support emails per 100 orders | &lt; 5 by month 3 |
+- Watch trends: refunds rising 3% → 4% → 6% → 8% = rerun the 20-photo test set that day.
+
+### Six risks (+1)
+1. **Big AI assistants do it free.** Sensor Tower (via TechCrunch/Catalora): &gt;US$5B consumer spend on generative AI apps in 2025, but all top-10 AI apps by downloads were general assistants that now edit images. Defence: sell a finished, checked result for one buyer. Homepage line: `Four marketplace-ready photos of your real product, checked for accuracy.`
+2. **Google dependence.** Danny Postma says a Google search update and Gemini cut HeadshotPro&#x27;s forecasts, and roughly half its revenue goes back to Google in AI, cloud and ads (AI Founder Files). Defence: email list from day one (opt-in tick box for a monthly listing-photo tips email).
+3. **Provider changes.** Prices change, models retire, platforms close (Lemon Squeezy: new sign-ups closed 16 Nov 2026, stops processing 31 Mar 2027). Defence: tested backup model; monthly 5-photo backup test log.
+4. **Viral spikes fade.** Appfigures estimated Lensa &gt;US$37M net revenue in 60 days (late 2022), then &quot;Is the ride over for Lensa AI?&quot; (Jan 2023). Plan on the 8-week average.
+5. **Fraud and abuse.** Stolen cards, multi-email preview farming, form bots. Defences: 1 preview per verified email, bot check, daily free-spend cap, Radar, refund on early fraud warnings.
+6. **Rules on AI images.** Etsy requires at least one unedited photo of the real item on most listings (since Oct 2026). EU AI Act Article 50 transparency duties apply from 2 Aug 2026: providers of image-generating systems must mark outputs in a machine-readable way. Ask your model provider in writing whether outputs carry a mark, never strip it, get legal advice.
+7. **Privacy slip.** See privacy controls in Section 11.
+
+### Why most fail
+- TrustMRR long tail (payment-verified): an AI headshot app founded Sep 2025 shows ~US$1,015 all-time (Dec 2026, via Catalora); Part 1&#x27;s &quot;Headshots&quot; US$81,365 all-time, US$182 last 30 days.
+- Five habits: model-first not job-first; building for months before anyone pays; no distribution plan (Aragon&#x27;s founder: cold email, Meta ads, PR didn&#x27;t work); too much free compute; saying yes to custom work.
+
+### Kill criteria (this plan&#x27;s rules; adjust to your situation)
+- **Day 30 after public launch:** ≥1,000 visitors and &lt;10 paid orders → change one big thing (niche or headline), run another 30 days.
+- **Day 90:** &lt;100 paying customers total, OR refunds &gt;10%, OR AI cost &gt;15% of sales → pivot to a neighbouring job or buyer.
+- **Day 180:** monthly sales &lt;A$3,000 and flat for 3 months → stop, or list for sale; keep code and lessons.
+- **Decision Log** line example: `Day 90, 82 customers, refund rate 6%, decision: pivot to clothing resellers, review again on day 120.`
+
+### Admin (general information for Australian sellers, not tax advice)
+- ATO generally requires business records to be kept for 5 years: monthly payments report + AI provider invoice into e.g. `Records 2027/&lt;month&gt;`.
+- Once GST-registered, lodge a BAS (usually quarterly for small business).
+- Move a fixed % of weekly takings to a tax savings account (e.g. 30% every Friday; confirm the % with an accountant).
+- Recheck the exchange-rate assumption quarterly (e.g. A$1.55 → A$1.65 per US$ moves AI cost A$2.64 → ~A$2.81).
+
+## 13. Grok Bot team
+_Added in Part 3._
+
+**Ground rule for every bot (paste into each):** `You research, draft, calculate and flag. Never publish a page, send a customer email, issue a refund, change an ad budget or deploy code without my approval.`
+
+**Shared Google Sheet &quot;Photo App HQ&quot;** with tabs: Ideas, Test Results, Support Log, Version Two Ideas, Ads, Friday Dashboard, Decision Log, Tool Costs, Testimonials. Give each bot only the tabs/folders it needs.
+
+**Rollout:** build weeks → Niche Scout + Quality Check. Launch → Support Drafts + Search Pages. Revenue flowing → Ads and Affiliates + Numbers.
+
+**Creating the first bot (say this to Grok Bot):** `Create a bot called Niche Scout Bot. Give it web search and access to my Google Sheet called Photo App HQ, Ideas tab only. Add a routine every Monday at 7 a.m. using the prompt I&#x27;m about to paste.` Check its first report before trusting the next.
+
+| Bot | Job | Routine | Connectors / access |
+|---|---|---|---|
+| 1. Niche Scout Bot | New paid photo jobs; competitor price changes | Mon 7:00 | Web search; Sheet: Ideas |
+| 2. Quality Check Bot | Catch quality drift before customers do | Daily 8:00 | Sheet: Test Results (filled by the app: check result, retries, redos, refund reason) |
+| 3. Search Pages Bot | Draft SEO landing pages | Wed 8:00 | Web search; Drive folder: Page Drafts |
+| 4. Support Drafts Bot | Triage inbox, draft replies, rule of three | Weekdays 9:00 &amp; 16:00 | Gmail (read + create drafts only); Sheets: Support Log, Version Two Ideas |
+| 5. Ads and Affiliates Bot | Stop wasted spend; find partners | Thu 17:00 | Sheet: Ads (weekly export); web search |
+| 6. Numbers Bot | Friday dashboard, quit rules, monthly price check, Saturday summary | Fri 8:00; 1st business day monthly; Sat 9:00 | Drive folder: Weekly Exports; Sheets: Friday Dashboard, Decision Log, Tool Costs |
+| Optional: coding agent | Code fixes on a branch for review (if code is on GitHub) | On demand | GitHub |
+
+### Starter prompts
+1. **Niche Scout Bot:** `You are my Niche Scout Bot for an AI product-photo app for small online sellers. Every Monday at 7 a.m., search Reddit communities for online sellers, Etsy seller forums, Product Hunt and AI tool directories for posts from the past seven days where people complain about product photos, ask for an app, or mention a price they paid. List the five strongest complaints, with links and quotes. Then check our three main competitors&#x27; pricing pages and tell me if any price or pack changed. Add each new idea to the Ideas tab with a score from 1 to 5 for pain, willingness to pay and how easy it is to automate. Never post or message anyone.`
+2. **Quality Check Bot:** `You are my Quality Check Bot. Every morning at 8, read yesterday&#x27;s rows in the Test Results tab. Report the number of orders, the percentage that needed an automatic retry, the percentage where the customer pressed Redo, and refunds by reason. Compare each number with the average of the previous 14 days and flag anything that has doubled. Group the failure notes into causes (e.g. reflective products, dark photos, text on labels changed). Suggest one change to our photo tips or checking prompt. Don&#x27;t change any settings.`
+3. **Search Pages Bot:** `You are my Search Pages Bot. Every Wednesday at 8 a.m., pick the highest-scoring unused topic from the Ideas tab (e.g. &quot;product photos for handmade soap&quot;). Draft one ~600-word landing page with: a headline that matches the search, three before-and-after examples I should create, step-by-step instructions, three FAQ answers, and a call to action for a free preview. Plain English, no claims we can&#x27;t prove, no competitors named. Save as a Google Doc in Page Drafts and tell me the title. Never publish.` (Before publishing: add your own real before-and-afters; replace e.g. &quot;perfect results every time&quot; with &quot;four listing photos from one phone photo, with one free redo&quot;.)
+4. **Support Drafts Bot:** `You are my Support Drafts Bot for our support inbox. At 9 a.m. and 4 p.m. on weekdays, read new customer emails. For each one, write a draft reply in Gmail using our eight saved replies, and log it in the Support Log tab with date, order number and category: lost link, photo quality, tax invoice, refund, chargeback threat, deletion, feature request or custom work. If an email mentions chargeback, dispute, scam or my bank, put URGENT at the top of your summary. Add every feature or custom request to Version Two Ideas. When any category reaches three emails in a month, draft a new FAQ answer that would prevent it. Never send emails or issue refunds.`
+5. **Ads and Affiliates Bot:** `You are my Ads and Affiliates Bot. Every Thursday at 5 p.m., read this week&#x27;s rows in the Ads tab. Flag any keyword that has spent more than A$30 with no sale, and any campaign whose sales are less than 1.5 times its spend. List suggested negative keywords from the search terms report. Then find five YouTube channels or blogs that published content in the last 60 days about selling handmade products online, and draft a short, personal invitation to our 20% affiliate program for each. Never change ad budgets and never send outreach.`
+6. **Numbers Bot:** `You are my Numbers Bot. Every Friday at 8 a.m., read the newest exports in the Weekly Exports folder and fill in one row of the Friday Dashboard: visitors, free previews, preview rate, paid orders, order rate, average order value, AI cost per order, AI cost as a percentage of sales, refund rate, dispute rate and support emails per 100 orders. Compare each with last week and the four-week average. Flag AI cost above 15% of sales, refunds above 5%, or disputes above 0.5%. On days 30, 90 and 180 after launch, check our quit rules and write a one-paragraph recommendation for the Decision Log. Show your working.`
+   - Monthly routine: `On the first business day of each month, check the pricing pages for our AI model provider, hosting, database, payments and email tools. Compare them with the Tool Costs tab and list anything that changed, with the new monthly cost and the effect on cost per Standard pack.`
+   - Saturday routine: `Every Saturday at 9 a.m., send me one summary: the three most important numbers this week, the one biggest problem, and the one action you recommend for next week, with a link to the evidence.`
+7. **Coding agent example:** `The upload page accepts HEIC files from iPhones but then fails. Find out why, fix it on a branch and tell me what you changed.` Review before anything goes live.
+
+### Weekly rhythm
+Mon: Niche Scout summary (5 min). Daily: Quality Check glance (2 min). Weekdays twice: approve support drafts (5–10 min). Wed: review one page draft + add real examples (30 min). Thu: approve/reject ad and affiliate suggestions (10 min). Fri: dashboard + one decision (15 min).
+
+### First 30 days after this plan
+- Week 1: create Niche Scout Bot; run the 14-day validation sprint (Section 4).
+- Week 2: if Go, start building with the Section 10 build prompt; create Quality Check Bot once the app logs test orders.
+- Week 3: support inbox, 8 saved replies, 10-question FAQ; create Support Drafts Bot.
+- Week 4: write quit rules + first Decision Log line; create Search Pages Bot; publish first two search pages with your own examples.
+- Fixing a bot: say exactly what was wrong and add a rule, e.g. `Your summary called refunds &#x27;returns&#x27;. Always use the word refunds, and always show the calculation.`
+
+---
+
+## Sources (Part 1, verified 27 Dec 2026)
+- HeadshotPro About page (US$10M+ revenue since launch; 17,000,000 headshots; 200,000+ shoots; quality &quot;good enough for everyday professional use&quot; by early 2025): https://www.headshotpro.com/about
+- AI Founder Files, &quot;How Danny Postma built HeadshotPro on image AI&quot; (20 Dec 2026; idea sequence, domain US$3,000, affiliates 20% from 17 Mar 2023, automatic refunds, July 2026 posts, pricing US$29/30 headshots to US$59/70, privacy claims): https://aifounderfiles.com/files/danny-postma-headshotpro/
+- Startup Founder Stories, HeadshotPro (first-person account; over US$100,000 two weeks after launch): https://startupfounderstories.com/stories/danny-postma-headshotpro-100k-2-weeks
+- Starter Story, HeadshotPro breakdown (12 Dec 2024; &quot;Estimated from public sources&quot;; US$300K/month; 222K traffic; 200+ programmatic pages): https://www.starterstory.com/stories/headshotpro-breakdown
+- Rewardful case study, HeadshotPro (US$50k+ monthly affiliate revenue, 15%+ of revenue): https://www.rewardful.com/case-studies/headshotpro
+- Small Start, HeadshotPro case (secondary summary): https://small-start.com/en/cases/global-headshotpro/
+- Pieter Levels, Photo AI launch post (10 Feb 2023): https://levels.io/photoai-photorealistic-ai-photo-studio
+- Pieter Levels, 3 Jul 2023 (1,872 paying customers, US$61,808/month): https://levels.io/photoai-14000-lines-raw-php-revenue
+- Pieter Levels, 6 Mar 2026 (US$105,000/month revenue, US$80,000/month profit): https://levels.io/photoai-40870-line-index-php-105k-mo-revenue
+- The AI Receipts, Photo AI (X bio US$86K/m on 26 Oct 2026, US$68K/m on 18 Nov 2026; open to buyers Oct 2026): https://theaireceipts.com/case-studies/photo-ai/
+- Aituts, Photo AI builder story (secondary; PHP + SQLite on one server): https://aituts.com/case-study/photo-ai-pieter-levels/
+- Indie Hackers, Wesley Tian / Aragon interview (29 Mar 2025): https://www.indiehackers.com/post/building-one-of-the-first-ai-headshot-products-and-hitting-900k-mo-in-3-years-UK9omiPofFtha5Kps2Fj
+- Catalora, AI photo apps article (updated 21 Dec 2026; TrustMRR long tail, Lensa/Appfigures, AI assistants): https://catalora.ai/articles/ai-photo-apps-indie-revenue
+- TrustMRR, &quot;Headshots&quot; (Stripe-verified; US$81,365 all-time; US$182 last 30 days; founded Oct 2024): https://trustmrr.com/startup/ai-pro-portrait
+- Keywords Everywhere pricing (Bronze US$84/yr): https://keywordseverywhere.com/ctl/subscriptions
+- Ahrefs pricing guide (Digital Boom, 13 Dec 2026; Starter US$29, Lite US$129/mo): https://adigitalboom.com/guides/ahrefs-pricing/
+- Carrd Pro pricing (Pro Standard US$19/yr): https://carrd.co/pro
+- Stripe Australia pricing: https://stripe.com/au/pricing
+- business.gov.au, Register for GST (A$75,000 threshold): https://business.gov.au/registrations/register-for-taxes/register-for-goods-and-services-tax-gst
+
+---
+
+## Sources (Part 2, verified 29 Dec 2026)
+- fal.ai pricing: https://fal.ai/pricing
+- fal.ai Nano Banana 2 edit: https://fal.ai/models/fal-ai/nano-banana-2/edit
+- fal.ai data retention: https://fal.ai/docs/documentation/model-apis/media-expiration
+- Replicate pricing: https://replicate.com/pricing
+- OpenAI API pricing: https://developers.openai.com/api/docs/pricing
+- xAI API pricing: https://docs.x.ai/docs/pricing
+- Hugging Face Inference Providers pricing: https://huggingface.co/docs/inference-providers/pricing
+- Hugging Face pricing: https://huggingface.co/pricing
+- Vercel pricing: https://vercel.com/pricing
+- Vercel Pro plan: https://vercel.com/docs/plans/pro-plan
+- Vercel fair use guidelines: https://vercel.com/docs/limits/fair-use-guidelines
+- Supabase pricing: https://supabase.com/pricing
+- Cloudflare R2 pricing: https://developers.cloudflare.com/r2/pricing/
+- Cloudflare R2 object lifecycles: https://developers.cloudflare.com/r2/buckets/object-lifecycles/
+- Cloudflare Turnstile plans: https://developers.cloudflare.com/turnstile/plans/
+- Inngest pricing: https://www.inngest.com/pricing
+- Lovable pricing: https://lovable.dev/pricing
+- Lovable code export: https://lovable.dev/faq/code-export
+- Bubble pricing plans: https://manual.bubble.io/account-and-marketplace/account-and-billing/pricing-plans
+- Stripe Australia pricing: https://stripe.com/au/pricing
+- Stripe Managed Payments pricing: https://support.stripe.com/questions/managed-payments-pricing
+- Stripe webhooks: https://docs.stripe.com/webhooks
+- Paddle pricing: https://www.paddle.com/pricing
+- Lemon Squeezy, Saying goodbye to Lemon Squeezy (16 Nov 2026): https://www.lemonsqueezy.com/blog/saying-goodbye-to-lemon-squeezy
+- Resend pricing: https://resend.com/pricing
+- Kit pricing: https://kit.com/pricing
+- Loops pricing: https://loops.so/pricing
+- Plausible pricing: https://plausible.io/#pricing
+- Plausible cookieless analytics: https://plausible.io/cookieless-web-analytics
+- PostHog product analytics pricing: https://posthog.com/product-analytics/pricing
+- Figma pricing: https://www.figma.com/pricing/
+- Termly pricing: https://termly.io/pricing/
+- Rewardful pricing: https://www.rewardful.com/pricing
+- Tolt pricing: https://tolt.com/pricing
+- business.gov.au, Register for an ABN: https://business.gov.au/registrations/register-for-an-australian-business-number-abn
+- business.gov.au, Choose a business name: https://business.gov.au/planning/new-businesses/choose-a-business-name
+- business.gov.au, Register for GST: https://business.gov.au/registrations/register-for-taxes/register-for-goods-and-services-tax-gst
+- ATO, Registering for GST: https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/registering-for-gst
+- ATO, Exports and GST: https://www.ato.gov.au/businesses-and-organisations/international-tax-for-business/australians-doing-business-overseas/exports-and-gst
+- GST Register, What is GST turnover? (secondary): https://www.gstregister.com.au/what-is-gst-turnover
+- ACCC, small business rights and responsibilities: https://www.accc.gov.au/business/small-business/small-business-toolkit/rights-and-responsibilities-of-your-small-business/small-business-rights-and-responsibilities
+- ACCC, online shopping return policies: https://www.accc.gov.au/media-release/accc-sweep-uncovers-concerning-online-shopping-return-policies-and-terms-and-conditions
+- OAIC, small business: https://oaic.gov.au/privacy/privacy-for-organisations/small-business
+- ACMA, Avoid sending spam: https://www.acma.gov.au/avoid-sending-spam
+- Your Europe, returns and withdrawal: https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_de.htm
+- Etsy Community, updates to AI on Etsy (Nov 2026): https://community.etsy.com/forum/announcements-290/topic/updated-nov-6-important-updates-to-ai-on-etsy-190573/
+- Google Search spam policies: https://developers.google.com/search/docs/essentials/spam-policies
+- Reddit Help, Spam: https://support.reddithelp.com/hc/en-us/articles/360043504051-Spam
+- There&#x27;s An AI For That, contact page: https://theresanaiforthat.com/contact-us/
+- Product Hunt (secondary summary of launch guide): https://vibes.engineering/guides/product-hunt-launch/ ; https://saascity.io/directories/product-hunt
+- Google Ads spending limits: https://support.google.com/google-ads/answer/10486637
+- USD/AUD exchange rate, 29 Dec 2026: https://currencies.zone/history/usd-to-aud
+
+## Sources (Part 3, verified 30 Dec 2026)
+- AI Founder Files, HeadshotPro (automatic refunds ~2 months after launch; 96.7% satisfied / 3.3% refunded across 217,879 purchases 2023–2026, company claim; Google update + Gemini cut forecasts; ~half of revenue back to Google, Danny&#x27;s account): https://aifounderfiles.com/files/danny-postma-headshotpro/
+- ACCC, Consumer rights and guarantees (&quot;no refunds&quot; signs can&#x27;t take away rights): https://www.accc.gov.au/consumers/buying-products-and-services/consumer-rights-and-guarantees
+- Stripe Australia pricing (1.65% + A$0.30 domestic; 3.5% + A$0.30 international; Radar from A$0.08 per screened transaction): https://stripe.com/au/pricing
+- Stripe, How disputes work (early fraud warnings; significant number become fraud disputes if not refunded): https://docs.stripe.com/disputes/how-disputes-work
+- Seamline, Stripe dispute fees by currency (AUD A$25 received, A$25 countered; schedule checked 21 Nov 2026): https://seamlinecfo.com/en/blog/payments-reconciliation/dispute-fee-by-country
+- Catalora, AI photo apps (updated 21 Dec 2026; Interior AI ~US$45k/mo on ~US$200 GPU; RoomGPT US$241k total, listed for sale 2023; Lensa Appfigures US$37M in 60 days; TrustMRR US$1,015 all-time; Sensor Tower via TechCrunch US$5B+ 2025, top-10 assistants; Aragon what didn&#x27;t work): https://catalora.ai/articles/ai-photo-apps-indie-revenue
+- European Commission, Transparency obligations under Article 50 AI Act (FAQ): https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act
+- Firecrux, EU AI Act Article 50 after the Digital Omnibus (Article 50 applying from 2 Aug 2026): https://firecrux.com/blog/eu-ai-act-august-2026/
+- ATO, Record keeping for business (keep records for 5 years): https://www.ato.gov.au/businesses-and-organisations/preparing-lodging-and-paying/record-keeping-for-business
+- Lemon Squeezy wind-down (see Part 2 sources).
+</textarea>
+</body></html>

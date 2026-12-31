@@ -1,0 +1,576 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Daily Drive</title>
+    <link>https://ben3624-yt.github.io/dd-e9608304d294/feed-3f6270cf178acff7364c3bea.xml</link>
+    <atom:link href="https://ben3624-yt.github.io/dd-e9608304d294/feed-3f6270cf178acff7364c3bea.xml" rel="self" type="application/rss+xml"/>
+    <description>Daily Drive is a private explainer podcast made for the commute: one big "how does that actually work?" topic per episode, about 40 minutes, told as a story.</description>
+    <language>en-au</language>
+    <lastBuildDate>Thu, 31 Dec 2026 02:48:29 +0000</lastBuildDate>
+    <itunes:author>Ben Chau</itunes:author>
+    <itunes:summary>Daily Drive is a private explainer podcast made for the commute: one big "how does that actually work?" topic per episode, about 40 minutes, told as a story.</itunes:summary>
+    <itunes:image href="https://ben3624-yt.github.io/dd-e9608304d294/cover.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>yes</itunes:block>
+    <itunes:type>episodic</itunes:type>
+    <itunes:category text="Education"/>
+    <item>
+      <title>How Lightning Works, the Six-and-a-Half-Year Race to the Atomic Bomb + Why Conspiracy Theories Feel True</title>
+      <description><![CDATA[How a storm cloud turns into a battery and why the lightning flash you see actually travels upward; how physicists went from a sum on a log in the snow to the Trinity test in six and a half years; and why normal, smart brains find conspiracy theories so convincing, plus what actually changes minds.
+
+Chapters:
+00:00 Lightning: the spark five times hotter than the sun
+00:58 Lightning: how a cloud becomes a battery
+04:10 Lightning: why the flash goes up
+06:35 Lightning: what thunder really is
+08:59 Lightning: records, reindeer and a man struck seven times
+12:21 Lightning: the storm that made a city wheeze
+14:28 Lightning: myths that get people hurt
+16:52 Lightning: why the planet needs it
+18:00 The Manhattan Project: a Christmas walk in the snow
+19:17 The Manhattan Project: why splitting an atom releases so much
+21:09 The Manhattan Project: a letter, a safe and an Australian
+23:11 The Manhattan Project: the general and the physicist
+24:35 The Manhattan Project: the hardest separation on Earth
+27:06 The Manhattan Project: a reactor under a football stand
+29:31 The Manhattan Project: the crisis that forced a test
+31:45 The Manhattan Project: secrets, regret, and what it teaches
+34:17 Conspiracy theories: dead and alive at the same time
+35:22 Conspiracy theories: this isn't about dumb people
+37:03 Conspiracy theories: the pattern detector that can't switch off
+39:29 Conspiracy theories: when life feels out of control
+40:39 Conspiracy theories: but some conspiracies are real
+44:13 Conspiracy theories: the trap that seals itself shut
+45:46 Conspiracy theories: what actually works
+48:44 Conspiracy theories: the wrap-up]]></description>
+      <itunes:summary><![CDATA[How a storm cloud turns into a battery and why the lightning flash you see actually travels upward; how physicists went from a sum on a log in the snow to the Trinity test in six and a half years; and why normal, smart brains find conspiracy theories so convincing, plus what actually changes minds.
+
+Chapters:
+00:00 Lightning: the spark five times hotter than the sun
+00:58 Lightning: how a cloud becomes a battery
+04:10 Lightning: why the flash goes up
+06:35 Lightning: what thunder really is
+08:59 Lightning: records, reindeer and a man struck seven times
+12:21 Lightning: the storm that made a city wheeze
+14:28 Lightning: myths that get people hurt
+16:52 Lightning: why the planet needs it
+18:00 The Manhattan Project: a Christmas walk in the snow
+19:17 The Manhattan Project: why splitting an atom releases so much
+21:09 The Manhattan Project: a letter, a safe and an Australian
+23:11 The Manhattan Project: the general and the physicist
+24:35 The Manhattan Project: the hardest separation on Earth
+27:06 The Manhattan Project: a reactor under a football stand
+29:31 The Manhattan Project: the crisis that forced a test
+31:45 The Manhattan Project: secrets, regret, and what it teaches
+34:17 Conspiracy theories: dead and alive at the same time
+35:22 Conspiracy theories: this isn't about dumb people
+37:03 Conspiracy theories: the pattern detector that can't switch off
+39:29 Conspiracy theories: when life feels out of control
+40:39 Conspiracy theories: but some conspiracies are real
+44:13 Conspiracy theories: the trap that seals itself shut
+45:46 Conspiracy theories: what actually works
+48:44 Conspiracy theories: the wrap-up]]></itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 02:48:29 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/560299d9804884346caae5dc.mp3" length="23798733" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep25-560299d9804884346caae5dc</guid>
+      <itunes:duration>00:49:35</itunes:duration>
+      <itunes:episode>25</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Blueprint: AI-Powered Single-Purpose Web App (Part 3 of 3): Low-Touch Support, Real Numbers, Risks and Your Grok Bot Team</title>
+      <description><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/b2d10cbf15f4699d41ea76fb.html
+The final part of the AI micro-app blueprint: refunds and chargebacks that mostly run themselves, a self-serve help setup, the no-custom-work rule, real startup costs and an illustrative month-six P&L, milestones, a Friday dashboard, the six risks that sink AI apps, quit rules, and a six-bot Grok Bot team with copyable prompts.
+
+Chapters:
+00:00 Previously, and What Part 3 Finishes
+00:37 Refunds That Run Themselves
+04:20 Chargebacks: Stop Them Before They Start
+07:25 Self-Serve Help: Answers Before Questions
+12:02 The No-Custom-Work Rule
+14:26 Keeping It Running Without You
+17:15 Reviews and Proof on Autopilot
+18:33 The Boring Admin That Keeps You Safe
+20:12 What It Costs to Start
+22:20 What One Order Really Earns
+24:02 An Illustrative Month Six
+26:32 Milestones and What to Do at Each
+28:34 Raising Prices Without Losing Sales
+29:38 The Friday Fifteen-Minute Dashboard
+31:23 The Six Risks That Kill These Apps
+35:31 Why Most AI Apps Fail, and When to Quit
+37:51 Your Grok Bot Team: The Ground Rules
+39:39 Bots One to Three: Scout, Quality and Search Pages
+43:11 Bots Four to Six: Support, Ads and Numbers
+47:55 Your Weekly Rhythm and the First Thirty Days]]></description>
+      <itunes:summary><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/b2d10cbf15f4699d41ea76fb.html
+The final part of the AI micro-app blueprint: refunds and chargebacks that mostly run themselves, a self-serve help setup, the no-custom-work rule, real startup costs and an illustrative month-six P&L, milestones, a Friday dashboard, the six risks that sink AI apps, quit rules, and a six-bot Grok Bot team with copyable prompts.
+
+Chapters:
+00:00 Previously, and What Part 3 Finishes
+00:37 Refunds That Run Themselves
+04:20 Chargebacks: Stop Them Before They Start
+07:25 Self-Serve Help: Answers Before Questions
+12:02 The No-Custom-Work Rule
+14:26 Keeping It Running Without You
+17:15 Reviews and Proof on Autopilot
+18:33 The Boring Admin That Keeps You Safe
+20:12 What It Costs to Start
+22:20 What One Order Really Earns
+24:02 An Illustrative Month Six
+26:32 Milestones and What to Do at Each
+28:34 Raising Prices Without Losing Sales
+29:38 The Friday Fifteen-Minute Dashboard
+31:23 The Six Risks That Kill These Apps
+35:31 Why Most AI Apps Fail, and When to Quit
+37:51 Your Grok Bot Team: The Ground Rules
+39:39 Bots One to Three: Scout, Quality and Search Pages
+43:11 Bots Four to Six: Support, Ads and Numbers
+47:55 Your Weekly Rhythm and the First Thirty Days]]></itunes:summary>
+      <pubDate>Wed, 30 Dec 2026 15:10:53 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/d6bf0b78fdcaf89d04e152f0.mp3" length="24150442" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep24-d6bf0b78fdcaf89d04e152f0</guid>
+      <itunes:duration>00:50:19</itunes:duration>
+      <itunes:episode>24</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>How Quantum Computers Really Work, How Insurance Makes Money + Why We Age</title>
+      <description><![CDATA[How quantum computers use waves of possibility, and whether they can really break the encryption on your bank login; how insurance turns one family's disaster into everyone's small bill and makes money twice, and why premiums keep jumping; and why we age, from a 400-year-old shark and zombie cells to what the evidence says actually slows it.
+
+Chapters:
+00:00 Quantum computers: the machine that thinks in waves
+16:51 Insurance: the business of selling certainty
+33:40 Why we age, and what actually slows it]]></description>
+      <itunes:summary><![CDATA[How quantum computers use waves of possibility, and whether they can really break the encryption on your bank login; how insurance turns one family's disaster into everyone's small bill and makes money twice, and why premiums keep jumping; and why we age, from a 400-year-old shark and zombie cells to what the evidence says actually slows it.
+
+Chapters:
+00:00 Quantum computers: the machine that thinks in waves
+16:51 Insurance: the business of selling certainty
+33:40 Why we age, and what actually slows it]]></itunes:summary>
+      <pubDate>Wed, 30 Dec 2026 03:01:18 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/9cbe45b5dacd6d378b44a2d7.mp3" length="24308845" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep23-9cbe45b5dacd6d378b44a2d7</guid>
+      <itunes:duration>00:50:39</itunes:duration>
+      <itunes:episode>23</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Blueprint: AI-Powered Single-Purpose Web App (Part 2 of 3): Build, Price and Launch v1</title>
+      <description><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/b2d10cbf15f4699d41ea76fb.html
+
+Part 2 of 3 of our AI-Powered Single-Purpose Web App blueprint. Using a product-photo app for handmade sellers as the worked example, we design v1 from upload to delivery, set pricing and refund terms, compare the December 2026 tool stack and per-order AI costs, cover Australian ABN and GST basics, and plan an eight-week launch.
+
+Chapters:
+00:00 Previously on Daily Drive
+00:17 Designing v1: one job, one input, one output
+02:55 From upload to delivery: the customer's path
+06:43 Keeping it self-serve with no custom work
+08:39 Pricing: pay per pack, credits or subscription
+11:26 Writing a refund guarantee that respects Australian Consumer Law
+13:36 Output-quality guardrails
+16:34 Privacy, consent and deleting customer photos
+20:35 The tool stack: choosing an AI model provider
+23:28 Hosting, database, storage and no-code builders
+26:46 What each order costs in AI compute
+30:02 Taking payments and handling global sales tax
+31:58 Email, analytics, design and legal basics
+35:40 Australian basics: ABN and GST
+37:57 Getting your first users from Product Hunt and AI directories
+40:29 Search pages for each use case
+42:31 Short videos and community posts without spam
+44:21 Affiliates: paying partners for sales
+46:15 Paid ads with a fixed budget and a stop-loss
+48:07 Launch week and the eight-week plan]]></description>
+      <itunes:summary><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/b2d10cbf15f4699d41ea76fb.html
+
+Part 2 of 3 of our AI-Powered Single-Purpose Web App blueprint. Using a product-photo app for handmade sellers as the worked example, we design v1 from upload to delivery, set pricing and refund terms, compare the December 2026 tool stack and per-order AI costs, cover Australian ABN and GST basics, and plan an eight-week launch.
+
+Chapters:
+00:00 Previously on Daily Drive
+00:17 Designing v1: one job, one input, one output
+02:55 From upload to delivery: the customer's path
+06:43 Keeping it self-serve with no custom work
+08:39 Pricing: pay per pack, credits or subscription
+11:26 Writing a refund guarantee that respects Australian Consumer Law
+13:36 Output-quality guardrails
+16:34 Privacy, consent and deleting customer photos
+20:35 The tool stack: choosing an AI model provider
+23:28 Hosting, database, storage and no-code builders
+26:46 What each order costs in AI compute
+30:02 Taking payments and handling global sales tax
+31:58 Email, analytics, design and legal basics
+35:40 Australian basics: ABN and GST
+37:57 Getting your first users from Product Hunt and AI directories
+40:29 Search pages for each use case
+42:31 Short videos and community posts without spam
+44:21 Affiliates: paying partners for sales
+46:15 Paid ads with a fixed budget and a stop-loss
+48:07 Launch week and the eight-week plan]]></itunes:summary>
+      <pubDate>Tue, 29 Dec 2026 21:51:46 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/c013f602290c53845934bf27.mp3" length="24455134" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep22-c013f602290c53845934bf27</guid>
+      <itunes:duration>00:50:57</itunes:duration>
+      <itunes:episode>22</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>How Starlink Works, the 1918 Flu That Shut the World + Why Crowds Are Wise (Until They Aren't)</title>
+      <description><![CDATA[How Starlink's 11,000 satellites, flat steering dishes and space lasers beat the lag of old satellite internet. Then the 1918 flu: a parade that doomed Philadelphia and the island where nobody died. And why crowds are uncannily wise, until people start copying each other.
+
+Chapters:
+00:00 Starlink: The internet that falls out of the sky
+03:23 Starlink: Why low orbit changes everything
+06:05 Starlink: The flat dish that steers without moving
+09:34 Starlink: Lasers in space and the ground stations
+13:03 Starlink: Space junk, astronomers, and what comes next
+17:19 The 1918 Flu: The parade that should have been cancelled
+20:05 The 1918 Flu: Three waves and a killer that targeted the young
+23:21 The 1918 Flu: Two cities, one natural experiment
+25:17 The 1918 Flu: The island where nobody died
+27:25 The 1918 Flu: Bringing a killer back from the ice
+32:43 Wisdom of Crowds: The ox that eight hundred strangers weighed
+36:05 Wisdom of Crowds: The four conditions that make a crowd smart
+38:55 Wisdom of Crowds: Cascades, bubbles and the empty restaurant
+41:05 Wisdom of Crowds: Why we copy, from a line test to a space shuttle
+44:19 Wisdom of Crowds: How to make any group smarter]]></description>
+      <itunes:summary><![CDATA[How Starlink's 11,000 satellites, flat steering dishes and space lasers beat the lag of old satellite internet. Then the 1918 flu: a parade that doomed Philadelphia and the island where nobody died. And why crowds are uncannily wise, until people start copying each other.
+
+Chapters:
+00:00 Starlink: The internet that falls out of the sky
+03:23 Starlink: Why low orbit changes everything
+06:05 Starlink: The flat dish that steers without moving
+09:34 Starlink: Lasers in space and the ground stations
+13:03 Starlink: Space junk, astronomers, and what comes next
+17:19 The 1918 Flu: The parade that should have been cancelled
+20:05 The 1918 Flu: Three waves and a killer that targeted the young
+23:21 The 1918 Flu: Two cities, one natural experiment
+25:17 The 1918 Flu: The island where nobody died
+27:25 The 1918 Flu: Bringing a killer back from the ice
+32:43 Wisdom of Crowds: The ox that eight hundred strangers weighed
+36:05 Wisdom of Crowds: The four conditions that make a crowd smart
+38:55 Wisdom of Crowds: Cascades, bubbles and the empty restaurant
+41:05 Wisdom of Crowds: Why we copy, from a line test to a space shuttle
+44:19 Wisdom of Crowds: How to make any group smarter]]></itunes:summary>
+      <pubDate>Tue, 29 Dec 2026 21:50:42 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/d8923212fdaae247c1ad2afc.mp3" length="23928502" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep21-d8923212fdaae247c1ad2afc</guid>
+      <itunes:duration>00:49:51</itunes:duration>
+      <itunes:episode>21</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Blueprint: AI-Powered Single-Purpose Web App (Part 1 of 3): The Proof and Finding the Pain</title>
+      <description><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/b2d10cbf15f4699d41ea76fb.html
+
+Part 1 of 3 of a new blueprint: the AI-powered single-purpose web app, a self-serve tool that does one job with no onboarding calls. We look at how Danny Postma (HeadshotPro), Pieter Levels (Photo AI) and Wesley Tian (Aragon) built AI photo apps past US$250K a year, why most copycats stall, and a step-by-step way to find, score and validate a painful, paid job in 14 days before building anything.
+
+Chapters:
+00:00 Cold open: one job, one upload, one payment
+01:08 Proof 1: Danny Postma and HeadshotPro
+06:13 Proof 2: Pieter Levels and Photo AI
+09:19 Proof 3: Wesley Tian and Aragon, and the twelve-app test
+12:49 What the three have in common and the reality check
+15:36 The unit economics of a single-purpose AI app
+17:54 What makes a single-purpose AI app a great target, and the red lines
+22:18 Where to hunt for pain: launch directories and Reddit
+26:25 Detective work: reviews, Facebook groups, app stores and freelance marketplaces
+30:03 Keyword tools and proving search demand
+33:02 The six-column scoring sheet
+37:14 Validate before you build: the fourteen-day sprint
+42:47 Reading your results and avoiding the early traps
+45:37 Your seven-day setup sprint
+48:37 Coming up in Part 2 and Part 3]]></description>
+      <itunes:summary><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/b2d10cbf15f4699d41ea76fb.html
+
+Part 1 of 3 of a new blueprint: the AI-powered single-purpose web app, a self-serve tool that does one job with no onboarding calls. We look at how Danny Postma (HeadshotPro), Pieter Levels (Photo AI) and Wesley Tian (Aragon) built AI photo apps past US$250K a year, why most copycats stall, and a step-by-step way to find, score and validate a painful, paid job in 14 days before building anything.
+
+Chapters:
+00:00 Cold open: one job, one upload, one payment
+01:08 Proof 1: Danny Postma and HeadshotPro
+06:13 Proof 2: Pieter Levels and Photo AI
+09:19 Proof 3: Wesley Tian and Aragon, and the twelve-app test
+12:49 What the three have in common and the reality check
+15:36 The unit economics of a single-purpose AI app
+17:54 What makes a single-purpose AI app a great target, and the red lines
+22:18 Where to hunt for pain: launch directories and Reddit
+26:25 Detective work: reviews, Facebook groups, app stores and freelance marketplaces
+30:03 Keyword tools and proving search demand
+33:02 The six-column scoring sheet
+37:14 Validate before you build: the fourteen-day sprint
+42:47 Reading your results and avoiding the early traps
+45:37 Your seven-day setup sprint
+48:37 Coming up in Part 2 and Part 3]]></itunes:summary>
+      <pubDate>Sun, 27 Dec 2026 14:57:33 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/6b7397807a450f5e104fb0ff.mp3" length="23665818" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep20-6b7397807a450f5e104fb0ff</guid>
+      <itunes:duration>00:49:18</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>How CRISPR Edits DNA, Why Property Prices Keep Climbing + Why Your Brain Procrastinates</title>
+      <description><![CDATA[Three explainers for the drive home: how bacteria's ancient defence against yogurt-killing viruses became CRISPR's molecular DNA scissors, why bank credit, scarce land, and zoning rules really set property prices, and why procrastination works like an emotional alarm bell, plus four research-backed ways to beat it.
+
+Chapters:
+00:00 CRISPR: The yogurt company that accidentally cracked the code of life
+03:22 CRISPR: How the molecular scissors actually find and cut DNA
+08:19 CRISPR: What happens after the cut, and how cells really make the edit
+13:37 CRISPR: Base editing, prime editing, and the lines humanity is drawing
+18:00 Property Prices: Why a rotting shack can sell for a million dollars
+20:25 Property Prices: The auction effect, and why borrowing power sets the ceiling
+24:46 Property Prices: Zoning, tax rules, and the tale of two cities
+30:55 Property Prices: How to read a housing market without getting burned
+33:42 Procrastination: Why your brain sounds an emotional alarm bell
+37:11 Procrastination: Your brain treats Future You like a total stranger
+41:28 Procrastination: Why getting started is the hardest ten seconds
+44:54 Procrastination: Four research-backed fixes you can use today]]></description>
+      <itunes:summary><![CDATA[Three explainers for the drive home: how bacteria's ancient defence against yogurt-killing viruses became CRISPR's molecular DNA scissors, why bank credit, scarce land, and zoning rules really set property prices, and why procrastination works like an emotional alarm bell, plus four research-backed ways to beat it.
+
+Chapters:
+00:00 CRISPR: The yogurt company that accidentally cracked the code of life
+03:22 CRISPR: How the molecular scissors actually find and cut DNA
+08:19 CRISPR: What happens after the cut, and how cells really make the edit
+13:37 CRISPR: Base editing, prime editing, and the lines humanity is drawing
+18:00 Property Prices: Why a rotting shack can sell for a million dollars
+20:25 Property Prices: The auction effect, and why borrowing power sets the ceiling
+24:46 Property Prices: Zoning, tax rules, and the tale of two cities
+30:55 Property Prices: How to read a housing market without getting burned
+33:42 Procrastination: Why your brain sounds an emotional alarm bell
+37:11 Procrastination: Your brain treats Future You like a total stranger
+41:28 Procrastination: Why getting started is the hardest ten seconds
+44:54 Procrastination: Four research-backed fixes you can use today]]></itunes:summary>
+      <pubDate>Thu, 24 Dec 2026 02:49:49 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/3932a1b1b832210dd3f68164.mp3" length="23973648" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep19-3932a1b1b832210dd3f68164</guid>
+      <itunes:duration>00:49:57</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Blueprint: Exam-Prep Study Guides &amp; Question Banks (Part 3 of 3): Low-Touch Support, Exam Updates, Real Numbers, and Your Grok Bot Team</title>
+      <description><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/c0ba87a00ca5acc8b417fffd.html
+
+Part 3 finishes the Exam-Prep Study Guides & Question Banks blueprint so it stays low-touch after launch day: ACL-safe refund wording, EU/UK digital withdrawal rules, Stripe chargeback defence, four self-serve support layers with eight copyable Gmail replies, and a five-step exam syllabus rollover playbook. We also break down real startup costs, Payhip unit economics, illustrative Month 1, 6, and 12 P&L snapshots, five revenue milestones, the Friday 15-minute dashboard with Google Sheets formulas, six major risks, strict Day-30/90/180 kill criteria, and a phased six-bot Grok Bot team with copy-paste prompts.
+
+Chapters:
+00:00 Previously, and What Part 3 Finishes
+01:02 Low-Touch Refunds, Consumer Law, and Chargeback Defence
+09:20 Self-Serve Support Under 30 Minutes a Week
+20:07 Handling Exam Syllabus Rollovers and Version Updates
+24:37 The Real Numbers: Startup Costs, Unit Economics, and Illustrative P&L
+32:48 The Friday 15-Minute Dashboard, Risks, and Kill Criteria
+41:20 Your Six-Bot Grok Bot Team: Routines, Connectors, and Copyable Prompts]]></description>
+      <itunes:summary><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/c0ba87a00ca5acc8b417fffd.html
+
+Part 3 finishes the Exam-Prep Study Guides & Question Banks blueprint so it stays low-touch after launch day: ACL-safe refund wording, EU/UK digital withdrawal rules, Stripe chargeback defence, four self-serve support layers with eight copyable Gmail replies, and a five-step exam syllabus rollover playbook. We also break down real startup costs, Payhip unit economics, illustrative Month 1, 6, and 12 P&L snapshots, five revenue milestones, the Friday 15-minute dashboard with Google Sheets formulas, six major risks, strict Day-30/90/180 kill criteria, and a phased six-bot Grok Bot team with copy-paste prompts.
+
+Chapters:
+00:00 Previously, and What Part 3 Finishes
+01:02 Low-Touch Refunds, Consumer Law, and Chargeback Defence
+09:20 Self-Serve Support Under 30 Minutes a Week
+20:07 Handling Exam Syllabus Rollovers and Version Updates
+24:37 The Real Numbers: Startup Costs, Unit Economics, and Illustrative P&L
+32:48 The Friday 15-Minute Dashboard, Risks, and Kill Criteria
+41:20 Your Six-Bot Grok Bot Team: Routines, Connectors, and Copyable Prompts]]></itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 15:21:15 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/f6be77732acb44479ab55721.mp3" length="24011259" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep18-f6be77732acb44479ab55721</guid>
+      <itunes:duration>00:50:01</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>How the Printing Press Broke Monopolies, How Caffeine Really Controls Your Energy + How Netflix and Spotify Make Money</title>
+      <description><![CDATA[How Gutenberg's printing press shattered medieval monopolies on knowledge and triggered the first copyright and viral-media wars, how caffeine, adenosine receptors and your master body clock actually control your daily energy, and why Netflix and Spotify have opposite business models despite looking identical on your bank statement.
+
+Chapters:
+00:00 Printing Press: The inventor who lost his own machine in court
+01:31 Printing Press: Life when a single book cost a small fortune
+03:22 Printing Press: Why China and Korea beat Gutenberg by centuries
+05:33 Printing Press: Four clever pieces of goldsmith engineering
+08:35 Printing Press: How Europe went from manuscripts to millions of books
+10:40 Printing Press: Martin Luther and the first viral media storm
+13:03 Printing Press: Piracy, fake news and the birth of copyright
+15:48 Printing Press: One habit from the print revolution you can use today
+17:22 Caffeine and Energy: Electrical tape over the fuel gauge
+18:33 Caffeine and Energy: Adenosine and the molecular parking spot
+21:45 Caffeine and Energy: The five-hour half-life trap
+24:53 Caffeine and Energy: Your master body clock and the blue-light wire
+29:52 Caffeine and Energy: The science-backed coffee nap
+31:25 Caffeine and Energy: Three concrete habits to fix your energy
+33:58 Streaming Economy: The fifty-million-dollar meeting Blockbuster turned down
+35:32 Streaming Economy: How Netflix reinvented its business model four times
+39:20 Streaming Economy: Why Spotify cannot copy Netflix's playbook
+42:04 Streaming Economy: How your Spotify money actually gets split
+45:14 Streaming Economy: Churn, weekly drops and the return of Cable Two Point Oh
+47:59 Streaming Economy: How to beat subscription creep on your own bank statement]]></description>
+      <itunes:summary><![CDATA[How Gutenberg's printing press shattered medieval monopolies on knowledge and triggered the first copyright and viral-media wars, how caffeine, adenosine receptors and your master body clock actually control your daily energy, and why Netflix and Spotify have opposite business models despite looking identical on your bank statement.
+
+Chapters:
+00:00 Printing Press: The inventor who lost his own machine in court
+01:31 Printing Press: Life when a single book cost a small fortune
+03:22 Printing Press: Why China and Korea beat Gutenberg by centuries
+05:33 Printing Press: Four clever pieces of goldsmith engineering
+08:35 Printing Press: How Europe went from manuscripts to millions of books
+10:40 Printing Press: Martin Luther and the first viral media storm
+13:03 Printing Press: Piracy, fake news and the birth of copyright
+15:48 Printing Press: One habit from the print revolution you can use today
+17:22 Caffeine and Energy: Electrical tape over the fuel gauge
+18:33 Caffeine and Energy: Adenosine and the molecular parking spot
+21:45 Caffeine and Energy: The five-hour half-life trap
+24:53 Caffeine and Energy: Your master body clock and the blue-light wire
+29:52 Caffeine and Energy: The science-backed coffee nap
+31:25 Caffeine and Energy: Three concrete habits to fix your energy
+33:58 Streaming Economy: The fifty-million-dollar meeting Blockbuster turned down
+35:32 Streaming Economy: How Netflix reinvented its business model four times
+39:20 Streaming Economy: Why Spotify cannot copy Netflix's playbook
+42:04 Streaming Economy: How your Spotify money actually gets split
+45:14 Streaming Economy: Churn, weekly drops and the return of Cable Two Point Oh
+47:59 Streaming Economy: How to beat subscription creep on your own bank statement]]></itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 02:59:34 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/3b407c6352ee8ac40148dc68.mp3" length="24098196" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep17-3b407c6352ee8ac40148dc68</guid>
+      <itunes:duration>00:50:12</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Blueprint: Exam-Prep Study Guides &amp; Question Banks (Part 2 of 3): Building v1, Pricing, Tool Stack &amp; Launch Plan</title>
+      <description><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/c0ba87a00ca5acc8b417fffd.html
+
+Part 2 of 3 in our Exam-Prep Study Guides & Question Banks blueprint (worked example: CompTIA Security+ SY0-801). Covers designing v1 (200 original blueprint-mapped scenario questions, 4-option rationales, 25-page Exam-Week Cram Guide, Anki CSV, PBQ walkthroughs), hiring a Credly-verified SME reviewer and running a 7-day Silent Beta, 3-tier pricing and employer L&D reimbursement setup, the verified Dec 2026 tool stack and Australian ABN/ASIC/GST basics, and an 8-week SEO, Udemy, Amazon KDP, YouTube, affiliate, email, and controlled Google Search Ads launch plan.
+
+Chapters:
+00:00 Previously and What Part 2 Covers
+00:50 Designing Version One: The 25-Page Cram Guide and 200-Question Bank
+14:39 The Subject Matter Expert Accuracy Review and Silent Beta Workflow
+19:20 Pricing Ladder, Offer Design and Employer Reimbursement
+28:29 The Verified 2026 Tool Stack and Australian Seller Basics
+36:58 Platforms, S E O, Marketing Channels and 8-Week Launch Plan
+49:26 Coming Up in Part 3]]></description>
+      <itunes:summary><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/c0ba87a00ca5acc8b417fffd.html
+
+Part 2 of 3 in our Exam-Prep Study Guides & Question Banks blueprint (worked example: CompTIA Security+ SY0-801). Covers designing v1 (200 original blueprint-mapped scenario questions, 4-option rationales, 25-page Exam-Week Cram Guide, Anki CSV, PBQ walkthroughs), hiring a Credly-verified SME reviewer and running a 7-day Silent Beta, 3-tier pricing and employer L&D reimbursement setup, the verified Dec 2026 tool stack and Australian ABN/ASIC/GST basics, and an 8-week SEO, Udemy, Amazon KDP, YouTube, affiliate, email, and controlled Google Search Ads launch plan.
+
+Chapters:
+00:00 Previously and What Part 2 Covers
+00:50 Designing Version One: The 25-Page Cram Guide and 200-Question Bank
+14:39 The Subject Matter Expert Accuracy Review and Silent Beta Workflow
+19:20 Pricing Ladder, Offer Design and Employer Reimbursement
+28:29 The Verified 2026 Tool Stack and Australian Seller Basics
+36:58 Platforms, S E O, Marketing Channels and 8-Week Launch Plan
+49:26 Coming Up in Part 3]]></itunes:summary>
+      <pubDate>Tue, 22 Dec 2026 15:22:55 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/062e9a072fb197f998c883d7.mp3" length="24021081" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep16-062e9a072fb197f998c883d7</guid>
+      <itunes:duration>00:50:03</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>How the Stock Market Actually Sets Prices, The Psychology of Negotiation + How a Jet Engine Doesn't Melt</title>
+      <description><![CDATA[How market makers, order books and ETF arbitrage quietly set every share price; the psychology of negotiation from rigged wheels and weird numbers to BATNA and FBI tactics; and how jet engine turbine blades survive gas hotter than their own melting point while commercial aviation became absurdly safe.
+
+Chapters:
+00:00 Stock Market: The firm that lost money once in five years
+01:37 Stock Market: Who actually sets a share price
+05:45 Stock Market: The market makers and the three-hundred-million-dollar ditch
+10:47 Stock Market: How an ETF stays glued to the index
+14:44 Stock Market: What this means when you press buy
+17:16 Negotiation: The rigged wheel that moved estimates by twenty points
+18:50 Negotiation: Experts fall for it too
+22:41 Negotiation: Why weird numbers beat round numbers
+25:21 Negotiation: Your real power is your backup plan
+27:55 Negotiation: The FBI toolkit for everyday deals
+33:02 Jet Engines: Metal sitting in gas hotter than its own melting point
+34:22 Jet Engines: Suck, squeeze, bang, blow, and the giant front fan
+37:38 Jet Engines: Single crystals and microscopic air shields
+40:06 Jet Engines: Thawed chickens, explosive blades and bending wings
+43:23 Jet Engines: Why flying is so safe]]></description>
+      <itunes:summary><![CDATA[How market makers, order books and ETF arbitrage quietly set every share price; the psychology of negotiation from rigged wheels and weird numbers to BATNA and FBI tactics; and how jet engine turbine blades survive gas hotter than their own melting point while commercial aviation became absurdly safe.
+
+Chapters:
+00:00 Stock Market: The firm that lost money once in five years
+01:37 Stock Market: Who actually sets a share price
+05:45 Stock Market: The market makers and the three-hundred-million-dollar ditch
+10:47 Stock Market: How an ETF stays glued to the index
+14:44 Stock Market: What this means when you press buy
+17:16 Negotiation: The rigged wheel that moved estimates by twenty points
+18:50 Negotiation: Experts fall for it too
+22:41 Negotiation: Why weird numbers beat round numbers
+25:21 Negotiation: Your real power is your backup plan
+27:55 Negotiation: The FBI toolkit for everyday deals
+33:02 Jet Engines: Metal sitting in gas hotter than its own melting point
+34:22 Jet Engines: Suck, squeeze, bang, blow, and the giant front fan
+37:38 Jet Engines: Single crystals and microscopic air shields
+40:06 Jet Engines: Thawed chickens, explosive blades and bending wings
+43:23 Jet Engines: Why flying is so safe]]></itunes:summary>
+      <pubDate>Mon, 21 Dec 2026 02:43:59 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/ac1f12299b06c8a76bc705d7.mp3" length="23624233" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep15-ac1f12299b06c8a76bc705d7</guid>
+      <itunes:duration>00:49:13</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Blueprint: Exam-Prep Study Guides &amp; Question Banks (Part 1 of 3): The Proof and Finding the Pain</title>
+      <description><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/c0ba87a00ca5acc8b417fffd.html
+Part 1 of 3 on building a remote, self-serve exam-prep study guide and original practice question bank past A$250K/year, breaking down three verified founders (Pat Flynn's GreenExamAcademy, Achievable, and Magoosh) plus a solo year-one reality check. Then get the exact legal red lines, official pass-rate and Reddit/Amazon/Udemy research queries, a 6-column scoring sheet comparing three real 2026 exams, and a copyable 14-day validation sprint before you write a full question bank.
+
+Chapters:
+00:00 Cold open: the exam you have to pass
+00:35 Proof 1: Pat Flynn and the study-notes blog
+04:32 Proof 2: Achievable and the zero-paid-ads ramp
+06:58 Proof 3: Magoosh and why paid ads failed first
+09:15 What the three have in common and the reality check
+10:27 The unit economics of exam prep
+13:33 What makes an exam a great target and the legal red line
+20:50 Where to hunt for exam pain: official stats and Reddit
+25:21 Detective work: Amazon reviews, Udemy Q&A, YouTube and Facebook
+28:42 Keyword tools and proving search demand
+33:23 The six-column scoring sheet: three real exams scored side by side
+38:08 Validate before you write three hundred questions
+43:40 Reading your results and avoiding the four early traps
+46:55 Your seven-day setup sprint
+49:28 Coming up in Part 2 and Part 3]]></description>
+      <itunes:summary><![CDATA[Build plan you can paste into Grok Bot: https://ben3624-yt.github.io/dd-e9608304d294/briefs/c0ba87a00ca5acc8b417fffd.html
+Part 1 of 3 on building a remote, self-serve exam-prep study guide and original practice question bank past A$250K/year, breaking down three verified founders (Pat Flynn's GreenExamAcademy, Achievable, and Magoosh) plus a solo year-one reality check. Then get the exact legal red lines, official pass-rate and Reddit/Amazon/Udemy research queries, a 6-column scoring sheet comparing three real 2026 exams, and a copyable 14-day validation sprint before you write a full question bank.
+
+Chapters:
+00:00 Cold open: the exam you have to pass
+00:35 Proof 1: Pat Flynn and the study-notes blog
+04:32 Proof 2: Achievable and the zero-paid-ads ramp
+06:58 Proof 3: Magoosh and why paid ads failed first
+09:15 What the three have in common and the reality check
+10:27 The unit economics of exam prep
+13:33 What makes an exam a great target and the legal red line
+20:50 Where to hunt for exam pain: official stats and Reddit
+25:21 Detective work: Amazon reviews, Udemy Q&A, YouTube and Facebook
+28:42 Keyword tools and proving search demand
+33:23 The six-column scoring sheet: three real exams scored side by side
+38:08 Validate before you write three hundred questions
+43:40 Reading your results and avoiding the four early traps
+46:55 Your seven-day setup sprint
+49:28 Coming up in Part 2 and Part 3]]></itunes:summary>
+      <pubDate>Sun, 20 Dec 2026 15:17:03 +0000</pubDate>
+      <enclosure url="https://ben3624-yt.github.io/dd-e9608304d294/media/bdb9684e3c46e36a21ea2146.mp3" length="24060369" type="audio/mpeg"/>
+      <guid isPermaLink="false">daily-drive-ep14-bdb9684e3c46e36a21ea2146</guid>
+      <itunes:duration>00:50:08</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
